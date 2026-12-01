@@ -8816,5 +8816,305 @@
     'w-geography-307': "victoria bay", // 維多利亞港
     'w-geography-308': "mont blanc peak", // 白朗峰
     'w-geography-309': "borobudur temple", // 婆羅浮屠
+    'w-animal-364': "manta ray", // 魔鬼魚
+    'w-animal-365': "leopard", // 金錢豹
+    'w-animal-366': "coconut crab", // 椰子蟹
+    'w-animal-367': "hammerhead shark", // 錘頭鯊
+    'w-animal-368': "fennec fox", // 沙漠狐
+    'w-animal-369': "sphynx cat", // 無毛貓
+    'w-animal-370': "bengal cat", // 孟加拉貓
+    'w-bird-170': "white peacock", // 白孔雀
+    'w-fruitveg-195': "bottle gourd", // 瓠瓜
+    'w-fruitveg-196': "lima bean", // 皇帝豆
+    'w-fruitveg-197': "cherry tomato", // 聖女番茄
+    'w-fruitveg-198': "red guava", // 紅心芭樂
+    'w-fruitveg-199': "beet", // 甜菜
+    'w-fruitveg-200': "chili pepper", // 朝天椒
+    'w-fruitveg-201': "oyster mushroom", // 秀珍菇
+    'w-fruitveg-202': "valencia orange", // 夏橙
+    'w-fruitveg-203': "plum", // 加州李
+    'w-fruitveg-204': "peanut kernel", // 花生米
+    'w-fruitveg-205': "almond", // 杏仁果
+    'w-food-442': "bbq pork rice", // 燒肉飯
+    'w-food-443': "sweet and sour pork", // 咕咾肉
+    'w-food-444': "garlic pork slices", // 蒜泥白肉
+    'w-food-445': "fried tofu", // 炸豆腐
+    'w-food-446': "inari sushi", // 稻荷壽司
+    'w-food-447': "pork cutlet bowl", // 豬排丼
+    'w-food-448': "cold noodles", // 冷麵
+    'w-food-449': "rice cake pot", // 年糕鍋
+    'w-food-450': "seaweed soup", // 紫菜湯
+    'w-food-451': "tofu pot", // 豆腐煲
+    'w-food-452': "boiled fish", // 水煮魚
+    'w-food-453': "risotto", // 義式燉飯
+    'w-food-454': "crepe cake", // 千層蛋糕
+    'w-food-455': "pineapple bun with butter", // 菠蘿油
+    'w-food-456': "strawberry tart", // 草莓塔
+    'w-food-457': "castella", // 長崎蛋糕
+    'w-food-458': "madeleine", // 瑪德蓮
+    'w-food-459': "canele", // 可麗露
+    'w-food-460': "eclair", // 閃電泡芙
+    'w-food-461': "egg tart", // 蛋撻
+    'w-food-462': "salmon roe", // 鮭魚卵
+    'w-taiwan-257': "taipei main station", // 台北車站
+    'w-taiwan-258': "taiwan lantern festival", // 台灣燈會
+    'w-taiwan-259': "taiwan beer", // 台灣啤酒
+    'w-taiwan-260': "kinmen kaoliang", // 金門高粱
+    'w-taiwan-261': "tamsui fish ball", // 淡水魚丸
+    'w-taiwan-262': "changhua bawan", // 彰化肉圓
+    'w-taiwan-263': "fa gui cake", // 發粿
+    'w-taiwan-264': "tatung rice cooker", // 大同電鍋
+    'w-taiwan-265': "papaya milk", // 木瓜牛乳
+    'w-taiwan-266': "sugarcane juice", // 甘蔗汁
+    'w-taiwan-267': "aiyu jelly drink", // 愛玉冰
+    'w-clothes-265': "turtleneck", // 高領毛衣
+    'w-clothes-266': "hooded jacket", // 連帽外套
+    'w-clothes-267': "backpack", // 後背包
+    'w-clothes-268': "stud earring", // 耳釘
+    'w-clothes-269': "collar clip", // 領夾
+    'w-clothes-270': "pinafore dress", // 背心裙
+    'w-clothes-271': "cardigan", // 針織外套
+    'w-clothes-272': "wool socks", // 羊毛襪
+    'w-clothes-273': "pocket square", // 方巾
+    'w-clothes-274': "epaulette", // 肩章
+    'w-clothes-275': "medal", // 勳章
+    'w-clothes-276': "hat brim", // 帽簷
+    'w-clothes-277': "tall boots", // 長筒靴
+    'w-clothes-278': "mary jane shoes", // 娃娃鞋
+    'w-clothes-279': "skate shoes", // 板鞋
+    'w-home-389': "rubber duck", // 玩具鴨
+    'w-home-390': "desk calendar", // 檯曆
+    'w-home-391': "mailbox", // 信筒
+    'w-home-392': "plastic bottle", // 寶特瓶
+    'w-home-393': "tissue box", // 紙巾盒
+    'w-home-394': "storage box", // 儲物盒
+    'w-home-395': "night light", // 小夜燈
+    'w-home-396': "aluminum can", // 鋁罐
+    'w-outdoor-206': "barbecue grill", // 烤肉爐
+    'w-kitchen-241': "cake plate", // 蛋糕盤
+    'w-kitchen-242': "cocktail shaker", // 調酒器
+    'w-kitchen-243': "mini hot pot", // 小火鍋
+    'w-kitchen-244': "stone pot", // 石鍋
+    'w-kitchen-245': "wine glass", // 紅酒杯
+    'w-kitchen-246': "soda bottle", // 汽水瓶
+    'w-kitchen-247': "butter knife", // 奶油刀
+    'w-kitchen-248': "clay jar", // 瓦罐
+    'w-kitchen-249': "rice scoop", // 米勺
+    'w-kitchen-250': "soup cup", // 湯杯
+    'w-kitchen-251': "small spoon", // 小湯匙
+    'w-tech-258': "smart ring", // 智慧戒指
+    'w-tech-259': "foldable screen", // 折疊螢幕
+    'w-tech-260': "ai phone", // AI手機
+    'w-tech-261': "storage battery", // 蓄電池
+    'w-tech-262': "set top box", // 電視盒
+    'w-tech-263': "barcode scanner", // 掃描槍
+    'w-tech-264': "card reader", // 讀卡機
+    'w-tech-265': "monitor stand", // 螢幕架
+    'w-tech-266': "vending machine", // 自動販賣機
+    'w-tech-267': "led strip", // 燈帶
+    'w-tech-268': "electric wire", // 電線
+    'w-tech-269': "handset", // 話筒
+    'w-vehicle-243': "transport plane", // 運輸機
+    'w-vehicle-244': "electric bus", // 電動巴士
+    'w-vehicle-245': "driverless car", // 無人車
+    'w-vehicle-246': "suv", // 休旅車
+    'w-vehicle-247': "van", // 廂型車
+    'w-vehicle-248': "farm truck", // 農用車
+    'w-vehicle-249': "troop carrier", // 運兵車
+    'w-vehicle-250': "torpedo boat", // 魚雷艇
+    'w-vehicle-251': "train station", // 火車站
+    'w-vehicle-252': "bus shelter", // 公車亭
+    'w-vehicle-253': "pickup truck", // 發財車
+    'w-vehicle-254': "alien spaceship", // 外星飛船
+    'w-vehicle-255': "delivery truck", // 貨運車
+    'w-sport-183': "starting pistol", // 發令槍
+    'w-sport-184': "bench seat", // 板凳席
+    'w-sport-185': "lacrosse", // 長曲棍球
+    'w-sport-186': "ball bag", // 球袋
+    'w-sport-187': "hand grip", // 握力器
+    'w-sport-188': "resistance rope", // 拉力繩
+    'w-sport-189': "goal net", // 足球網
+    'w-sport-190': "boomerang", // 迴力鏢
+    'w-sport-191': "ice rink", // 冰場
+    'w-sport-192': "bowling lane", // 保齡球道
+    'w-sport-193': "world cup match", // 世足賽
+    'w-sport-194': "olympic village", // 奧運村
+    'w-sport-195': "sports field", // 運動場
+    'w-sport-196': "diving board", // 跳水板
+    'w-sport-197': "yoga block", // 瑜伽磚
+    'w-sport-198': "bike helmet", // 單車頭盔
+    'w-sport-199': "clay court", // 紅土場
+    'w-nature-238': "rain cloud", // 雨雲
+    'w-nature-239': "rosy glow", // 霞光
+    'w-nature-240': "rainforest", // 雨林
+    'w-nature-241': "water hole", // 水坑
+    'w-nature-242': "coastline", // 海岸線
+    'w-nature-243': "surge", // 浪潮
+    'w-nature-244': "storm", // 暴風雨
+    'w-nature-245': "mist", // 霧氣
+    'w-nature-246': "rice waves", // 稻浪
+    'w-nature-247': "maple forest", // 楓林
+    'w-nature-248': "big dipper", // 北斗星
+    'w-nature-249': "blaze", // 烈焰
+    'w-nature-250': "light snow", // 小雪
+    'w-plant-201': "moss", // 青苔
+    'w-plant-202': "cypress", // 檜木
+    'w-plant-203': "rice straw", // 稻桿
+    'w-plant-204': "mountain cherry", // 山櫻
+    'w-outdoor-207': "shovel", // 鐵鍬
+    'w-outdoor-208': "bamboo basket", // 竹簍
+    'w-outdoor-209': "backpack basket", // 背簍
+    'w-outdoor-210': "winnowing basket", // 簸箕
+    'w-outdoor-211': "wicker basket", // 籮筐
+    'w-outdoor-212': "sack", // 麻袋
+    'w-outdoor-213': "field ridge", // 田埂
+    'w-outdoor-214': "bamboo pole", // 竹竿
+    'w-outdoor-215': "signpost", // 路標
+    'w-outdoor-216': "fork in the road", // 岔路
+    'w-outdoor-217': "swim fins", // 腳蹼
+    'w-outdoor-218': "hanging basket", // 吊籃
+    'w-outdoor-219': "snowboard deck", // 雪板
+    'w-outdoor-220': "wooden bridge", // 木橋
+    'w-fun-252': "sanxian", // 三弦
+    'w-fun-253': "pachinko", // 彈珠機
+    'w-fun-254': "palette knife", // 調色刀
+    'w-fun-255': "costume", // 戲服
+    'w-body-180': "sole of foot", // 腳掌
+    'w-body-181': "ankle joint", // 腳腕
+    'w-body-182': "armpit", // 腋窩
+    'w-body-183': "between eyebrows", // 眉心
+    'w-body-184': "sideburns", // 鬢角
+    'w-body-185': "whiskers", // 鬍鬚
+    'w-body-186': "full beard", // 絡腮鬍
+    'w-body-187': "mustache", // 八字鬍
+    'w-body-188': "buck teeth", // 兔牙
+    'w-body-189': "sneeze", // 噴嚏
+    'w-body-190': "yawn", // 哈欠
+    'w-body-191': "sweat drop", // 汗珠
+    'w-body-192': "teardrop", // 淚珠
+    'w-place-296': "nursery", // 嬰兒房
+    'w-place-297': "playroom", // 遊戲室
+    'w-place-298': "lottery shop", // 彩券行
+    'w-place-299': "book rental shop", // 租書店
+    'w-place-300': "pawn shop", // 當鋪
+    'w-place-301': "fortune teller stall", // 算命攤
+    'w-place-302': "bridal shop", // 婚紗店
+    'w-place-303': "jewelry store", // 金飾店
+    'w-place-304': "drugstore", // 藥妝店
+    'w-place-305': "grocery shop", // 柑仔店
+    'w-place-306': "tattoo shop", // 刺青店
+    'w-place-307': "copy shop", // 影印店
+    'w-place-308': "restroom", // 洗手間
+    'w-place-309': "bathhouse", // 澡堂
+    'w-place-310': "foot spa", // 足湯
+    'w-place-311': "hot spring house", // 湯屋
+    'w-place-312': "diving pool", // 跳水池
+    'w-job-269': "programmer", // 程式員
+    'w-job-270': "baton", // 警棍
+    'w-job-271': "handcuffs", // 手銬
+    'w-job-272': "gavel", // 法槌
+    'w-job-273': "stethoscope earpiece", // 聽筒
+    'w-festival-253': "deity statue", // 神像
+    'w-festival-254': "wreath", // 花圈
+    'w-festival-255': "red egg", // 紅蛋
+    'w-festival-256': "reindeer", // 聖誕鹿
+    'w-festival-257': "zongzi leaf", // 粽子葉
+    'w-festival-258': "ring box", // 戒指盒
+    'w-festival-259': "banner", // 旗幟
+    'w-festival-260': "cloth banner", // 布條
+    'w-action-300': "panic", // 驚恐
+    'w-action-301': "ecstatic", // 狂喜
+    'w-action-302': "grief", // 悲痛
+    'w-action-303': "secret joy", // 竊喜
+    'w-action-304': "breakdown", // 崩潰
+    'w-action-305': "bliss", // 陶醉
+    'w-action-306': "pensive", // 沉思
+    'w-action-307': "gratified", // 欣慰
+    'w-action-308': "disgusted look", // 嫌棄
+    'w-action-309': "loathing", // 厭惡
+    'w-action-310': "suspicious", // 懷疑
+    'w-action-311': "focused", // 專注
+    'w-action-312': "heartbroken", // 心碎
+    'w-action-313': "drowsy", // 犯睏
+    'w-action-314': "naughty", // 頑皮
+    'w-action-315': "smug", // 得逞
+    'w-action-316': "sympathy", // 同情
+    'w-action-317': "grateful", // 感激
+    'w-shape-82': "nuclear energy", // 核能
+    'w-shape-83': "reactor", // 反應爐
+    'w-shape-84': "outer space", // 外太空
+    'w-shape-85': "dispersion", // 色散
+    'w-shape-86': "space probe", // 探測器
+    'w-shape-87': "centrifuge", // 離心機
+    'w-shape-88': "oscilloscope", // 示波器
+    'w-shape-89': "reagent", // 試劑
+    'w-shape-90': "evaporating dish", // 蒸發皿
+    'w-shape-91': "pointer", // 指針
+    'w-shape-92': "maglev", // 磁浮
+    'w-toy-97': "spiderman", // 蜘蛛俠
+    'w-toy-98': "capoo", // 咖波
+    'w-toy-99': "ant-man", // 蟻人
+    'w-toy-100': "link", // 林克
+    'w-toy-101': "mega man", // 洛克人
+    'w-toy-102': "ultraman", // 奧特曼
+    'w-toy-103': "whitebeard", // 白鬍子
+    'w-toy-104': "goku", // 悟空
+    'w-toy-105': "lupin", // 魯邦
+    'w-toy-106': "peter pan hero", // 小飛俠
+    'w-toy-107': "thomas the tank", // 湯瑪士
+    'w-idiom-237': "partners in crime", // 狼狽為奸
+    'w-idiom-238': "three powers", // 三足鼎立
+    'w-idiom-239': "study hard", // 懸梁刺股
+    'w-idiom-240': "cuckoo nest", // 鳩占鵲巢
+    'w-fantasy-208': "guanyin", // 觀世音
+    'w-fantasy-209': "buddha", // 如來
+    'w-fantasy-210': "erlang shen", // 楊戩
+    'w-fantasy-211': "celestial hound", // 哮天犬
+    'w-fantasy-212': "spider demon", // 蜘蛛精
+    'w-fantasy-213': "pandora", // 潘朵拉
+    'w-culture-132': "goujian", // 勾踐
+    'w-culture-133': "dujiangyan", // 都江堰
+    'w-culture-134': "zhaozhou bridge", // 趙州橋
+    'w-culture-135': "south pointing chariot", // 指南車
+    'w-culture-136': "wooden ox", // 木牛流馬
+    'w-culture-137': "sword of goujian", // 越王劍
+    'w-hobby-97': "nvidia", // 輝達
+    'w-hobby-98': "tiktok", // 抖音
+    'w-hobby-99': "xiaohongshu", // 小紅書
+    'w-hobby-100': "stand up comedy", // 脫口秀
+    'w-hobby-101': "paris olympics", // 巴黎奧運
+    'w-hobby-102': "dodgers", // 道奇隊
+    'w-hobby-103': "lin yun ju", // 林昀儒
+    'w-hobby-104': "lebron james", // 詹姆斯
+    'w-hobby-105': "nintendo", // 任天堂
+    'w-hobby-106': "ghibli", // 吉卜力
+    'w-hobby-107': "someday or one day", // 想見你
+    'w-hobby-108': "the glory", // 黑暗榮耀
+    'w-hobby-109': "super mario", // 馬力歐
+    'w-hobby-110': "breaking bad", // 絕命毒師
+    'w-hobby-111': "accusefive", // 告五人
+    'w-hobby-112': "stephen curry", // 庫里
+    'w-hobby-113': "mbappe", // 姆巴佩
+    'w-hobby-114': "mlb", // 大聯盟
+    'w-hobby-115': "premier12", // 十二強
+    'w-hobby-116': "kuo hsing chun", // 郭婞淳
+    'w-hobby-117': "arena of valor", // 傳說對決
+    'w-hobby-118': "league of legends", // 英雄聯盟
+    'w-hobby-119': "apple watch", // 蘋果手錶
+    'w-hobby-120': "bocchi the rock", // 孤獨搖滾
+    'w-hobby-121': "pickleball", // 匹克球
+    'w-hobby-122': "nadal", // 納達爾
+    'w-hobby-123': "ronaldo", // 羅納度
+    'w-hobby-124': "tiger woods", // 老虎伍茲
+    'w-hobby-125': "greg hsu", // 許光漢
+    'w-hobby-126': "sodagreen", // 蘇打綠
+    'w-hobby-127': "lee yang", // 李洋
+    'w-hobby-128': "eric chou", // 周興哲
+    'w-hobby-129': "wu qingfeng", // 吳青峰
+    'w-hobby-130': "black myth wukong", // 黑神話
+    'w-hobby-131': "oscars", // 奧斯卡
+    'w-hobby-132': "golden horse awards", // 金馬獎
+    'w-hobby-133': "golden melody awards", // 金曲獎
+    'w-hobby-134': "super bowl", // 超級盃
   };
 }));
