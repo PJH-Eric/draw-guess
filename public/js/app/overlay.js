@@ -1,17 +1,17 @@
 /* ===== app/overlay.js — 疊層卡片：房間設定、選題、公布答案、結算 ===== */
 
-import { $, D, ME, Rules, S, Sound, Store, app, esc, paintIcons, secsLeft, toast } from './core.js?v=0312c68ad3';
-import { askLeaveRoom, makeModal, modals } from './modal.js?v=0312c68ad3';
-import { categoryChoices, renderCategorySelect, renderWordLangSelect, wordLangLabel } from './menus.js?v=0312c68ad3';
-import { soloRefresh, soloStep, startSolo } from './solo.js?v=0312c68ad3';
-import { renderRecent } from './feed.js?v=0312c68ad3';
-import { TOOL_TIP, syncDoneButtons, syncToolbar, toolHint } from './canvas.js?v=0312c68ad3';
-import { PHASE_LABEL, moodOf } from './render.js?v=0312c68ad3';
-import { copyText, newInvite, revokeInvite } from './game-settings.js?v=0312c68ad3';
-import { enterOnlineRoom, leaveGame, lobbyModeKey, roomRuleChips, saveNick } from './lobby.js?v=0312c68ad3';
-import { hideRelayUi, isRelayGame, relayAwardsHtml, relayCanDo, relayBarMode, relayOverlayHtml, relayPhaseLabel, relayToolsShown, relayVote, renderRelayAssist, renderRelayBanner } from './relay.js?v=0312c68ad3';
-import { hideTelephoneUi, isTelephoneGame, renderTelephoneAssist, telephoneAwardsHtml, telephoneCanDo, telephoneOverlayAct, telephoneOverlayHtml, telephonePhaseLabel, telephoneRoleLabel, telephoneToolsShown } from './telephone.js?v=0312c68ad3';
-import { bestDrawerHtml, ensureGallery, galleryHtml, openGalleryItem, reactionEmoji, resetGallery, retryGallery, revealThumbUrl } from './gallery.js?v=0312c68ad3';
+import { $, D, ME, Rules, S, Sound, Store, app, esc, paintIcons, secsLeft, toast } from './core.js?v=5433ad9ef7';
+import { askLeaveRoom, makeModal, modals } from './modal.js?v=5433ad9ef7';
+import { categoryChoices, renderCategorySelect, renderWordLangSelect, wordLangLabel } from './menus.js?v=5433ad9ef7';
+import { soloRefresh, soloStep, startSolo } from './solo.js?v=5433ad9ef7';
+import { renderRecent } from './feed.js?v=5433ad9ef7';
+import { TOOL_TIP, syncDoneButtons, syncToolbar, toolHint } from './canvas.js?v=5433ad9ef7';
+import { PHASE_LABEL, moodOf } from './render.js?v=5433ad9ef7';
+import { copyText, newInvite, revokeInvite } from './game-settings.js?v=5433ad9ef7';
+import { enterOnlineRoom, leaveGame, lobbyModeKey, roomRuleChips, saveNick } from './lobby.js?v=5433ad9ef7';
+import { hideRelayUi, isRelayGame, relayAwardsHtml, relayCanDo, relayBarMode, relayOverlayHtml, relayPhaseLabel, relayToolsShown, relayVote, renderRelayAssist, renderRelayBanner } from './relay.js?v=5433ad9ef7';
+import { hideTelephoneUi, isTelephoneGame, renderTelephoneAssist, telephoneAwardsHtml, telephoneCanDo, telephoneOverlayAct, telephoneOverlayHtml, telephonePhaseLabel, telephoneRoleLabel, telephoneToolsShown } from './telephone.js?v=5433ad9ef7';
+import { bestDrawerHtml, ensureGallery, galleryHtml, openGalleryItem, reactionEmoji, resetGallery, retryGallery, revealThumbUrl } from './gallery.js?v=5433ad9ef7';
 
 var w = window;
 
