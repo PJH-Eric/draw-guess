@@ -7,9 +7,9 @@
  * 回到主選單就把擋板收掉，再按一次返回才會真的離開網頁。
  */
 
-import { $, D, app, show } from './core.js?v=246dbadce6';
-import { modals } from './modal.js?v=246dbadce6';
-import { setAsideOpen } from './feed.js?v=246dbadce6';
+import { $, D, app, show } from './core.js?v=b35bfc4a5a';
+import { modals } from './modal.js?v=b35bfc4a5a';
+import { setAsideOpen } from './feed.js?v=b35bfc4a5a';
 
 var w = window;
 var guarded = false;   // 目前有沒有墊著擋板

@@ -9116,5 +9116,150 @@
     'w-hobby-132': "golden horse awards", // 金馬獎
     'w-hobby-133': "golden melody awards", // 金曲獎
     'w-hobby-134': "super bowl", // 超級盃
+    'w-animal-371': "beaver", // 海狸
+    'w-animal-372': "anglerfish", // 燈籠魚
+    'w-animal-373': "monitor lizard", // 巨蜥
+    'w-animal-374': "weasel", // 鼬鼠
+    'w-bird-171': "grasshopper", // 草蜢
+    'w-bird-172': "hawk moth", // 天蛾
+    'w-bird-173': "oriole", // 黃鶯
+    'w-fruitveg-206': "orange", // 柳橙
+    'w-fruitveg-207': "kumquat", // 金橘
+    'w-fruitveg-208': "purple cabbage", // 紫甘藍
+    'w-fruitveg-209': "bok choy", // 小白菜
+    'w-food-463': "baked rice", // 焗飯
+    'w-food-464': "gunkan sushi", // 軍艦壽司
+    'w-food-465': "roast chicken", // 烤全雞
+    'w-food-466': "ice cream scoop", // 冰淇淋球
+    'w-food-467': "cake roll", // 蛋糕捲
+    'w-kitchen-252': "sieve", // 篩網
+    'w-kitchen-253': "kitchen scale", // 廚房秤
+    'w-kitchen-254': "chopstick holder", // 筷籠
+    'w-kitchen-255': "saucepan", // 雪平鍋
+    'w-home-397': "umbrella stand", // 傘架
+    'w-home-398': "feather duster", // 雞毛撢子
+    'w-home-399': "hairbrush", // 髮梳
+    'w-clothes-280': "safety pin", // 別針
+    'w-clothes-281': "bracelet", // 手鐲
+    'w-clothes-282': "headband", // 頭帶
+    'w-tech-270': "public phone", // 公共電話
+    'w-tech-271': "3d printer", // 3D印表機
+    'w-tech-272': "robot arm", // 機器手臂
+    'w-tech-273': "radio set", // 無線電
+    'w-vehicle-256': "stroller", // 嬰兒推車
+    'w-vehicle-257': "big motorcycle", // 重型機車
+    'w-vehicle-258': "unicycle", // 單輪車
+    'w-sport-200': "hockey stick", // 曲棍球棒
+    'w-sport-201': "ski pole", // 滑雪杖
+    'w-sport-202': "horseshoe", // 馬蹄鐵
+    'w-sport-203': "yoga mat", // 瑜珈墊
+    'w-nature-251': "mist", // 薄霧
+    'w-nature-252': "ripple", // 漣漪
+    'w-nature-253': "sunset glow", // 夕陽
+    'w-plant-205': "agave", // 龍舌蘭
+    'w-plant-206': "cattail", // 香蒲
+    'w-plant-207': "palm tree", // 棕櫚
+    'w-fun-256': "lego", // 樂高
+    'w-fun-257': "music box", // 八音盒
+    'w-fun-258': "snow globe", // 雪花球
+    'w-fun-259': "marionette", // 提線木偶
+    'w-outdoor-221': "bonfire", // 篝火
+    'w-outdoor-222': "beach umbrella", // 沙灘傘
+    'w-outdoor-223': "beach chair", // 沙灘椅
+    'w-body-193': "walking stick", // 柺杖
+    'w-body-194': "eyeball", // 眼球
+    'w-body-195': "molar", // 臼齒
+    'w-place-313': "old castle", // 古堡
+    'w-place-314': "clock tower", // 鐘塔
+    'w-place-315': "subway station", // 地鐵站
+    'w-place-316': "reservoir", // 水庫
+    'w-job-274': "tailor", // 裁縫
+    'w-job-275': "cobbler", // 鞋匠
+    'w-job-276': "plumber", // 水管工
+    'w-job-277': "gardener", // 園藝師
+    'w-festival-261': "candy cane", // 糖果柺杖
+    'w-festival-262': "chinese sausage", // 臘腸
+    'w-festival-263': "wishing tree", // 許願樹
+    'w-festival-264': "easter bunny", // 復活節兔
+    'w-shape-93': "triangular prism", // 三稜鏡
+    'w-shape-94': "double helix", // 雙螺旋
+    'w-shape-95': "bunsen burner", // 本生燈
+    'w-shape-96': "ecosphere", // 生態瓶
+    'w-toy-108': "minion", // 小黃人
+    'w-toy-109': "chibi maruko", // 小丸子
+    'w-toy-110': "my little pony", // 彩虹小馬
+    'w-idiom-241': "fireworks night", // 火樹銀花
+    'w-idiom-242': "flowers and full moon", // 花好月圓
+    'w-fantasy-214': "dragon slayer sword", // 屠龍劍
+    'w-fantasy-215': "potion", // 魔藥
+    'w-fantasy-216': "lightsaber", // 光劍
+    'w-fantasy-217': "gnome", // 地精
+    'w-hobby-135': "chiikawa", // 吉伊卡哇
+    'w-hobby-136': "starship", // 星艦
+    'w-hobby-137': "pop mart", // 泡泡瑪特
+    'w-culture-138': "pharaoh", // 法老
+    'w-culture-139': "cuneiform", // 楔形文字
+    'w-culture-140': "gothic cathedral", // 哥德式教堂
+    'w-geography-310': "moai", // 摩艾像
+    'w-geography-311': "kilimanjaro", // 吉力馬札羅
+    'w-geography-312': "table mountain", // 桌山
+    'w-taiwan-268': "eluanbi lighthouse", // 鵝鑾鼻燈塔
+    'w-taiwan-269': "queens head rock", // 野柳女王頭
+    'w-taiwan-270': "tao canoe", // 蘭嶼拼板舟
+    'w-animal-375': "marine iguana", // 海鬣蜥
+    'w-animal-376': "stingray", // 刺魟
+    'w-animal-377': "chipmunk", // 金花鼠
+    'w-bird-174': "weaver bird", // 織布鳥
+    'w-bird-175': "hummingbird", // 蜂雀
+    'w-fruitveg-210': "pea sprouts", // 豆苗
+    'w-food-468': "toast", // 烤吐司
+    'w-food-469': "pork floss bun", // 肉鬆麵包
+    'w-food-470': "smoked salmon", // 煙燻鮭魚
+    'w-taiwan-271': "fried oyster", // 蚵仔酥
+    'w-taiwan-272': "peanut roll", // 花生捲
+    'w-clothes-283': "neck gaiter", // 圍脖
+    'w-home-400': "clothesline", // 晾衣繩
+    'w-home-401': "hair curler", // 髮捲
+    'w-kitchen-256': "mortar", // 蒜臼
+    'w-tech-274': "light switch", // 電燈開關
+    'w-vehicle-259': "tuk tuk", // 三輪摩托
+    'w-sport-204': "paddle", // 划槳
+    'w-nature-254': "lava rock", // 火山岩
+    'w-plant-208': "pomelo tree", // 柚子樹
+    'w-plant-209': "plane tree", // 梧桐樹
+    'w-outdoor-224': "tent stake", // 帳篷釘
+    'w-job-278': "cleaner", // 清潔工
+    'w-fantasy-218': "flying carpet", // 飛毯
+    'w-culture-141': "flint", // 燧石
+    'w-place-317': "barber shop", // 理髮院
+    'w-fun-260': "rocking horse", // 搖搖馬
+    'w-fun-261': "maracas", // 沙錘
+    'w-fun-262': "steel drum", // 鋼鼓
+    'w-outdoor-225': "fishing chair", // 釣魚椅
+    'w-body-196': "alcohol swab", // 酒精棉
+    'w-body-197': "ear pick", // 掏耳棒
+    'w-place-318': "bunker", // 碉堡
+    'w-place-319': "thatched hut", // 茅屋
+    'w-place-320': "stilt house", // 吊腳樓
+    'w-job-279': "helmsman", // 舵手
+    'w-job-280': "horse trainer", // 馴馬師
+    'w-festival-265': "christmas bell", // 聖誕鈴
+    'w-festival-266': "christmas star", // 聖誕星
+    'w-shape-97': "burette", // 滴定管
+    'w-shape-98': "flask", // 燒瓶
+    'w-shape-99': "magnetic needle", // 磁針
+    'w-toy-111': "daisy duck", // 黛絲
+    'w-toy-112': "goofy", // 高飛狗
+    'w-toy-113': "baymax", // 大白
+    'w-idiom-243': "crowing rooster thief", // 雞鳴狗盜
+    'w-idiom-244': "bird gone bow stored", // 鳥盡弓藏
+    'w-fantasy-219': "golem", // 魔像
+    'w-fantasy-220': "yaksha", // 夜叉
+    'w-fantasy-221': "cerberus", // 地獄犬
+    'w-hobby-138': "xiao huang chi", // 蕭煌奇
+    'w-hobby-139': "li ronghao", // 李榮浩
+    'w-culture-142': "obelisk", // 方尖碑
+    'w-geography-313': "cologne cathedral", // 科隆大教堂
+    'w-geography-314': "alhambra", // 阿爾罕布拉宮
   };
 }));
