@@ -1,10 +1,10 @@
 /* ===== app/solo.js — 單機引擎 ===== */
 
-import { D, LOOP_MS, ME, RNG, Rules, Sound, Store, Words, app, show, toast } from './core.js?v=42363d83e4';
-import { pushFeed } from './feed.js?v=42363d83e4';
-import { ensurePaint } from './canvas.js?v=42363d83e4';
-import { render, updateTimers } from './render.js?v=42363d83e4';
-import { recordResult } from './online-events.js?v=42363d83e4';
+import { D, LOOP_MS, ME, RNG, Rules, Sound, Store, Words, app, show, toast } from './core.js?v=bd50319f80';
+import { pushFeed } from './feed.js?v=bd50319f80';
+import { ensurePaint } from './canvas.js?v=bd50319f80';
+import { render, updateTimers } from './render.js?v=bd50319f80';
+import { recordResult } from './online-events.js?v=bd50319f80';
 
 var w = window;
 

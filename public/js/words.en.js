@@ -9420,5 +9420,170 @@
     'w-geography-321': "kaminarimon", // 雷門
     'w-geography-322': "zhangjiajie", // 張家界
     'w-geography-323': "jiuzhaigou", // 九寨溝
+    'w-food-481': "fish floss", // 魚鬆
+    'w-food-482': "dried shrimp", // 蝦米
+    'w-food-483': "red bean bun", // 豆沙包
+    'w-food-484': "fried tofu", // 油豆腐
+    'w-food-485': "tofu skin", // 豆皮
+    'w-food-486': "sesame paste", // 芝麻醬
+    'w-home-407': "threshold", // 門檻
+    'w-home-408': "stamp seal", // 圖章
+    'w-home-409': "ink pad", // 印泥
+    'w-taiwan-279': "meat soup", // 赤肉羹
+    'w-taiwan-280': "soy milk shop", // 豆漿店
+    'w-fun-272': "opera mask", // 京劇臉譜
+    'w-fun-273': "canvas", // 畫布
+    'w-fun-274': "drum kit", // 鼓組
+    'w-home-410': "floor mat", // 地墊
+    'w-kitchen-258': "peeler", // 削皮器
+    'w-kitchen-259': "noodle strainer", // 撈麵勺
+    'w-taiwan-281': "qigu salt mountain", // 七股鹽山
+    'w-taiwan-282': "beigang chaotian temple", // 北港朝天宮
+    'w-taiwan-283': "keelung miaokou", // 基隆廟口
+    'w-taiwan-284': "dajia mazu", // 大甲媽祖
+    'w-taiwan-285': "fishermans wharf", // 漁人碼頭
+    'w-taiwan-286': "dragon tiger pagodas", // 蓮池潭龍虎塔
+    'w-taiwan-287': "maokong gondola", // 貓空纜車
+    'w-taiwan-288': "guandu bridge", // 關渡大橋
+    'w-taiwan-289': "gaomei wetlands", // 高美濕地
+    'w-vehicle-265': "police motorcycle", // 警用機車
+    'w-sport-214': "table tennis paddle", // 乒乓球拍
+    'w-home-411': "sewing box", // 針線盒
+    'w-home-412': "stapler", // 訂書機
+    'w-clothes-289': "reflective vest", // 反光背心
+    'w-food-487': "salted duck egg", // 鹹鴨蛋
+    'w-taiwan-290': "braised pork belly", // 控肉
+    'w-taiwan-291': "pig blood rice cake", // 米血糕
+    'w-food-488': "natto", // 納豆
+    'w-food-489': "german pork knuckle", // 德國豬腳
+    'w-kitchen-260': "aluminum foil", // 錫箔紙
+    'w-kitchen-261': "ice cube tray", // 製冰盒
+    'w-home-413': "space heater", // 電暖爐
+    'w-tech-282': "film roll", // 底片
+    'w-tech-283': "hole punch", // 打孔機
+    'w-clothes-290': "eyeshadow", // 眼影
+    'w-home-414': "file folder", // 檔案夾
+    'w-tech-284': "projector screen", // 布幕
+    'w-tech-285': "ink cartridge", // 墨水匣
+    'w-animal-381': "masked palm civet", // 白鼻心
+    'w-animal-382': "sambar deer", // 水鹿
+    'w-sport-215': "scoreboard", // 記分板
+    'w-sport-216': "torch", // 火炬
+    'w-place-328': "dry cleaner", // 乾洗店
+    'w-place-329': "riverbank", // 河堤
+    'w-place-330': "billiard hall", // 撞球間
+    'w-festival-274': "shadow puppet", // 皮影
+    'w-animal-383': "vampire bat", // 吸血蝙蝠
+    'w-bird-176': "bird of paradise", // 天堂鳥
+    'w-home-415': "straw broom", // 竹掃把
+    'w-tech-286': "mechanical keyboard", // 機械鍵盤
+    'w-tech-287': "dash cam", // 行車記錄器
+    'w-tech-288': "webcam", // 網路攝影機
+    'w-outdoor-234': "snorkel mask", // 浮潛面鏡
+    'w-plant-217': "royal poinciana", // 鳳凰木
+    'w-hobby-148': "ice bucket challenge", // 冰桶挑戰
+    'w-hobby-149': "space tourism", // 太空旅遊
+    'w-hobby-150': "yao ming", // 姚明
+    'w-culture-157': "viking ship", // 維京長船
+    'w-culture-158': "roman chariot", // 古羅馬戰車
+    'w-culture-159': "mayan pyramid", // 馬雅金字塔
+    'w-culture-160': "zheng he ship", // 鄭和寶船
+    'w-geography-324': "crater lake", // 火山口湖
+    'w-geography-325': "sahara", // 撒哈拉
+    'w-geography-326': "blue lagoon", // 冰島藍湖
+    'w-geography-327': "pantheon", // 萬神殿
+    'w-geography-328': "empire state", // 紐約帝國大廈
+    'w-geography-329': "yingke pine", // 黃山迎客松
+    'w-toy-126': "chihiro", // 千尋
+    'w-toy-127': "charizard", // 噴火龍
+    'w-toy-128': "big big wolf", // 灰太狼
+    'w-toy-129': "darth vader", // 黑武士
+    'w-toy-130': "yoda", // 尤達大師
+    'w-fantasy-228': "witch broom", // 女巫掃帚
+    'w-job-289': "optometrist", // 驗光師
+    'w-job-290': "garbage collector", // 清潔隊員
+    'w-job-291': "bomb disposal", // 拆彈專家
+    'w-taiwan-292': "pingxi lantern", // 平溪天燈
+    'w-taiwan-293': "iron window", // 鐵花窗
+    'w-taiwan-294': "kenting lighthouse", // 墾丁燈塔
+    'w-food-490': "hand pancake", // 手抓餅
+    'w-fruitveg-214': "buddhas hand", // 佛手柑
+    'w-fruitveg-215': "brussels sprouts", // 球芽甘藍
+    'w-clothes-291': "arm sleeves", // 防曬袖套
+    'w-clothes-292': "bulletproof vest", // 防彈衣
+    'w-clothes-293': "fins", // 潛水蛙鞋
+    'w-fun-275': "jolly roger", // 海賊旗
+    'w-fun-276': "pinata", // 皮納塔
+    'w-sport-217': "judo gi", // 柔道服
+    'w-culture-161': "war drum", // 戰鼓
+    'w-culture-162': "matchlock", // 火繩槍
+    'w-culture-163': "taiji symbol", // 太極圖
+    'w-culture-164': "zeppelin", // 飛艇
+    'w-culture-165': "crt tv", // 黑白電視
+    'w-culture-166': "wheelbarrow", // 獨輪推車
+    'w-geography-330': "antarctica", // 南極洲
+    'w-geography-331': "opera house", // 悉尼歌劇院
+    'w-place-331': "comic shop", // 漫畫店
+    'w-place-332': "oil rig", // 油井
+    'w-place-333': "sauna", // 三溫暖
+    'w-place-334': "runway", // 機場跑道
+    'w-job-292': "bricklayer", // 砌磚工
+    'w-job-293': "mover", // 搬家工人
+    'w-job-294': "glassblower", // 吹玻璃師
+    'w-job-295': "watchmaker", // 鐘錶匠
+    'w-job-296': "surveyor", // 測量員
+    'w-job-297': "truck driver", // 貨車司機
+    'w-job-298': "lighthouse keeper", // 燈塔守
+    'w-job-299': "rice farmer", // 稻農
+    'w-job-300': "knife sharpener", // 磨刀師傅
+    'w-sport-218': "hammer throw", // 鏈球
+    'w-sport-219': "sepak takraw", // 藤球
+    'w-sport-220': "zheng qinwen", // 鄭欽文
+    'w-sport-221': "usain bolt", // 博爾特
+    'w-tech-289': "e reader", // 電子書閱讀器
+    'w-tech-290': "wireless charger", // 無線充電
+    'w-fantasy-229': "voodoo doll", // 巫毒娃娃
+    'w-fantasy-230': "mimic", // 寶箱怪
+    'w-fantasy-231': "bigfoot", // 大腳怪
+    'w-fantasy-232': "man eating plant", // 食人花
+    'w-fantasy-233': "thor hammer", // 雷神之錘
+    'w-fantasy-234': "black white guards", // 七爺八爺
+    'w-fantasy-235': "white snake", // 白蛇
+    'w-fantasy-236': "poseidon", // 海神
+    'w-fantasy-237': "grim reaper", // 死神
+    'w-fantasy-238': "flood dragon", // 蛟龍
+    'w-taiwan-295': "feather crown", // 原住民羽冠
+    'w-taiwan-296': "swinhoe pheasant", // 藍腹鷴
+    'w-shape-108': "cooling tower", // 冷卻塔
+    'w-shape-109': "power pylon", // 高壓電塔
+    'w-shape-110': "atom model", // 原子模型
+    'w-outdoor-235': "butterfly net", // 捕蝶網
+    'w-culture-167': "steam locomotive", // 蒸汽火車頭
+    'w-job-301': "balloon clown", // 氣球小丑
+    'w-food-491': "sago dessert", // 西米露
+    'w-food-492': "apple soda", // 蘋果汽水
+    'w-food-493': "chocolate sauce", // 巧克力醬
+    'w-food-494': "apple cider vinegar", // 蘋果醋
+    'w-sport-222': "swimming cap", // 游泳帽
+    'w-sport-223': "gym bag", // 運動包
+    'w-outdoor-236': "climbing wall", // 攀岩牆
+    'w-shape-111': "body model", // 人體模型
+    'w-place-335': "swimming hall", // 游泳館
+    'w-hobby-151': "facebook", // 臉書
+    'w-hobby-152': "netflix", // 網飛
+    'w-hobby-153': "iphone", // 蘋果手機
+    'w-hobby-154': "twitter", // 推特
+    'w-hobby-155': "kfc", // 肯德基
+    'w-hobby-156': "adidas", // 愛迪達
+    'w-culture-168': "qing dynasty", // 清朝
+    'w-culture-169': "han dynasty", // 漢朝
+    'w-culture-170': "song dynasty", // 宋朝
+    'w-geography-332': "shenzhen", // 深圳
+    'w-geography-333': "chongqing", // 重慶
+    'w-geography-334': "suzhou", // 蘇州
+    'w-geography-335': "canberra", // 堪培拉
+    'w-toy-131': "hulk", // 浩克
+    'w-toy-132': "iron giant", // 鋼鐵巨人
+    'w-fantasy-239': "tooth fairy", // 牙仙子
   };
 }));

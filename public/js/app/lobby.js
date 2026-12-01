@@ -1,11 +1,11 @@
 /* ===== app/lobby.js — 線上大廳 ===== */
 
-import { $, Cfg, D, S, Sound, Store, Words, app, esc, paintIcons, show, toast } from './core.js?v=42363d83e4';
-import { WORD_LANGS, categoryChoices, wordLangLabel } from './menus.js?v=42363d83e4';
-import { startLoop, stopLoop } from './solo.js?v=42363d83e4';
-import { ensurePaint } from './canvas.js?v=42363d83e4';
-import { render } from './render.js?v=42363d83e4';
-import { DIFF_CHOICES, morphChildren, openRoomCreate } from './overlay.js?v=42363d83e4';
+import { $, Cfg, D, S, Sound, Store, Words, app, esc, paintIcons, show, toast } from './core.js?v=bd50319f80';
+import { WORD_LANGS, categoryChoices, wordLangLabel } from './menus.js?v=bd50319f80';
+import { startLoop, stopLoop } from './solo.js?v=bd50319f80';
+import { ensurePaint } from './canvas.js?v=bd50319f80';
+import { render } from './render.js?v=bd50319f80';
+import { DIFF_CHOICES, morphChildren, openRoomCreate } from './overlay.js?v=bd50319f80';
 
 var w = window;
 
