@@ -9261,5 +9261,164 @@
     'w-culture-142': "obelisk", // 方尖碑
     'w-geography-313': "cologne cathedral", // 科隆大教堂
     'w-geography-314': "alhambra", // 阿爾罕布拉宮
+    'w-fruitveg-211': "jujube", // 棗子
+    'w-food-471': "cheesecake", // 乳酪蛋糕
+    'w-taiwan-273': "baguashan buddha", // 八卦山大佛
+    'w-clothes-284': "down jacket", // 羽絨衣
+    'w-fruitveg-212': "sunflower seed", // 葵花籽
+    'w-fruitveg-213': "dried chili", // 辣椒乾
+    'w-food-472': "fish burger", // 魚排堡
+    'w-food-473': "cream cake", // 奶油蛋糕
+    'w-food-474': "chili sauce", // 辣椒醬
+    'w-food-475': "sugar cube", // 方糖
+    'w-taiwan-274': "vermicelli", // 麵線
+    'w-clothes-285': "tennis skirt", // 網球裙
+    'w-clothes-286': "jersey", // 足球衣
+    'w-clothes-287': "sun hat", // 太陽帽
+    'w-clothes-288': "wool gloves", // 毛線手套
+    'w-food-476': "chocolate ball", // 巧克力球
+    'w-taiwan-275': "pineapple field", // 鳳梨田
+    'w-animal-378': "shark fin", // 鯊魚鰭
+    'w-tech-275': "joystick", // 遊戲搖桿
+    'w-sport-205': "bat", // 棒球棒
+    'w-sport-206': "olympic torch", // 奧運聖火
+    'w-sport-207': "olympic rings", // 奧運五環
+    'w-plant-210': "lily", // 百合花
+    'w-plant-211': "lotus", // 蓮花
+    'w-fun-263': "claw machine", // 娃娃機
+    'w-fun-264': "barbie", // 芭比娃娃
+    'w-outdoor-226': "hiking backpack", // 登山包
+    'w-shape-100': "balance scale", // 天秤
+    'w-shape-101': "set square", // 三角尺
+    'w-shape-102': "nuclear plant", // 核電廠
+    'w-toy-114': "kuromi", // 庫洛米
+    'w-fantasy-222': "pegasus", // 天馬
+    'w-hobby-140': "stanley cup", // 史丹利杯
+    'w-hobby-141': "labubu", // 拉布布
+    'w-hobby-142': "claw clip", // 鯊魚夾
+    'w-culture-143': "bronze tripod", // 銅鼎
+    'w-culture-144': "token plaque", // 令牌
+    'w-culture-145': "rickshaw", // 黃包車
+    'w-culture-146': "ancient coin", // 古錢
+    'w-hobby-143': "sonic", // 音速小子
+    'w-hobby-144': "linabell", // 玲娜貝兒
+    'w-culture-147': "sphinx", // 獅身人面像
+    'w-culture-148': "katana", // 武士刀
+    'w-animal-379': "flamingo", // 火鶴
+    'w-animal-380': "gorilla", // 大猩猩
+    'w-tech-276': "wind turbine", // 風力發電機
+    'w-home-402': "teddy bear", // 玩偶熊
+    'w-sport-208': "rowing boat", // 划艇
+    'w-home-403': "rain boots", // 雨靴
+    'w-home-404': "dressing mirror", // 穿衣鏡
+    'w-home-405': "marker", // 馬克筆
+    'w-taiwan-276': "sky lantern", // 十分天燈
+    'w-taiwan-277': "paper umbrella", // 紙傘
+    'w-place-321': "igloo", // 雪屋
+    'w-job-281': "flight attendant", // 空姐
+    'w-job-282': "native american", // 印地安人
+    'w-job-283': "postman", // 郵務士
+    'w-shape-103': "weathervane", // 風向雞
+    'w-shape-104': "periodic table", // 元素表
+    'w-tech-277': "self driving car", // 自駕車
+    'w-tech-278': "digital pet", // 電子寵物
+    'w-tech-279': "cell tower", // 基地台
+    'w-vehicle-260': "school bus", // 校巴
+    'w-vehicle-261': "tram", // 雙層電車
+    'w-vehicle-262': "ice cream truck", // 冰淇淋車
+    'w-vehicle-263': "space rocket", // 太空火箭
+    'w-sport-209': "punching bag", // 拳擊沙袋
+    'w-sport-210': "foosball", // 桌上足球
+    'w-sport-211': "swim ring", // 泳圈
+    'w-sport-212': "champion cup", // 冠軍杯
+    'w-vehicle-264': "air boat", // 氣墊艇
+    'w-fun-265': "balloon dog", // 氣球狗
+    'w-nature-255': "north arrow", // 指北針
+    'w-nature-256': "annular eclipse", // 日環蝕
+    'w-taiwan-278': "puppet show", // 霹靂布袋戲
+    'w-plant-212': "maple tree", // 楓糖樹
+    'w-fun-266': "poker chip", // 籌碼
+    'w-fun-267': "rock guitar", // 搖滾吉他
+    'w-outdoor-227': "snow boots", // 雪地靴
+    'w-fun-268': "magic rabbit", // 魔術兔
+    'w-outdoor-228': "sled", // 雪橇車
+    'w-place-322': "skywalk", // 天空步道
+    'w-place-323': "scooter shop", // 機車行
+    'w-place-324': "braised pork rice shop", // 滷肉飯店
+    'w-place-325': "oasis", // 沙漠綠洲
+    'w-place-326': "mazu temple", // 媽祖廟
+    'w-place-327': "railway", // 鐵道
+    'w-job-284': "vlogger", // 網路主播
+    'w-job-285': "courier", // 外賣員
+    'w-job-286': "temple clerk", // 廟祝
+    'w-job-287': "stylist", // 美髮師
+    'w-job-288': "vet", // 獸醫師
+    'w-festival-267': "glow stick", // 閃光棒
+    'w-festival-268': "fan sign", // 應援扇
+    'w-festival-269': "ghost mask", // 鬼面具
+    'w-festival-270': "witch hat", // 巫婆帽
+    'w-festival-271': "bat cutout", // 蝙蝠剪紙
+    'w-festival-272': "shrine", // 稻荷神社
+    'w-festival-273': "wreath", // 聖誕花圈
+    'w-plant-213': "corn cob", // 玉米穗
+    'w-plant-214': "peanut plant", // 落花生
+    'w-plant-215': "poplar", // 胡楊
+    'w-plant-216': "loquat tree", // 枇杷樹
+    'w-fun-269': "hand bell", // 手搖鈴
+    'w-fun-270': "balloon sword", // 氣球劍
+    'w-fun-271': "bubble wand", // 泡泡棒
+    'w-outdoor-229': "beach hat", // 海灘帽
+    'w-outdoor-230': "raft", // 漂流艇
+    'w-outdoor-231': "roast marshmallow", // 烤棉花
+    'w-outdoor-232': "bike path", // 腳踏車道
+    'w-outdoor-233': "ski hat", // 滑雪帽
+    'w-food-477': "pretzel", // 椒鹽脆餅
+    'w-home-406': "drying rack", // 晾衣架
+    'w-hobby-145': "mcdonalds", // 麥當勞
+    'w-hobby-146': "starbucks", // 星巴克
+    'w-hobby-147': "disney", // 迪士尼
+    'w-food-478': "sushi roll", // 壽司卷
+    'w-food-479': "drumstick", // 烤雞腿
+    'w-food-480': "cake roll", // 蛋糕卷
+    'w-kitchen-257': "juicer", // 榨汁機
+    'w-tech-280': "power bank", // 充電寶
+    'w-tech-281': "smart band", // 智慧手環
+    'w-sport-213': "badminton racket", // 羽毛球拍
+    'w-shape-105': "searchlight", // 探照燈
+    'w-shape-106': "syringe", // 注射器
+    'w-shape-107': "helium balloon", // 氦氣球
+    'w-toy-115': "cinnamoroll", // 玉桂狗
+    'w-toy-116': "pochacco", // 帕恰狗
+    'w-toy-117': "hamtaro", // 哈姆太郎
+    'w-toy-118': "logger vick", // 光頭強
+    'w-toy-119': "popeye", // 大力水手
+    'w-toy-120': "wolverine", // 金剛狼
+    'w-toy-121': "deadpool", // 死侍
+    'w-toy-122': "venom", // 毒液
+    'w-toy-123': "donkey kong", // 咚奇剛
+    'w-toy-124': "kirby", // 卡比
+    'w-toy-125': "kitaro", // 鬼太郎
+    'w-fantasy-223': "elf", // 聖誕精靈
+    'w-fantasy-224': "wizard tower", // 法師塔
+    'w-fantasy-225': "pumpkin monster", // 南瓜怪
+    'w-fantasy-226': "starship", // 宇宙飛船
+    'w-fantasy-227': "headless horseman", // 無頭騎士
+    'w-culture-149': "knight armor", // 騎士盔甲
+    'w-culture-150': "spear", // 長矛
+    'w-culture-151': "roman column", // 羅馬柱
+    'w-culture-152': "parthenon", // 希臘神殿
+    'w-culture-153': "amphitheatre", // 圓形劇場
+    'w-culture-154': "gold mask", // 金面具
+    'w-culture-155': "mammoth", // 猛獁象
+    'w-culture-156': "rotary phone", // 復古電話
+    'w-geography-315': "venice canal", // 威尼斯運河
+    'w-geography-316': "amazon rainforest", // 亞馬遜雨林
+    'w-geography-317': "gibraltar", // 直布羅陀
+    'w-geography-318': "saipan", // 塞班島
+    'w-geography-319': "boracay", // 長灘島
+    'w-geography-320': "sensoji", // 淺草寺
+    'w-geography-321': "kaminarimon", // 雷門
+    'w-geography-322': "zhangjiajie", // 張家界
+    'w-geography-323': "jiuzhaigou", // 九寨溝
   };
 }));
