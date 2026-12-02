@@ -237,11 +237,17 @@
   /** 開始新的一輪：中途進來的人加入座位、決定開頭的人、抽 3 個候選題；輪次跑完就結算 */
   function beginRound(state, now) {
     if (state.roundNo >= state.rounds) { finish(state, now); return state; }
+    var seats = state.players.map(function (p) { return p.id; });
+    var starter = seats[0];
+    if (state.roundNo > 0) {
+      var previous = seats.indexOf(state.starterId);
+      starter = previous >= 0 ? seats[(previous + 1) % seats.length]
+        : nextStarter(state, function (id) { return seats.indexOf(id) < 0; });
+    }
     state.players.forEach(function (p) { p.pending = false; });
-    state.seats = state.players.map(function (p) { return p.id; });
+    state.seats = seats;
     state.roundNo += 1;
-    var n = state.seats.length;
-    state.starterId = state.seats[(state.roundNo - 1) % n];
+    state.starterId = starter;
     state.chain = null;
     state.stepNo = 0;
     state.stepStartsAt = 0;

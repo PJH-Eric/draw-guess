@@ -84,6 +84,19 @@ section('格子與傳話順序');
   check('第 2 輪順序從 B 起、A 最後猜', st.chain.cells.map((c) => c.authorId).join('') === 'bcda' && st.chain.cells[3].kind === 'write');
 }
 
+section('上一輪開頭換人或離房');
+for (const left of [true, false]) {
+  const st = make(4, { rounds: 2 });
+  if (!left) TP.tick(st, T0, { away: ['a'] });
+  let t = toStep(st, T0);
+  while (TP.currentCell(st).kind === 'draw') t = drawAndPass(st, t);
+  TP.answer(st, TP.currentCell(st).authorId, 'x', t);
+  if (left) TP.removePlayer(st, 'a', t);
+  TP.tick(st, st.deadline);
+  check(left ? 'A 離房後下一輪由 B 開頭' : 'B 代替 A 開頭後下一輪由 C 開頭',
+    st.roundNo === 2 && st.starterId === (left ? 'b' : 'c'));
+}
+
 section('挑題與換手');
 {
   const st = make(3);

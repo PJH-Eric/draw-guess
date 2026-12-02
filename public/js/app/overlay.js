@@ -1,17 +1,17 @@
 /* ===== app/overlay.js — 疊層卡片：房間設定、選題、公布答案、結算 ===== */
 
-import { $, D, ME, Rules, S, Sound, Store, app, esc, paintIcons, secsLeft, toast } from './core.js?v=f901a095a1';
-import { askLeaveRoom, makeModal, modals } from './modal.js?v=f901a095a1';
-import { categoryChoices, renderCategorySelect, renderWordLangSelect, wordLangLabel } from './menus.js?v=f901a095a1';
-import { soloRefresh, soloStep, startSolo } from './solo.js?v=f901a095a1';
-import { renderRecent } from './feed.js?v=f901a095a1';
-import { TOOL_TIP, syncDoneButtons, syncToolbar, toolHint } from './canvas.js?v=f901a095a1';
-import { PHASE_LABEL, moodOf } from './render.js?v=f901a095a1';
-import { copyText, newInvite, revokeInvite } from './game-settings.js?v=f901a095a1';
-import { enterOnlineRoom, leaveGame, lobbyModeKey, roomRuleChips, saveNick } from './lobby.js?v=f901a095a1';
-import { hideRelayUi, isRelayGame, relayAwardsHtml, relayCanDo, relayBarMode, relayOverlayHtml, relayPhaseLabel, relayToolsShown, relayVote, renderRelayAssist, renderRelayBanner } from './relay.js?v=f901a095a1';
-import { hideTelephoneUi, isTelephoneGame, renderTelephoneAssist, telephoneAwardsHtml, telephoneCanDo, telephoneOverlayAct, telephoneOverlayHtml, telephonePhaseLabel, telephoneRoleLabel, telephoneToolsShown } from './telephone.js?v=f901a095a1';
-import { bestDrawerHtml, ensureGallery, galleryHtml, openGalleryItem, reactionEmoji, resetGallery, retryGallery, revealThumbUrl } from './gallery.js?v=f901a095a1';
+import { $, D, ME, Rules, S, Sound, Store, app, esc, paintIcons, secsLeft, toast } from './core.js?v=6f859c51e0';
+import { askLeaveRoom, makeModal, modals } from './modal.js?v=6f859c51e0';
+import { categoryChoices, renderCategorySelect, renderWordLangSelect, wordLangLabel } from './menus.js?v=6f859c51e0';
+import { soloRefresh, soloStep, startSolo } from './solo.js?v=6f859c51e0';
+import { renderRecent } from './feed.js?v=6f859c51e0';
+import { TOOL_TIP, syncDoneButtons, syncToolbar, toolHint } from './canvas.js?v=6f859c51e0';
+import { PHASE_LABEL, moodOf } from './render.js?v=6f859c51e0';
+import { copyText, newInvite, revokeInvite } from './game-settings.js?v=6f859c51e0';
+import { enterOnlineRoom, leaveGame, lobbyModeKey, roomRuleChips, saveNick } from './lobby.js?v=6f859c51e0';
+import { hideRelayUi, isRelayGame, relayAwardsHtml, relayCanDo, relayBarMode, relayOverlayHtml, relayPhaseLabel, relayToolsShown, relayVote, renderRelayAssist, renderRelayBanner } from './relay.js?v=6f859c51e0';
+import { hideTelephoneUi, isTelephoneGame, renderTelephoneAssist, telephoneAwardsHtml, telephoneCanDo, telephoneOverlayAct, telephoneOverlayHtml, telephonePhaseLabel, telephoneRoleLabel, telephoneToolsShown } from './telephone.js?v=6f859c51e0';
+import { bestDrawerHtml, ensureGallery, galleryHtml, openGalleryItem, reactionEmoji, resetGallery, retryGallery, revealThumbUrl } from './gallery.js?v=6f859c51e0';
 
 var w = window;
 
@@ -1052,6 +1052,9 @@ export function renderAside() {
   $('sum-drawer').textContent = g ? drawerName(g) : '—';
   $('sum-role').textContent = youRole;
   $('sum-can').textContent = canDoText(v, g);
+  var settings = v.room && v.room.settings;
+  $('sum-rules').hidden = !settings;
+  $('sum-rule-chips').innerHTML = settings ? roomRuleChips(Object.assign({}, settings, { mode: v.room.mode })) : '';
   $('sum-hint').textContent = g && g.hint
     ? ((g.you.isDrawer || g.answer)
       ? (g.answer || '') + (g.hint.catLabel ? '（' + g.hint.catLabel + '）' : '')

@@ -1,11 +1,11 @@
 /* ===== app/lobby.js — 線上大廳 ===== */
 
-import { $, Cfg, D, S, Sound, Store, Words, app, esc, paintIcons, show, toast } from './core.js?v=f901a095a1';
-import { WORD_LANGS, categoryChoices, wordLangLabel } from './menus.js?v=f901a095a1';
-import { startLoop, stopLoop } from './solo.js?v=f901a095a1';
-import { ensurePaint } from './canvas.js?v=f901a095a1';
-import { render } from './render.js?v=f901a095a1';
-import { DIFF_CHOICES, morphChildren, openRoomCreate } from './overlay.js?v=f901a095a1';
+import { $, Cfg, D, S, Sound, Store, Words, app, esc, paintIcons, show, toast } from './core.js?v=6f859c51e0';
+import { WORD_LANGS, categoryChoices, wordLangLabel } from './menus.js?v=6f859c51e0';
+import { startLoop, stopLoop } from './solo.js?v=6f859c51e0';
+import { ensurePaint } from './canvas.js?v=6f859c51e0';
+import { render } from './render.js?v=6f859c51e0';
+import { DIFF_CHOICES, morphChildren, openRoomCreate } from './overlay.js?v=6f859c51e0';
 
 var w = window;
 
@@ -295,8 +295,8 @@ export function roomRuleChips(r) {
     if (r.drawSec) list.push({ k: 'sec', ico: 'clock', label: w.I18N.t('telephone.rule.draw', { n: r.drawSec }) });
     if (r.guessSec) list.push({ k: 'sec', ico: 'clock', label: w.I18N.t('telephone.rule.guess', { n: r.guessSec }) });
   }
-  if (r.rounds && !tp) list.push({ k: 'rounds', ico: 'pen', label: (r.rounds === 1 ? w.I18N.t('lobby.rule.roundsOne') : w.I18N.t('lobby.rule.rounds', { n: r.rounds })) });
-  if (r.drawSec && !tp) list.push({ k: 'sec', ico: 'clock', label: w.I18N.t('lobby.rule.sec', { n: r.drawSec }) });
+  if (r.rounds && !tp && r.mode !== 'relay') list.push({ k: 'rounds', ico: 'pen', label: (r.rounds === 1 ? w.I18N.t('lobby.rule.roundsOne') : w.I18N.t('lobby.rule.rounds', { n: r.rounds })) });
+  if (r.drawSec && !tp && r.mode !== 'relay') list.push({ k: 'sec', ico: 'clock', label: w.I18N.t('lobby.rule.sec', { n: r.drawSec }) });
   if (r.diff !== undefined) {
     var dl = DIFF_CHOICES.filter(function (d) { return d.v === r.diff; })[0];
     if (dl) list.push({ k: 'diff', label: dl.label });
