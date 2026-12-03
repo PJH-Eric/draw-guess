@@ -57,7 +57,7 @@ function toDrawing(st, t) {
    ================================================================ */
 section('題庫（words.js）');
 {
-  check('題目數量為 5776', Words.LIST.length === 5776, Words.LIST.length);
+  check('題目數量為 5757', Words.LIST.length === 5757, Words.LIST.length);
 
   const ids = new Set();
   let dupe = null;
