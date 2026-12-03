@@ -57,7 +57,7 @@ function toDrawing(st, t) {
    ================================================================ */
 section('題庫（words.js）');
 {
-  check('題目數量為 5524', Words.LIST.length === 5524, Words.LIST.length);
+  check('題目數量為 5566', Words.LIST.length === 5566, Words.LIST.length);
 
   const ids = new Set();
   let dupe = null;
@@ -67,7 +67,7 @@ section('題庫（words.js）');
 
   const cats = {};
   for (const w of Words.LIST) cats[w.cat] = (cats[w.cat] || 0) + 1;
-  check('二十七個種類都有題目', Object.keys(cats).length === 27 && Words.CATEGORY_KEYS.length === 27, JSON.stringify(cats));
+  check('二十個種類都有題目', Object.keys(cats).length === 20 && Words.CATEGORY_KEYS.length === 20, JSON.stringify(cats));
   check('每個分類至少 10 題', Object.values(cats).every((n) => n >= 10), JSON.stringify(cats));
   check('每個種類至少 100 題（動作類依少動詞原則放寬為 50 題）', Words.CATEGORY_KEYS.every((cat) => cats[cat] >= (cat === 'action' ? 50 : 100)), JSON.stringify(cats));
   /* 不出題的題目仍留在原位，範本檔的分檔位置不能因為刪題而位移 */

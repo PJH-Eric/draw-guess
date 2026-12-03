@@ -1,15 +1,15 @@
 /* ===== app/online-events.js — 線上事件 ===== */
 
-import { $, Sound, Store, Words, app, toast } from './core.js?v=6f859c51e0';
-import { modals } from './modal.js?v=6f859c51e0';
-import { localizeGame } from './solo.js?v=6f859c51e0';
-import { pushFeed, replaceFeed } from './feed.js?v=6f859c51e0';
-import { render } from './render.js?v=6f859c51e0';
-import { renderAside } from './overlay.js?v=6f859c51e0';
-import { renderGameSettings } from './game-settings.js?v=6f859c51e0';
-import { isRelayGame, relayRecord, relayTransition, showCheer } from './relay.js?v=6f859c51e0';
-import { applyTelephoneCanvas, isTelephoneGame, telephoneRecord, telephoneTransition } from './telephone.js?v=6f859c51e0';
-import { forgetRoom, joinRoom, leaveGame, lobbyModeKey, renderRoomList, saveNick, setLobbyEnabled, subscribeLobby } from './lobby.js?v=6f859c51e0';
+import { $, Sound, Store, Words, app, toast } from './core.js?v=2ad7986c67';
+import { modals } from './modal.js?v=2ad7986c67';
+import { localizeGame } from './solo.js?v=2ad7986c67';
+import { pushFeed, replaceFeed } from './feed.js?v=2ad7986c67';
+import { render } from './render.js?v=2ad7986c67';
+import { renderAside } from './overlay.js?v=2ad7986c67';
+import { renderGameSettings } from './game-settings.js?v=2ad7986c67';
+import { isRelayGame, relayRecord, relayTransition, showCheer } from './relay.js?v=2ad7986c67';
+import { applyTelephoneCanvas, isTelephoneGame, telephoneRecord, telephoneTransition } from './telephone.js?v=2ad7986c67';
+import { forgetRoom, joinRoom, leaveGame, lobbyModeKey, renderRoomList, saveNick, setLobbyEnabled, subscribeLobby } from './lobby.js?v=2ad7986c67';
 
 var w = window;
 
