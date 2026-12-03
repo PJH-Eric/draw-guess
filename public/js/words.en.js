@@ -9585,5 +9585,122 @@
     'w-toy-131': "hulk", // 浩克
     'w-toy-132': "iron giant", // 鋼鐵巨人
     'w-fantasy-239': "tooth fairy", // 牙仙子
+    'w-body-198': "esophagus", // 食道
+    'w-body-199': "bladder", // 膀胱
+    'w-body-200': "windpipe", // 氣管
+    'w-body-201': "small intestine", // 小腸
+    'w-body-202': "large intestine", // 大腸
+    'w-body-203': "pelvis", // 骨盆
+    'w-body-204': "femur", // 股骨
+    'w-body-205': "rapid test kit", // 快篩試劑
+    'w-body-206': "neck brace", // 頸圈
+    'w-body-207': "tourniquet", // 止血帶
+    'w-body-208': "triangular bandage", // 三角巾
+    'w-body-209': "elastic bandage", // 彈性繃帶
+    'w-body-210': "medical gloves", // 醫用手套
+    'w-body-211': "surgical cap", // 手術帽
+    'w-body-212': "plaster", // 膏藥
+    'w-body-213': "gua sha tool", // 刮痧板
+    'w-science-99': "dissecting knife", // 解剖刀
+    'w-science-100': "retort stand", // 鐵架台
+    'w-science-101': "test tube holder", // 試管夾
+    'w-science-102': "sonar", // 聲納
+    'w-science-103': "space food", // 太空食物
+    'w-science-104': "lemon battery", // 檸檬電池
+    'w-science-105': "plasma ball", // 靜電球
+    'w-science-106': "celestial globe", // 天球儀
+    'w-science-107': "still", // 蒸餾器
+    'w-science-108': "microscope slide", // 載玻片
+    'w-festival-275': "candy box", // 糖果盒
+    'w-festival-276': "santa sleigh", // 聖誕雪橇
+    'w-festival-277': "christmas ornament", // 聖誕球
+    'w-festival-278': "party horn", // 派對喇叭
+    'w-festival-279': "green rice ball", // 青團
+    'w-festival-280': "round fan", // 團扇
+    'w-festival-281': "dragon boat drum", // 龍舟鼓
+    'w-festival-282': "candy corn", // 玉米糖
+    'w-festival-283': "christmas pudding", // 聖誕布丁
+    'w-festival-284': "snap pop", // 摔炮
+    'w-festival-285': "chongyang cake", // 重陽糕
+    'w-festival-286': "boutonniere", // 新郎胸花
+    'w-festival-287': "dragon phoenix candle", // 龍鳳燭
+    'w-festival-288': "tree lights", // 聖誕樹燈
+    'w-idiom-245': "pull a tooth from a tiger's mouth", // 虎口拔牙
+    'w-idiom-246': "fire burning the eyebrows", // 火燒眉毛
+    'w-idiom-247': "tiger back and bear waist", // 虎背熊腰
+    'w-idiom-248': "ride a donkey looking for a horse", // 騎驢找馬
+    'w-idiom-249': "three men make a tiger", // 三人成虎
+    'w-idiom-250': "childhood sweethearts", // 青梅竹馬
+    'w-idiom-251': "a roc flying ten thousand miles", // 鵬程萬里
+    'w-idiom-252': "when the lips are gone the teeth feel cold", // 唇亡齒寒
+    'w-idiom-253': "try out a small bit of skill", // 牛刀小試
+    'w-idiom-254': "a chicken talking to a duck", // 雞同鴨講
+    'w-idiom-255': "snakes and rats in one nest", // 蛇鼠一窩
+    'w-idiom-256': "fly wing to wing", // 比翼雙飛
+    'w-idiom-257': "remember the source when drinking water", // 飲水思源
+    'w-idiom-258': "sun three poles high", // 日上三竿
+    'w-idiom-259': "mount tai crushing down", // 泰山壓頂
+    'w-idiom-260': "a leaf tells of autumn", // 一葉知秋
+    'w-idiom-261': "ten fingers connected to the heart", // 十指連心
+    'w-idiom-262': "love the crow on the house", // 愛屋及烏
+    'w-idiom-263': "a dog bullying with its master's power", // 狗仗人勢
+    'w-idiom-264': "return home in fine clothes", // 衣錦還鄉
+    'w-fantasy-243': "glass coffin", // 水晶棺
+    'w-fantasy-244': "south heavenly gate", // 南天門
+    'w-fantasy-240': "white dragon horse", // 白龍馬
+    'w-fantasy-241': "little fairy", // 小仙子
+    'w-fantasy-242': "magic bottle", // 魔法瓶
+    'w-home-416': "sewing needle", // 縫針
+    'w-home-417': "wooden comb", // 木梳
+    'w-school-65': "pointer stick", // 教鞭
+    'w-tool-65': "hand saw", // 手鋸
+    'w-tool-66': "tool bag", // 工具袋
+    'w-tool-67': "rope ladder", // 繩梯
+    'w-tool-68': "welding torch", // 焊槍
+    'w-clothes-294': "denim skirt", // 牛仔裙
+    'w-clothes-295': "princess dress", // 公主裙
+    'w-clothes-296': "down vest", // 羽絨背心
+    'w-clothes-297': "sports bra", // 運動內衣
+    'w-clothes-299': "firefighter helmet", // 消防帽
+    'w-clothes-298': "jade bracelet", // 玉鐲
+    'w-clothes-300': "dance shoes", // 舞鞋
+    'w-geography-336': "burj al arab", // 帆船酒店
+    'w-geography-337': "acropolis", // 衛城
+    'w-geography-338': "central park", // 中央公園
+    'w-geography-339': "kamakura buddha", // 鎌倉大佛
+    'w-geography-340': "victoria falls", // 維多利亞瀑布
+    'w-geography-341': "jungfrau", // 少女峰
+    'w-history-282': "stained glass", // 彩繪玻璃
+    'w-history-283': "ukiyo-e", // 浮世繪
+    'w-history-284': "laughing buddha|maitreya", // 彌勒佛
+    'w-history-285': "tower of babel", // 巴別塔
+    'w-history-286': "loom", // 織布機
+    'w-history-287': "jade pendant", // 玉佩
+    'w-taiwan-297': "pork tangyuan", // 鮮肉湯圓
+    'w-taiwan-298': "chicken drumstick bento", // 雞腿便當
+    'w-taiwan-300': "mi tai mu", // 米苔目
+    'w-taiwan-299': "grilled quail egg", // 烤鳥蛋
+    'w-place-338': "climbing gym", // 攀岩場
+    'w-place-339': "ticket booth", // 售票亭
+    'w-place-340': "dumpling shop", // 水餃店
+    'w-place-336': "hot pot restaurant", // 火鍋店
+    'w-place-341': "boxing gym", // 拳擊館
+    'w-place-342': "archery range", // 射箭場
+    'w-place-343': "curry shop", // 咖哩店
+    'w-place-337': "picnic area", // 野餐區
+    'w-food-497': "quail egg", // 鵪鶉蛋
+    'w-food-498': "popcorn bucket", // 爆米花桶
+    'w-food-499': "watermelon ice", // 西瓜冰
+    'w-food-500': "imitation crab stick|crab stick", // 蟹肉棒
+    'w-food-495': "rock sugar", // 冰糖
+    'w-food-496': "hard candy", // 水果糖
+    'w-food-501': "shrimp ball", // 蝦球
+    'w-job-303': "dancer artist", // 舞蹈家
+    'w-job-302': "farm woman", // 農婦
+    'w-job-304': "catcher", // 捕手
+    'w-job-305': "chinese medicine doctor", // 中醫師
+    'w-job-306': "acupuncturist", // 針灸師
+    'w-nature-257': "lavender field", // 薰衣草田
+    'w-nature-258': "wild mushroom", // 野菇
   };
 }));

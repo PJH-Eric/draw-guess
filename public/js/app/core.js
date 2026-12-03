@@ -9,9 +9,9 @@
  */
 /* 原本是單一檔案 app.js，依功能拆成 js/app/ 底下的 ES module；入口是 main.js。 */
 
-import { modals } from './modal.js?v=2ad7986c67';
-import { renderRecentWorks } from './menus.js?v=2ad7986c67';
-import { layoutStage } from './canvas.js?v=2ad7986c67';
+import { modals } from './modal.js?v=018f55fc69';
+import { renderRecentWorks } from './menus.js?v=018f55fc69';
+import { layoutStage } from './canvas.js?v=018f55fc69';
 
 var w = window;
 

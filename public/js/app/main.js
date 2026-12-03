@@ -1,22 +1,22 @@
 /* ===== app/main.js — 啟動 ===== */
 
-import { $, Cfg, D, S, Sound, Store, app, paintIcons, show } from './core.js?v=2ad7986c67';
-import { askLeaveGame, modals, setupConfirm, setupReference } from './modal.js?v=2ad7986c67';
-import { applyDisplaySettings, setupSettings, syncSettingsUI } from './settings.js?v=2ad7986c67';
-import { renderSoloOptions, renderStats, renderTutorial, setupSoloScreen, setupTutorial, tut } from './menus.js?v=2ad7986c67';
-import { layoutAside, relayoutFeed, renderRecent, setAsideOpen } from './feed.js?v=2ad7986c67';
-import { buildToolbar, ensurePaint, layoutStage, syncToolbar } from './canvas.js?v=2ad7986c67';
-import { setupGuessbar } from './guess.js?v=2ad7986c67';
-import { render } from './render.js?v=2ad7986c67';
-import { placeCanvasTop, placeGuessFeed, placeSoloActions, renderRoomCreateOptions, setupOverlayEvents, setupRoomCreate, syncGuessbarSpace } from './overlay.js?v=2ad7986c67';
-import { renderGameSettings, setupGameSettings } from './game-settings.js?v=2ad7986c67';
-import { connectOnline, leaveGame, renderRoomList, savedRoom, setLobbyState, setupLobby } from './lobby.js?v=2ad7986c67';
-import { renderOnlineCount, setupOnlineEvents } from './online-events.js?v=2ad7986c67';
-import { setupHistory } from './history.js?v=2ad7986c67';
-import { setupGallery } from './gallery.js?v=2ad7986c67';
-import { setupKeys, setupRuleMenuClose } from './keys.js?v=2ad7986c67';
-import { setupRelayControls } from './relay.js?v=2ad7986c67';
-import { setupTelephoneControls } from './telephone.js?v=2ad7986c67';
+import { $, Cfg, D, S, Sound, Store, app, paintIcons, show } from './core.js?v=018f55fc69';
+import { askLeaveGame, modals, setupConfirm, setupReference } from './modal.js?v=018f55fc69';
+import { applyDisplaySettings, setupSettings, syncSettingsUI } from './settings.js?v=018f55fc69';
+import { renderSoloOptions, renderStats, renderTutorial, setupSoloScreen, setupTutorial, tut } from './menus.js?v=018f55fc69';
+import { layoutAside, relayoutFeed, renderRecent, setAsideOpen } from './feed.js?v=018f55fc69';
+import { buildToolbar, ensurePaint, layoutStage, syncToolbar } from './canvas.js?v=018f55fc69';
+import { setupGuessbar } from './guess.js?v=018f55fc69';
+import { render } from './render.js?v=018f55fc69';
+import { placeCanvasTop, placeGuessFeed, placeSoloActions, renderRoomCreateOptions, setupOverlayEvents, setupRoomCreate, syncGuessbarSpace } from './overlay.js?v=018f55fc69';
+import { renderGameSettings, setupGameSettings } from './game-settings.js?v=018f55fc69';
+import { connectOnline, leaveGame, renderRoomList, savedRoom, setLobbyState, setupLobby } from './lobby.js?v=018f55fc69';
+import { renderOnlineCount, setupOnlineEvents } from './online-events.js?v=018f55fc69';
+import { setupHistory } from './history.js?v=018f55fc69';
+import { setupGallery } from './gallery.js?v=018f55fc69';
+import { setupKeys, setupRuleMenuClose } from './keys.js?v=018f55fc69';
+import { setupRelayControls } from './relay.js?v=018f55fc69';
+import { setupTelephoneControls } from './telephone.js?v=018f55fc69';
 
 var w = window;
 
