@@ -6,9 +6,9 @@
  * 角色（game.you.role）：guesser 猜題者／drawer 正在畫／painter 等下一棒的畫家／pending 下一題才加入／spectator 觀戰
  */
 
-import { $, D, S, Sound, app, esc, netNow, secsLeft, toast } from './core.js?v=cf0135ea09';
-import { askConfirm } from './modal.js?v=cf0135ea09';
-import { reactionBarHtml } from './overlay.js?v=cf0135ea09';
+import { $, D, S, Sound, app, esc, netNow, secsLeft, toast } from './core.js?v=d28cbf0390';
+import { askConfirm } from './modal.js?v=d28cbf0390';
+import { reactionBarHtml } from './overlay.js?v=d28cbf0390';
 
 var w = window;
 function t(key, params) { return w.I18N.t(key, params); }

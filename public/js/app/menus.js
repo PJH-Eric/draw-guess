@@ -1,7 +1,7 @@
 /* ===== app/menus.js — 教學、戰績與單機設定畫面 ===== */
 
-import { $, D, ME, S, Sound, Store, Words, app, esc, show, toast } from './core.js?v=cf0135ea09';
-import { soloRefresh, startSolo, withWordPack } from './solo.js?v=cf0135ea09';
+import { $, D, ME, S, Sound, Store, Words, app, esc, show, toast } from './core.js?v=d28cbf0390';
+import { soloRefresh, startSolo, withWordPack } from './solo.js?v=d28cbf0390';
 
 var w = window;
 
