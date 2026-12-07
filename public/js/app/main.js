@@ -1,22 +1,22 @@
 /* ===== app/main.js — 啟動 ===== */
 
-import { $, Cfg, D, S, Sound, Store, app, paintIcons, show } from './core.js?v=d28cbf0390';
-import { askLeaveGame, modals, setupConfirm, setupReference } from './modal.js?v=d28cbf0390';
-import { applyDisplaySettings, setupSettings, syncSettingsUI } from './settings.js?v=d28cbf0390';
-import { renderSoloOptions, renderStats, renderTutorial, setupSoloScreen, setupTutorial, tut } from './menus.js?v=d28cbf0390';
-import { layoutAside, relayoutFeed, renderRecent, setAsideOpen } from './feed.js?v=d28cbf0390';
-import { buildToolbar, ensurePaint, layoutStage, syncToolbar } from './canvas.js?v=d28cbf0390';
-import { setupGuessbar } from './guess.js?v=d28cbf0390';
-import { render } from './render.js?v=d28cbf0390';
-import { placeCanvasTop, placeGuessFeed, placeSoloActions, renderRoomCreateOptions, setupOverlayEvents, setupRoomCreate, syncGuessbarSpace } from './overlay.js?v=d28cbf0390';
-import { renderGameSettings, setupGameSettings } from './game-settings.js?v=d28cbf0390';
-import { connectOnline, leaveGame, renderRoomList, savedRoom, setLobbyState, setupLobby } from './lobby.js?v=d28cbf0390';
-import { renderOnlineCount, setupOnlineEvents } from './online-events.js?v=d28cbf0390';
-import { setupHistory } from './history.js?v=d28cbf0390';
-import { setupGallery } from './gallery.js?v=d28cbf0390';
-import { setupKeys, setupRuleMenuClose } from './keys.js?v=d28cbf0390';
-import { setupRelayControls } from './relay.js?v=d28cbf0390';
-import { setupTelephoneControls } from './telephone.js?v=d28cbf0390';
+import { $, Cfg, D, S, Sound, Store, app, paintIcons, show } from './core.js?v=887feac7d1';
+import { askLeaveGame, modals, setupConfirm, setupReference } from './modal.js?v=887feac7d1';
+import { applyDisplaySettings, setupSettings, syncSettingsUI } from './settings.js?v=887feac7d1';
+import { renderSoloOptions, renderStats, renderTutorial, setupSoloScreen, setupTutorial, tut } from './menus.js?v=887feac7d1';
+import { layoutAside, relayoutFeed, renderRecent, setAsideOpen } from './feed.js?v=887feac7d1';
+import { buildToolbar, ensurePaint, layoutStage, syncToolbar } from './canvas.js?v=887feac7d1';
+import { setupGuessbar } from './guess.js?v=887feac7d1';
+import { render } from './render.js?v=887feac7d1';
+import { placeCanvasTop, placeGuessFeed, placeSoloActions, renderRoomCreateOptions, setupOverlayEvents, setupRoomCreate, syncGuessbarSpace } from './overlay.js?v=887feac7d1';
+import { renderGameSettings, setupGameSettings } from './game-settings.js?v=887feac7d1';
+import { connectOnline, leaveGame, renderRoomList, savedRoom, setLobbyState, setupLobby } from './lobby.js?v=887feac7d1';
+import { renderOnlineCount, setupOnlineEvents } from './online-events.js?v=887feac7d1';
+import { setupHistory } from './history.js?v=887feac7d1';
+import { setupGallery } from './gallery.js?v=887feac7d1';
+import { setupKeys, setupRuleMenuClose } from './keys.js?v=887feac7d1';
+import { setupRelayControls } from './relay.js?v=887feac7d1';
+import { setupTelephoneControls } from './telephone.js?v=887feac7d1';
 
 var w = window;
 
@@ -73,7 +73,7 @@ export function init() {
   $('b-online').addEventListener('click', function () { Sound.play('click'); app.lobbyMode = 'classic'; show('s-lobby'); connectOnline(); });
   /* 接力模式：只有線上，進的是只列接力房的大廳 */
   $('b-relay').addEventListener('click', function () { Sound.play('click'); app.lobbyMode = 'relay'; show('s-lobby'); connectOnline(); });
-  /* 畫圖傳話（Beta）：只有線上，3–5 人，有自己的大廳 */
+  /* 畫圖傳話：只有線上，3–5 人，有自己的大廳 */
   $('b-telephone').addEventListener('click', function () { Sound.play('click'); app.lobbyMode = 'telephone'; show('s-lobby'); connectOnline(); });
   $('b-help').addEventListener('click', function () { Sound.play('click'); tut.index = 0; show('s-help'); renderTutorial(); });
   $('b-stats').addEventListener('click', function () { Sound.play('click'); renderStats(); show('s-stats'); });

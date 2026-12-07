@@ -2365,7 +2365,7 @@ body.reduced-motion .relay-cheer,body.reduced-motion .relay-typing{animation:non
 }
 
 /* >>> parts/88-telephone.css */
-/* ---------- 畫圖傳話（Beta） ----------
+/* ---------- 畫圖傳話 ----------
  * 主色是 rose（玫瑰）：首頁入口、大廳說明、房間徽章、傳話順序都用同一個色系，
  * 跟一般模式（grape）、接力模式（peach）一眼分得開。
  * 版面元件大多沿用接力的樣式（relay-*），這裡只換顏色並補上這個模式自己的元件。 */

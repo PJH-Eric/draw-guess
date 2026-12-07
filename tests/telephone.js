@@ -1,5 +1,5 @@
 /*
- * tests/telephone.js — 畫圖傳話（Beta）規則核心的單元測試
+ * tests/telephone.js — 畫圖傳話規則核心的單元測試
  *
  *   node tests/telephone.js
  *

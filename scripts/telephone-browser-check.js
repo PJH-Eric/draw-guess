@@ -1,5 +1,5 @@
 /*
- * scripts/telephone-browser-check.js — 畫圖傳話（Beta）的瀏覽器巡檢
+ * scripts/telephone-browser-check.js — 畫圖傳話的瀏覽器巡檢
  * 執行：node scripts/telephone-browser-check.js            （會自己啟動 server.js 與無頭 Chrome）
  *       STOP_AFTER=setup node scripts/telephone-browser-check.js   只跑到等待畫面
  *       TP_SIZES=few 只截基準尺寸（快速確認流程）
@@ -384,7 +384,7 @@ async function main() {
 
   /* ---------------- 1. 首頁與大廳 ---------------- */
   console.log('\n【首頁與畫圖傳話大廳】');
-  check('首頁有「畫圖傳話（Beta）」入口', await host.eval('var b=document.getElementById("b-telephone"); return !!b && /畫圖傳話/.test(b.textContent);'));
+  check('首頁有「畫圖傳話」入口', await host.eval('var b=document.getElementById("b-telephone"); return !!b && b.textContent.trim() === \'畫圖傳話\';'));
   check('首頁沒有你出我畫他猜', await host.eval('return !document.getElementById("b-pickdraw") && !/你出我畫他猜/.test(document.body.innerText);'));
   await sweep(host, '01-首頁', { one: !process.env.TP_HOME_ALL });
 

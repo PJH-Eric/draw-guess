@@ -1204,10 +1204,10 @@ I18N.register("zh-Hant", {
   "difficulty.3": "Hard"
 });
 
-I18N.register("zh-Hant", { "meta.description": "免費免下載的你畫我猜，輪流當畫家用畫筆、形狀與油漆桶畫出題目，猜中搶積分。新推出接力模式大家輪流接力作畫給一人猜，以及畫圖傳話（Beta）一張畫接一張傳下去、最後一人猜答案再揭曉整串。支援觀戰，手機平板都能玩。", "tool.undoTitle": "復原（Ctrl+Z）", "tool.redoTitle": "重做（Ctrl+Y）" }).register("en", { "meta.description": "Draw clues and guess answers with friends online, or practice solo. Try Relay, where everyone draws in turns for one guesser, and Draw Telephone (Beta), where each player redraws the previous drawing and the last one guesses before the whole chain is revealed. Free on phones, tablets and computers.", "tool.undoTitle": "Undo (Ctrl+Z)", "tool.redoTitle": "Redo (Ctrl+Y)" });
+I18N.register("zh-Hant", { "meta.description": "免費免下載的你畫我猜，輪流當畫家用畫筆、形狀與油漆桶畫出題目，猜中搶積分。新推出接力模式大家輪流接力作畫給一人猜，以及畫圖傳話一張畫接一張傳下去、最後一人猜答案再揭曉整串。支援觀戰，手機平板都能玩。", "tool.undoTitle": "復原（Ctrl+Z）", "tool.redoTitle": "重做（Ctrl+Y）" }).register("en", { "meta.description": "Draw clues and guess answers with friends online, or practice solo. Try Relay, where everyone draws in turns for one guesser, and Draw Telephone, where each player redraws the previous drawing and the last one guesses before the whole chain is revealed. Free on phones, tablets and computers.", "tool.undoTitle": "Undo (Ctrl+Z)", "tool.redoTitle": "Redo (Ctrl+Y)" });
 
-I18N.register("zh-Hant", { "meta.title": "你畫我猜｜免費線上多人畫圖猜謎・接力模式・畫圖傳話（Beta）", "meta.desc": "免費免下載的你畫我猜，輪流當畫家用畫筆、形狀與油漆桶畫出題目，猜中搶積分。新推出接力模式大家輪流接力作畫給一人猜，以及畫圖傳話（Beta）一張畫接一張傳下去、最後一人猜答案再揭曉整串。支援觀戰，手機平板都能玩。" })
-  .register("en", { "meta.title": "Draw & Guess | Free Online Drawing Game + Relay & Draw Telephone (Beta)", "meta.desc": "Draw clues and guess answers with friends online, or practice solo. Try Relay, where everyone draws in turns for one guesser, and Draw Telephone (Beta), where each player redraws the previous drawing and the last one guesses before the whole chain is revealed. Free on phones, tablets and computers." });
+I18N.register("zh-Hant", { "meta.title": "你畫我猜｜免費線上多人畫圖猜謎・接力模式・畫圖傳話", "meta.desc": "免費免下載的你畫我猜，輪流當畫家用畫筆、形狀與油漆桶畫出題目，猜中搶積分。新推出接力模式大家輪流接力作畫給一人猜，以及畫圖傳話一張畫接一張傳下去、最後一人猜答案再揭曉整串。支援觀戰，手機平板都能玩。" })
+  .register("en", { "meta.title": "Draw & Guess | Free Online Drawing Game + Relay & Draw Telephone", "meta.desc": "Draw clues and guess answers with friends online, or practice solo. Try Relay, where everyone draws in turns for one guesser, and Draw Telephone, where each player redraws the previous drawing and the last one guesses before the whole chain is revealed. Free on phones, tablets and computers." });
 
 // 由繁體中文介面字典轉換；動態參數（暱稱、分數等）維持原值。
 (function (root) {
@@ -1804,11 +1804,11 @@ I18N.register("zh-Hant", { "meta.title": "你畫我猜｜免費線上多人畫�
     "difficulty.1": "简单",
     "difficulty.2": "普通",
     "difficulty.3": "困难",
-    "meta.description": "免费免下载的你画我猜，轮流当画家用画笔、形状与油漆桶画出题目，猜中抢积分。新推出接力模式大家轮流接力作画给一人猜，以及画图传话（Beta）一张画接一张传下去、最后一人猜答案再揭晓整串。支援观战，手机平板都能玩。",
+    "meta.description": "免费免下载的你画我猜，轮流当画家用画笔、形状与油漆桶画出题目，猜中抢积分。新推出接力模式大家轮流接力作画给一人猜，以及画图传话一张画接一张传下去、最后一人猜答案再揭晓整串。支援观战，手机平板都能玩。",
     "tool.undoTitle": "复原（Ctrl+Z）",
     "tool.redoTitle": "重做（Ctrl+Y）",
-    "meta.title": "你画我猜｜免费线上多人画图猜谜・接力模式・画图传话（Beta）",
-    "meta.desc": "免费免下载的你画我猜，轮流当画家用画笔、形状与油漆桶画出题目，猜中抢积分。新推出接力模式大家轮流接力作画给一人猜，以及画图传话（Beta）一张画接一张传下去、最后一人猜答案再揭晓整串。支援观战，手机平板都能玩。"
+    "meta.title": "你画我猜｜免费线上多人画图猜谜・接力模式・画图传话",
+    "meta.desc": "免费免下载的你画我猜，轮流当画家用画笔、形状与油漆桶画出题目，猜中抢积分。新推出接力模式大家轮流接力作画给一人猜，以及画图传话一张画接一张传下去、最后一人猜答案再揭晓整串。支援观战，手机平板都能玩。"
   };
   hans['lobby.onlineCount'] = '当前在线：{n} 人';
   if (root.I18N) root.I18N.register('zh-Hans', hans);
@@ -2265,7 +2265,7 @@ I18N.register('zh-Hant', {
   'srv.feed.relaySkip': '{name} disconnected. Their turn was skipped.'
 });
 
-/* 畫圖傳話（Beta）：伺服器訊息（srv.*） */
+/* 畫圖傳話：伺服器訊息（srv.*） */
 I18N.register('zh-Hant', {
   'srv.err.telephoneNeedPlayers': '畫圖傳話至少要 {n} 位玩家才能開始。',
   'srv.err.telephoneDrawSecRange': '每張畫秒數只能選 {list} 秒。',
@@ -2403,7 +2403,7 @@ I18N.register('zh-Hant', {
   'srv.feed.telephoneRules': 'The host changed the rules: {rounds} rounds, {draw} s per drawing, {guess} s to guess.'
 });
 
-/* 畫圖傳話（Beta）：介面文字（含接力的教學頁） */
+/* 畫圖傳話：介面文字（含接力的教學頁） */
 I18N.register('zh-Hant', {
   'tut.relay.h': '接力模式',
   'tut.relay.step1': '投票選題',
@@ -2412,8 +2412,8 @@ I18N.register('zh-Hant', {
   'tut.relay.b1': '<p>線上 3–8 人一起玩。每題一人猜，其餘玩家從 4 個候選題投票，再依序接力畫同一張圖，最多三圈。</p>',
   'tut.relay.b2': '<p>每一棒一定畫滿秒數；輪到你時手機會震動、畫面出現「換你畫！」。沒在畫的畫家可以互相聊天、丟表情，猜題者都看不到。</p>',
   'tut.relay.b3': '<p>猜題者隨時可猜、次數不限，可以自己按提示或放棄。越早的棒次猜中分數越高，猜題者與當下作畫的畫家同分。</p>',
-  'telephone.home': '畫圖傳話（Beta）',
-  'telephone.name': '畫圖傳話（Beta）',
+  'telephone.home': '畫圖傳話',
+  'telephone.name': '畫圖傳話',
   'telephone.badge': '傳話',
   'telephone.lobbyNote': '開頭的人選題作畫，下一個人只看上一張畫再畫一張，一路傳下去，最後一人猜答案，再一起揭曉整串。3–5 人。',
   'telephone.hostDesc': '設定每張畫秒數、猜答案秒數與輪次，再把房號或邀請連結傳給朋友。3–5 人。',
@@ -2538,7 +2538,7 @@ I18N.register('zh-Hant', {
   'telephone.reveal.midHit': '自己猜中 +{n}（錯 {wrong} 次）',
   'telephone.can.midGuess': '交出畫了！可以猜原本的題目，猜中 +{n}，每猜錯一次少 10 分。',
   'telephone.away': '輪到的人斷線了，最多等 5 秒・',
-  'tut.telephone.h': '畫圖傳話（Beta）',
+  'tut.telephone.h': '畫圖傳話',
   'tut.telephone.step1': '選題與接畫',
   'tut.telephone.step2': '猜題與揭曉',
   'tut.telephone.step3': '計分與提示',
@@ -2553,8 +2553,8 @@ I18N.register('zh-Hant', {
   'tut.relay.b1': '<p>线上 3–8 人一起玩。每题一人猜，其余玩家从 4 个候选题投票，再依序接力画同一张图，最多三圈。</p>',
   'tut.relay.b2': '<p>每一棒一定画满秒数；轮到你时手机会震动、画面出现「换你画！」。没在画的画家可以互相聊天、丢表情，猜题者都看不到。</p>',
   'tut.relay.b3': '<p>猜题者随时可猜、次数不限，可以自己按提示或放弃。越早的棒次猜中分数越高，猜题者与当下作画的画家同分。</p>',
-  'telephone.home': '画图传话（Beta）',
-  'telephone.name': '画图传话（Beta）',
+  'telephone.home': '画图传话',
+  'telephone.name': '画图传话',
   'telephone.badge': '传话',
   'telephone.lobbyNote': '开头的人选题作画，下一个人只看上一张画再画一张，一路传下去，最后一人猜答案，再一起揭晓整串。3–5 人。',
   'telephone.hostDesc': '设定每张画秒数、猜答案秒数与轮次，再把房号或邀请链接传给朋友。3–5 人。',
@@ -2679,7 +2679,7 @@ I18N.register('zh-Hant', {
   'telephone.reveal.midHit': '自己猜中 +{n}（错 {wrong} 次）',
   'telephone.can.midGuess': '交出画了！可以猜原本的题目，猜中 +{n}，每猜错一次少 10 分。',
   'telephone.away': '轮到的人断线了，最多等 5 秒・',
-  'tut.telephone.h': '画图传话（Beta）',
+  'tut.telephone.h': '画图传话',
   'tut.telephone.step1': '选题与接画',
   'tut.telephone.step2': '猜题与揭晓',
   'tut.telephone.step3': '计分与提示',
@@ -2694,8 +2694,8 @@ I18N.register('zh-Hant', {
   'tut.relay.b1': '<p>Online only, 3–8 players. Each round one player is the <b>guesser</b> and everyone else is an <b>artist</b>. Artists vote on one of 4 words, then take turns drawing the same picture, up to three laps.</p>',
   'tut.relay.b2': '<p>Each turn always runs its full time. When it is your turn your phone vibrates and you see “Your turn to draw!”. Artists who are waiting can chat and send reactions; the guesser sees neither.</p>',
   'tut.relay.b3': '<p>The guesser can guess any time with no limit, use hints, or give up. Earlier turns score more, and the guesser and the current artist get the same points.</p>',
-  'telephone.home': 'Draw Telephone (Beta)',
-  'telephone.name': 'Draw Telephone (Beta)',
+  'telephone.home': 'Draw Telephone',
+  'telephone.name': 'Draw Telephone',
   'telephone.badge': 'Telephone',
   'telephone.lobbyNote': 'The first player picks a word and draws it. Each next player sees only the previous drawing and redraws it. The last player guesses, then the whole chain is revealed. 3–5 players.',
   'telephone.hostDesc': 'Set the drawing time, guessing time and rounds, then share the room code or invite link. 3–5 players.',
@@ -2820,7 +2820,7 @@ I18N.register('zh-Hant', {
   'telephone.reveal.midHit': 'Guessed it +{n} ({wrong} wrong)',
   'telephone.can.midGuess': 'Drawing passed! Guess the original word for +{n}; each wrong guess costs 10.',
   'telephone.away': 'The current player disconnected. Waiting up to 5 s · ',
-  'tut.telephone.h': 'Draw Telephone (Beta)',
+  'tut.telephone.h': 'Draw Telephone',
   'tut.telephone.step1': 'Pick and pass',
   'tut.telephone.step2': 'Guess and reveal',
   'tut.telephone.step3': 'Scoring and hints',

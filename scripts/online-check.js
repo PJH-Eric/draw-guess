@@ -800,7 +800,7 @@ async function runRelay() {
   [a, b, c, w, classicLobby, relayLobby].forEach((x) => x.close());
 }
 
-/* ------------------------------------------------------------ 畫圖傳話（Beta） */
+/* ------------------------------------------------------------ 畫圖傳話 */
 
 async function runTelephone() {
   section('畫圖傳話：開房與大廳分流');

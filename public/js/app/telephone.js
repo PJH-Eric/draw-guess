@@ -1,4 +1,4 @@
-/* ===== app/telephone.js — 畫圖傳話（Beta）的對局畫面 =====
+/* ===== app/telephone.js — 畫圖傳話的對局畫面 =====
  *
  * 一般模式與接力模式的畫面程式不動：render／overlay／canvas 只在 game.mode === 'telephone' 時把工作轉到這裡。
  * 這一層只呈現伺服器的投影（TelephoneRules.toPublic）並送出意圖，權限一律看 you.can 與 game.you。
@@ -10,9 +10,9 @@
  * 前面已經畫完的人可以在畫布上即時看後面的人作畫；其他人在傳話中看不到任何畫，畫布被等待卡蓋住；等最後一人猜時，等待卡改成可以左右翻看所有的畫。
  */
 
-import { $, D, S, Sound, app, esc, secsLeft } from './core.js?v=d28cbf0390';
-import { strokesThumb } from './gallery.js?v=d28cbf0390';
-import { chatBlockHtml } from './overlay.js?v=d28cbf0390';
+import { $, D, S, Sound, app, esc, secsLeft } from './core.js?v=887feac7d1';
+import { strokesThumb } from './gallery.js?v=887feac7d1';
+import { chatBlockHtml } from './overlay.js?v=887feac7d1';
 
 var w = window;
 var REACT = { heart: '❤️', laugh: '😂' };

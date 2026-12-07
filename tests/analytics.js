@@ -148,7 +148,7 @@ const views = relay.calls.filter(call => call[1] === 'page_view');
 assert.equal(views.length, 2, '同一個畫面不重送 page_view');
 assert.equal(views[0][2].page_location, 'https://pjh-eric.github.io/test-game/relay#/relay_lobby', '接力大廳用 /relay 虛擬路徑');
 assert.equal(views[1][2].page_location, 'https://pjh-eric.github.io/test-game/relay#/relay_room');
-/* 畫圖傳話（Beta）：事件帶 mode=telephone，大廳／房間的 page_view 走 /telephone 虛擬路徑 */
+/* 畫圖傳話：事件帶 mode=telephone，大廳／房間的 page_view 走 /telephone 虛擬路徑 */
 const tp = client();
 const tpEvents = () => tp.calls.filter(call => call[0] === 'event');
 tp.api.start({ mode: 'telephone', players: 3 }, 'tp-round');

@@ -1,5 +1,5 @@
 /*
- * scripts/final-check.js — 接力模式與畫圖傳話（Beta）最後確認的有界迭代執行器
+ * scripts/final-check.js — 接力模式與畫圖傳話最後確認的有界迭代執行器
  *
  *   node scripts/final-check.js [--max=10]
  *
