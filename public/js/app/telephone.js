@@ -10,9 +10,9 @@
  * 前面已經畫完的人可以在畫布上即時看後面的人作畫；其他人在傳話中看不到任何畫，畫布被等待卡蓋住；等最後一人猜時，等待卡改成可以左右翻看所有的畫。
  */
 
-import { $, D, S, Sound, app, esc, secsLeft } from './core.js?v=887feac7d1';
-import { strokesThumb } from './gallery.js?v=887feac7d1';
-import { chatBlockHtml } from './overlay.js?v=887feac7d1';
+import { $, D, S, Sound, app, esc, secsLeft } from './core.js?v=cb3591a043';
+import { strokesThumb } from './gallery.js?v=cb3591a043';
+import { chatBlockHtml } from './overlay.js?v=cb3591a043';
 
 var w = window;
 var REACT = { heart: '❤️', laugh: '😂' };

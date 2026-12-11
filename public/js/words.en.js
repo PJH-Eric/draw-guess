@@ -9702,5 +9702,74 @@
     'w-job-306': "acupuncturist", // 針灸師
     'w-nature-257': "lavender field", // 薰衣草田
     'w-nature-258': "wild mushroom", // 野菇
+    'w-tech-291': "qrcode", // QR碼
+    'w-tech-292': "nintendo switch", // Switch
+    'w-tech-293': "playstation", // PS5
+    'w-tech-294': "fire alarm", // 火災警報
+    'w-clothes-301': "chef uniform", // 廚師服
+    'w-clothes-302': "camisole", // 吊帶背心
+    'w-clothes-303': "denim vest", // 牛仔背心
+    'w-clothes-304': "gas mask", // 防毒面具
+    'w-clothes-305': "school cap", // 校帽
+    'w-vehicle-266': "taroko express", // 太魯閣號
+    'w-vehicle-267': "car hood", // 引擎蓋
+    'w-vehicle-268': "oil drum", // 油桶
+    'w-vehicle-269': "batmobile", // 蝙蝠車
+    'w-vehicle-270': "hand cart", // 手拉車
+    'w-home-418': "dish dryer", // 烘碗機
+    'w-home-419': "trivet", // 隔熱墊
+    'w-food-502': "mint candy", // 薄荷糖
+    'w-food-503': "fermented tofu", // 豆腐乳
+    'w-food-504': "pickled cucumber", // 醬瓜
+    'w-food-505': "bbq sauce", // 烤肉醬
+    'w-food-506': "salad dressing", // 沙拉醬
+    'w-animal-384': "cockscomb flower", // 雞冠花
+    'w-animal-385': "seabird", // 海鳥
+    'w-body-214': "band-aid", // OK繃
+    'w-body-215': "medicated patch", // 痠痛貼布
+    'w-body-216': "tattoo", // 刺青
+    'w-body-217': "mascara", // 睫毛膏
+    'w-body-218': "hair spray", // 髮膠
+    'w-body-219': "blood bag", // 血袋
+    'w-body-220': "face wash", // 洗面乳
+    'w-body-221': "inhaler", // 吸入器
+    'w-festival-289': "yearbook", // 紀念冊
+    'w-festival-290': "flower arch", // 花拱門
+    'w-festival-291': "graduation photo", // 畢業照
+    'w-festival-292': "antler headband", // 麋鹿角
+    'w-place-344': "cemetery", // 墓園
+    'w-place-345': "guard booth", // 警衛室
+    'w-place-346': "conveyor belt sushi", // 迴轉壽司
+    'w-place-347': "yakiniku restaurant", // 燒肉店
+    'w-place-348': "fish stall", // 魚攤
+    'w-sport-224': "race bib", // 號碼布
+    'w-sport-225': "ankle brace", // 護踝
+    'w-sport-226': "protein powder", // 蛋白粉
+    'w-sport-227': "tactics board", // 戰術板
+    'w-nature-259': "falling rocks", // 落石
+    'w-idiom-265': "stone-faced chicken", // 呆若木雞
+    'w-idiom-266': "silent crows", // 鴉雀無聲
+    'w-idiom-267': "whale swallows silkworm", // 鯨吞蠶食
+    'w-idiom-268': "horse nonstop", // 馬不停蹄
+    'w-idiom-269': "melon field", // 瓜田李下
+    'w-idiom-270': "books to the rafters", // 汗牛充棟
+    'w-idiom-271': "apricot over wall", // 紅杏出牆
+    'w-geography-342': "edinburgh", // 愛丁堡
+    'w-geography-343': "helsinki", // 赫爾辛基
+    'w-geography-344': "oslo", // 奧斯陸
+    'w-geography-345': "british museum", // 大英博物館
+    'w-geography-346': "westminster abbey", // 西敏寺
+    'w-geography-347': "saint petersburg", // 聖彼得堡
+    'w-culture-171': "simuwu ding", // 司母戊鼎
+    'w-culture-172': "roman aqueduct", // 羅馬水道
+    'w-hobby-157': "kevin durant", // 杜蘭特
+    'w-job-307': "ramen chef", // 拉麵師傅
+    'w-taiwan-301': "squid soup", // 魷魚羹
+    'w-taiwan-302': "cuttlefish soup", // 花枝羹
+    'w-taiwan-303': "hei song soda", // 黑松汽水
+    'w-taiwan-304': "honey sweet potato", // 蜜地瓜
+    'w-taiwan-305': "mian cha", // 麵茶
+    'w-food-507': "salt water chicken", // 鹽水雞
+    'w-festival-293': "new year fireworks", // 跨年煙火
   };
 }));

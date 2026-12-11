@@ -1,11 +1,11 @@
 /* ===== app/render.js — 對局畫面渲染 ===== */
 
-import { $, D, S, app, esc, secsLeft } from './core.js?v=887feac7d1';
-import { renderReference } from './modal.js?v=887feac7d1';
-import { sizeCanvas } from './canvas.js?v=887feac7d1';
-import { renderAside, renderControls, renderOverlay } from './overlay.js?v=887feac7d1';
-import { isRelayGame, relayPhaseLabel, relayStripHtml, relayTick, renderRelayWordbar } from './relay.js?v=887feac7d1';
-import { isTelephoneGame, renderTelephoneWordbar, telephonePhaseColor, telephonePhaseLabel, telephoneStripHtml, telephoneTick } from './telephone.js?v=887feac7d1';
+import { $, D, S, app, esc, secsLeft } from './core.js?v=cb3591a043';
+import { renderReference } from './modal.js?v=cb3591a043';
+import { sizeCanvas } from './canvas.js?v=cb3591a043';
+import { renderAside, renderControls, renderOverlay } from './overlay.js?v=cb3591a043';
+import { isRelayGame, relayPhaseLabel, relayStripHtml, relayTick, renderRelayWordbar } from './relay.js?v=cb3591a043';
+import { isTelephoneGame, renderTelephoneWordbar, telephonePhaseColor, telephonePhaseLabel, telephoneStripHtml, telephoneTick } from './telephone.js?v=cb3591a043';
 
 var w = window;
 
