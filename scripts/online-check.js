@@ -28,6 +28,7 @@ const path = require('path');
 const { io } = require('socket.io-client');
 
 const Rules = require('../public/js/rules.js');
+const Words = require('../public/js/words.js');
 
 const PORT = Number(process.env.CHECK_PORT || 3131);
 const BASE = 'http://127.0.0.1:' + PORT;
@@ -169,7 +170,7 @@ async function run() {
   const health = await startServer();
   check('/health 回報服務正常', health && health.ok === true, JSON.stringify(health));
   check('/health 說得出服務名稱', health.service === 'draw-guess', health.service);
-  check('/health 回報題庫大小', health.words === 5757, health.words);
+  check('/health 回報題庫大小', health.words === Words.LIST.length, health.words);
   const pageOrigin = await fetch(BASE + '/health', { headers: { Origin: 'https://pjh-eric.github.io' } });
   check('GitHub Pages 可跨來源連線', pageOrigin.headers.get('access-control-allow-origin') === 'https://pjh-eric.github.io');
   const renderOrigin = await fetch(BASE + '/health', { headers: { Origin: 'https://draw-guess.onrender.com' } });
