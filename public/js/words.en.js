@@ -9771,5 +9771,49 @@
     'w-taiwan-305': "mian cha", // 麵茶
     'w-food-507': "salt water chicken", // 鹽水雞
     'w-festival-293': "new year fireworks", // 跨年煙火
+    'w-home-420': "toilet lid", // 馬桶蓋
+    'w-home-421': "service bell", // 服務鈴
+    'w-home-422': "tape dispenser", // 膠帶台
+    'w-home-423': "glue stick", // 口紅膠
+    'w-home-424': "ziplock bag", // 夾鏈袋
+    'w-home-425': "baby bottle brush", // 奶瓶刷
+    'w-home-426': "thread spool", // 線軸
+    'w-home-427': "sock hanger", // 晾襪架
+    'w-home-428': "drink carrier bag", // 飲料提袋
+    'w-home-429': "cat flap", // 貓門
+    'w-home-430': "combination lock", // 密碼鎖
+    'w-home-431': "litter picker", // 垃圾夾
+    'w-home-432': "lint roller", // 除塵滾輪
+    'w-home-433': "telescopic ladder", // 伸縮梯
+    'w-food-508': "double yolk egg", // 雙黃蛋
+    'w-food-509': "sandwich cookie", // 夾心餅乾
+    'w-food-510': "milk carton", // 牛奶盒
+    'w-food-511': "bow tie pasta", // 蝴蝶麵
+    'w-food-512': "macaroni", // 通心粉
+    'w-food-513': "chocolate fondue", // 巧克力鍋
+    'w-clothes-306': "ripped jeans", // 破洞褲
+    'w-clothes-307': "newspaper hat", // 報紙帽
+    'w-clothes-308': "tool belt", // 工具腰帶
+    'w-clothes-309': "luggage tag", // 行李吊牌
+    'w-tech-295': "play button", // 播放鍵
+    'w-tech-296': "pause button", // 暫停鍵
+    'w-tech-297': "earbud case", // 耳機盒
+    'w-tech-298': "flip clock", // 翻頁鐘
+    'w-vehicle-271': "double yellow lines", // 雙黃線
+    'w-vehicle-272': "u turn sign", // 迴轉標誌
+    'w-vehicle-273': "bus hand strap", // 公車拉環
+    'w-vehicle-274': "airplane window", // 飛機窗
+    'w-vehicle-275': "tire tracks", // 輪胎印
+    'w-vehicle-276': "parking barrier", // 停車桿
+    'w-vehicle-277': "wheel clamp", // 車輪鎖
+    'w-place-349': "no smoking sign", // 禁菸標誌
+    'w-place-350': "drain grate", // 水溝蓋
+    'w-place-351': "fire escape", // 逃生梯
+    'w-fun-277': "watercolor set", // 水彩盒
+    'w-fun-278': "fidget spinner", // 手指陀螺
+    'w-fun-279': "inflatable hopping horse", // 跳跳馬
+    'w-body-222': "floss pick", // 牙線棒
+    'w-body-223': "cooling gel patch", // 退熱貼
+    'w-festival-294': "confetti popper", // 彩帶炮
   };
 }));

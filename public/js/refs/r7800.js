@@ -373,7 +373,11 @@
   Object.assign(R, K.N({
     '開船': Q(boat), '路邊攔車': Q(station), '船票': Q(shipTicket), '登機證': Q(boarding), '飛機場': Q(airport), '校車站': Q(busstop),
     '排球網': Q(volley), '羽球網': Q(badminton), '田徑場': Q(track), '跳高桿': Q(hj), '足球襪': Q(shoe), '啞鈴組': Q(bag),
-    '運動毛巾': Q(towel), '泳鏡盒': Q(swimcap), '游泳池梯': Q(ring), '水球門': Q(board), '滑板鞋': Q(skateshoe), '頒獎台': Q(podium),
+    '運動毛巾': Q(towel), '泳鏡盒': Q(swimcap), '游泳池梯': Q([
+      '@bg s', '@gr b 640', '-k34|M268 824L268 236Q268 119 397 119M732 824L732 236Q732 119 861 119',
+      '-w34|M285 305L715 305M285 463L715 463M285 621L715 621M285 779L715 779',
+      '-s16|M78 868Q168 818 258 868Q348 918 438 868M569 900Q659 850 749 900Q839 950 929 900'
+    ]), '水球門': Q(board), '滑板鞋': Q(skateshoe), '頒獎台': Q(podium),
     '籃球賽': Q(basket), '足球賽': Q(soccer), '烏雲密布': Q(darkcloud), '大雪': Q(snow), '細雨': Q(drizzle), '晴朗無雲': Q(storm),
     '大漠': Q(desert), '海天一色': Q(seasky), '星辰': Q(stars), '夜色': Q(night), '遠山': Q(farmtn), '青山': Q(greenmtn),
     '綠水': Q(greenwater), '山水': Q(sansui), '池水': Q(pond), '溪水': Q(stream), '紫色花田': Q(bud), '石榴樹': Q(wutong),
