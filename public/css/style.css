@@ -1811,6 +1811,12 @@ body.solo-mode .toolrow-misc:has(> .solo-file-actions) > .toolscroll{flex:0 1 au
   .stage{align-items:flex-start}
 }
 
+/* 矮橫向：大廳左側讓出聊天鈕的位置，不壓到開房鍵 */
+@media (orientation:landscape) and (max-height:500px){
+  .screen#s-lobby{padding-left:calc(80px + var(--safe-l))}
+  .screen#s-lobby .panel{padding-bottom:20px}
+}
+
 /* >>> parts/70-feed-tools.css */
 /* ================================================================
  * 猜題流（#guess-feed）：猜題者與觀戰者看得到，畫家的工具列佔著同一塊位置所以不顯示。
