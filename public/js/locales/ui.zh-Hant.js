@@ -433,6 +433,8 @@ I18N.register("zh-Hant", {
   "stats.empty.text": "畫一張或打一局，這裡就會開始記錄。",
   "stats.empty.title": "還沒有戰績",
   "stats.winRate": "勝率",
+  "stroke.demo": "按住畫布拖曳，就能畫出線條",
+  "stroke.skip": "略過示範",
   "telephone.alt.drawing": "{name} 的畫",
   "telephone.answer.placeholder": "這張畫是什麼？",
   "telephone.answer.send": "送出答案",

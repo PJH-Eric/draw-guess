@@ -2405,6 +2405,8 @@ I18N.register('zh-Hant', {
 
 /* 畫圖傳話：介面文字（含接力的教學頁） */
 I18N.register('zh-Hant', {
+  'stroke.demo': '按住畫布拖曳，就能畫出線條',
+  'stroke.skip': '略過示範',
   'tut.relay.h': '接力模式',
   'tut.relay.step1': '投票選題',
   'tut.relay.step2': '輪流接棒',
@@ -2546,6 +2548,8 @@ I18N.register('zh-Hant', {
   'tut.telephone.b2': '<p><b>最後一個人</b>只看上一張畫猜答案，寫完就一起揭曉整串，看題目怎麼走樣。每一格都可以按愛心或大笑，被按最多的人拿「最好笑」。</p>',
   'tut.telephone.b3': '<p>猜對時整串的人都得分，越前面越高（300 到 100）。猜的人可以用提示或偷看前面的畫，但整串得分都會打折。中間的人交出畫後也可以猜原本的題目，猜中 50 分起、每猜錯一次少 10 分。傳話中聊天先關閉。</p>'
 }).register('zh-Hans', {
+  'stroke.demo': '按住画布拖曳，就能画出线条',
+  'stroke.skip': '略过示范',
   'tut.relay.h': '接力模式',
   'tut.relay.step1': '投票选题',
   'tut.relay.step2': '轮流接棒',
@@ -2687,6 +2691,8 @@ I18N.register('zh-Hant', {
   'tut.telephone.b2': '<p><b>最后一个人</b>只看上一张画猜答案，写完就一起揭晓整串，看题目怎么走样。每一格都可以按爱心或大笑，被按最多的人拿「最好笑」。</p>',
   'tut.telephone.b3': '<p>猜对时整串的人都得分，越前面越高（300 到 100）。猜的人可以用提示或偷看前面的画，但整串得分都会打折。中间的人交出画后也可以猜原本的题目，猜中 50 分起、每猜错一次少 10 分。传话中聊天先关闭。</p>'
 }).register('en', {
+  'stroke.demo': 'Press and drag on the canvas to draw',
+  'stroke.skip': 'Skip demo',
   'tut.relay.h': 'Relay',
   'tut.relay.step1': 'Vote on a prompt',
   'tut.relay.step2': 'Take turns drawing',

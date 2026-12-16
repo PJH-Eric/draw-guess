@@ -825,6 +825,19 @@ body.big-tools .fillbox{min-height:56px}
 .sum-list li[data-k=guess][data-mine=true]{border-left-color:var(--mint-d);background:var(--mint-tint);color:var(--ink)}
 .sum-empty{margin:8px 2px;font-size:.79rem;color:var(--ink-soft)}
 
+/* 第一筆示範：只有「略過」收得到點擊，其餘讓手指直接畫到畫布上 */
+.stroke-demo{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:12px;pointer-events:none;text-align:center}
+.stroke-demo[hidden]{display:none}
+.stroke-demo svg{width:min(64%,260px);height:auto;overflow:visible}
+.stroke-demo-line{fill:none;stroke:var(--grape-t);stroke-width:7;stroke-linecap:round;stroke-dasharray:100;animation:stroke-demo-line 2.6s ease-in-out infinite}
+.stroke-demo-finger{fill:var(--peach);stroke:var(--ink);stroke-width:3;offset-path:path("M20 80C45 20 70 20 90 60S140 100 180 30");animation:stroke-demo-finger 2.6s ease-in-out infinite}
+.stroke-demo p{margin:0;padding:4px 12px;border-radius:12px;background:rgba(255,255,255,.88);color:var(--ink-deep);font-weight:900}
+.stroke-demo .btn3d{min-height:44px;pointer-events:auto}
+@keyframes stroke-demo-line{0%{stroke-dashoffset:100}70%,100%{stroke-dashoffset:0}}
+@keyframes stroke-demo-finger{0%{offset-distance:0}70%,100%{offset-distance:100%}}
+body.reduced-motion .stroke-demo-line,body.reduced-motion .stroke-demo-finger{animation:none;offset-distance:100%}
+@media (prefers-reduced-motion:reduce){.stroke-demo-line,.stroke-demo-finger{animation:none;offset-distance:100%}}
+
 /* >>> parts/40-room.css */
 /* ---------- 等待畫面中央的「房間設定」卡 ----------
    以前這張卡沒有自己的樣式，h4 與每一列全部黏在一起，看起來很擠。
@@ -1741,7 +1754,9 @@ body .lc-root{
     gap:8px 22px;max-width:860px;padding:calc(64px + var(--safe-t)) 18px 12px;text-align:center;
   }
   #s-home .logo{grid-column:1;grid-row:1;margin:0 auto;max-width:320px;width:100%}
-  #s-home .home-btns{grid-column:2;grid-row:1 / span 2;gap:9px;max-width:none;width:100%}
+  #s-home .home-btns{grid-column:2;grid-row:1 / span 2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 10px;max-width:none;width:100%}
+  #s-home .home-btns .btn3d.big{min-height:64px;padding-inline:8px;font-size:1rem}
+  #s-home .home-row{grid-column:1 / -1}
   #s-home .home-note{grid-column:1;grid-row:2;margin:0;font-size:.78rem;line-height:1.55}
 }
 

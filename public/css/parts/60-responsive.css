@@ -534,7 +534,9 @@ body .lc-root{
     gap:8px 22px;max-width:860px;padding:calc(64px + var(--safe-t)) 18px 12px;text-align:center;
   }
   #s-home .logo{grid-column:1;grid-row:1;margin:0 auto;max-width:320px;width:100%}
-  #s-home .home-btns{grid-column:2;grid-row:1 / span 2;gap:9px;max-width:none;width:100%}
+  #s-home .home-btns{grid-column:2;grid-row:1 / span 2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 10px;max-width:none;width:100%}
+  #s-home .home-btns .btn3d.big{min-height:64px;padding-inline:8px;font-size:1rem}
+  #s-home .home-row{grid-column:1 / -1}
   #s-home .home-note{grid-column:1;grid-row:2;margin:0;font-size:.78rem;line-height:1.55}
 }
 

@@ -9,6 +9,7 @@
     nick: 'dg_nick',
     clientId: 'dg_client',
     tutorialDone: 'dg_tutorial',
+    firstStroke: 'dg_first_stroke',
     diff: 'dg_diff',
     category: 'dg_category',
     wordLang: 'dg_word_lang',
@@ -147,6 +148,8 @@
        線上房間的規則存在伺服器上，所以這裡不再需要記練習次數與每題秒數。 */
     diff: function (v) { if (v === undefined) return getInt(KEY.diff, 0, 0, 3); set(KEY.diff, v); return v; },
     tutorialDone: function (v) { if (v === undefined) return getFlag(KEY.tutorialDone, false); setFlag(KEY.tutorialDone, v); return v; },
+    /* 第一次輪到自己畫時的「第一筆示範」看過沒（畫了第一筆或按略過就算看過） */
+    firstStroke: function (v) { if (v === undefined) return getFlag(KEY.firstStroke, false); setFlag(KEY.firstStroke, v); return v; },
     reduceMotion: function (v) { if (v === undefined) return getFlag(KEY.reduceMotion, false); setFlag(KEY.reduceMotion, v); return v; },
     bigTools: function (v) { if (v === undefined) return getFlag(KEY.bigTools, false); setFlag(KEY.bigTools, v); return v; },
     tool: function (v) { if (v === undefined) return get(KEY.tool, 'pen'); set(KEY.tool, v); return v; },

@@ -477,7 +477,10 @@ async function main() {
     await goto(cdp, BASE);
 
     let info = await cdp.json('window.__probe.layout()');
-    check(v.name + '：第一次進來直接顯示純文字教學', info.activeScreen === 's-help', info.activeScreen);
+    check(v.name + '：第一次進來停在主選單，不強制看教學', info.activeScreen === 's-home', info.activeScreen);
+    await cdp.eval('window.__probe.click("#b-help"); return 1;');
+    await sleep(250);
+    info = await cdp.json('window.__probe.layout()');
     assertLayout('教學', v, info);
     await shot(v.name + '-1-教學');
 
@@ -1010,6 +1013,8 @@ async function main() {
       await goto(cdp, BASE);
       await cdp.eval('window.I18N.setLang(' + JSON.stringify(lang) + '); return 1;');
       await cdp.waitFor('window.I18N.lang === ' + JSON.stringify(lang), 8000, '語系字典載入');
+      await sleep(200);
+      await cdp.eval('window.__probe.click("#b-help"); return 1;');
       await sleep(200);
       assertLayout(tag + ' 教學', v, await cdp.json('window.__probe.layout()'));
       await cdp.eval('window.__probe.click("#b-tut-skip"); return 1;');

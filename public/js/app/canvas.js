@@ -1,10 +1,10 @@
 /* ===== app/canvas.js — 畫布與工具列 ===== */
 
-import { $, D, ME, Paint, Rules, S, Sound, Store, app, toast } from './core.js?v=2253e66932';
-import { telephoneBlockedTip } from './telephone.js?v=2253e66932';
-import { askConfirm } from './modal.js?v=2253e66932';
-import { handleGameEvents, soloRefresh, startSolo, withWordPack } from './solo.js?v=2253e66932';
-import { pushFeed } from './feed.js?v=2253e66932';
+import { $, D, ME, Paint, Rules, S, Sound, Store, app, toast } from './core.js?v=d07ad066a3';
+import { telephoneBlockedTip } from './telephone.js?v=d07ad066a3';
+import { askConfirm } from './modal.js?v=d07ad066a3';
+import { handleGameEvents, soloRefresh, startSolo, withWordPack } from './solo.js?v=d07ad066a3';
+import { pushFeed } from './feed.js?v=d07ad066a3';
 
 var w = window;
 
@@ -40,6 +40,17 @@ export function ensurePaint() {
   app.paint.setColor(Store.color());
   app.paint.setWidth(Store.width());
   return app.paint;
+}
+
+/* 第一筆示範：第一次輪到自己畫時疊在畫布上，不擋下筆；一下筆或按「略過」就收起來，不再出現 */
+export function syncStrokeDemo() {
+  var g = app.view && app.view.game;
+  $('stroke-demo').hidden = !(g && g.you.canDraw) || Store.firstStroke();
+}
+export function setupStrokeDemo() {
+  function done() { Store.firstStroke(true); $('stroke-demo').hidden = true; }
+  $('b-stroke-skip').addEventListener('click', done);
+  $('board').addEventListener('pointerdown', function () { if (!$('stroke-demo').hidden) done(); });
 }
 
 export function sendStroke(stroke) {

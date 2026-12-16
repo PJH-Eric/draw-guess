@@ -1,22 +1,23 @@
 /* ===== app/main.js — 啟動 ===== */
 
-import { $, Cfg, D, S, Sound, Store, app, paintIcons, show } from './core.js?v=2253e66932';
-import { askLeaveGame, modals, setupConfirm, setupReference } from './modal.js?v=2253e66932';
-import { applyDisplaySettings, setupSettings, syncSettingsUI } from './settings.js?v=2253e66932';
-import { renderSoloOptions, renderStats, renderTutorial, setupSoloScreen, setupTutorial, tut } from './menus.js?v=2253e66932';
-import { layoutAside, relayoutFeed, renderRecent, setAsideOpen } from './feed.js?v=2253e66932';
-import { buildToolbar, ensurePaint, layoutStage, syncToolbar } from './canvas.js?v=2253e66932';
-import { setupGuessbar } from './guess.js?v=2253e66932';
-import { render } from './render.js?v=2253e66932';
-import { placeCanvasTop, placeGuessFeed, placeSoloActions, renderRoomCreateOptions, setupOverlayEvents, setupRoomCreate, syncGuessbarSpace } from './overlay.js?v=2253e66932';
-import { renderGameSettings, setupGameSettings } from './game-settings.js?v=2253e66932';
-import { connectOnline, leaveGame, renderRoomList, savedRoom, setLobbyState, setupLobby } from './lobby.js?v=2253e66932';
-import { renderOnlineCount, setupOnlineEvents } from './online-events.js?v=2253e66932';
-import { setupHistory } from './history.js?v=2253e66932';
-import { setupGallery } from './gallery.js?v=2253e66932';
-import { setupKeys, setupRuleMenuClose } from './keys.js?v=2253e66932';
-import { setupRelayControls } from './relay.js?v=2253e66932';
-import { setupTelephoneControls } from './telephone.js?v=2253e66932';
+import { $, Cfg, D, S, Sound, Store, app, paintIcons, show } from './core.js?v=d07ad066a3';
+import { askLeaveGame, modals, setupConfirm, setupReference } from './modal.js?v=d07ad066a3';
+import { applyDisplaySettings, setupSettings, syncSettingsUI } from './settings.js?v=d07ad066a3';
+import { renderSoloOptions, renderStats, renderTutorial, setupSoloScreen, setupTutorial, tut } from './menus.js?v=d07ad066a3';
+import { layoutAside, relayoutFeed, renderRecent, setAsideOpen } from './feed.js?v=d07ad066a3';
+import { buildToolbar, ensurePaint, layoutStage, setupStrokeDemo, syncToolbar } from './canvas.js?v=d07ad066a3';
+import { startSolo } from './solo.js?v=d07ad066a3';
+import { setupGuessbar } from './guess.js?v=d07ad066a3';
+import { render } from './render.js?v=d07ad066a3';
+import { placeCanvasTop, placeGuessFeed, placeSoloActions, renderRoomCreateOptions, setupOverlayEvents, setupRoomCreate, syncGuessbarSpace } from './overlay.js?v=d07ad066a3';
+import { renderGameSettings, setupGameSettings } from './game-settings.js?v=d07ad066a3';
+import { connectOnline, leaveGame, renderRoomList, savedRoom, setLobbyState, setupLobby } from './lobby.js?v=d07ad066a3';
+import { renderOnlineCount, setupOnlineEvents } from './online-events.js?v=d07ad066a3';
+import { setupHistory } from './history.js?v=d07ad066a3';
+import { setupGallery } from './gallery.js?v=d07ad066a3';
+import { setupKeys, setupRuleMenuClose } from './keys.js?v=d07ad066a3';
+import { setupRelayControls } from './relay.js?v=d07ad066a3';
+import { setupTelephoneControls } from './telephone.js?v=d07ad066a3';
 
 var w = window;
 
@@ -67,9 +68,16 @@ export function init() {
   setupTelephoneControls();
   buildToolbar();
   ensurePaint();
+  setupStrokeDemo();
   syncToolbar();
 
-  $('b-solo').addEventListener('click', function () { Sound.play('click'); show('s-solo'); });
+  /* 第一次玩：用預設題庫直接開始，挑完題目就能畫；之後才先進設定頁 */
+  $('b-solo').addEventListener('click', function () {
+    Sound.play('click');
+    if (Store.tutorialDone()) { show('s-solo'); return; }
+    Store.tutorialDone(true);
+    startSolo();
+  });
   $('b-online').addEventListener('click', function () { Sound.play('click'); app.lobbyMode = 'classic'; show('s-lobby'); connectOnline(); });
   /* 接力模式：只有線上，進的是只列接力房的大廳 */
   $('b-relay').addEventListener('click', function () { Sound.play('click'); app.lobbyMode = 'relay'; show('s-lobby'); connectOnline(); });
@@ -114,7 +122,6 @@ export function init() {
   var resume = savedRoom();
   if (entry.room && entry.invite) { show('s-lobby'); connectOnline(); }
   else if (resume && Cfg.isOnlineEnabled()) { app.resumeRoom = resume; show('s-lobby'); connectOnline(); }
-  else if (!Store.tutorialDone()) { tut.index = 0; show('s-help'); renderTutorial(); }
   setupHistory();
 }
 

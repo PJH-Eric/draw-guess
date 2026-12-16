@@ -1,11 +1,11 @@
 /* ===== app/render.js — 對局畫面渲染 ===== */
 
-import { $, D, S, app, esc, secsLeft } from './core.js?v=2253e66932';
-import { renderReference } from './modal.js?v=2253e66932';
-import { sizeCanvas } from './canvas.js?v=2253e66932';
-import { renderAside, renderControls, renderOverlay } from './overlay.js?v=2253e66932';
-import { isRelayGame, relayPhaseLabel, relayStripHtml, relayTick, renderRelayWordbar } from './relay.js?v=2253e66932';
-import { isTelephoneGame, renderTelephoneWordbar, telephonePhaseColor, telephonePhaseLabel, telephoneStripHtml, telephoneTick } from './telephone.js?v=2253e66932';
+import { $, D, S, app, esc, secsLeft } from './core.js?v=d07ad066a3';
+import { renderReference } from './modal.js?v=d07ad066a3';
+import { sizeCanvas, syncStrokeDemo } from './canvas.js?v=d07ad066a3';
+import { renderAside, renderControls, renderOverlay } from './overlay.js?v=d07ad066a3';
+import { isRelayGame, relayPhaseLabel, relayStripHtml, relayTick, renderRelayWordbar } from './relay.js?v=d07ad066a3';
+import { isTelephoneGame, renderTelephoneWordbar, telephonePhaseColor, telephonePhaseLabel, telephoneStripHtml, telephoneTick } from './telephone.js?v=d07ad066a3';
 
 var w = window;
 
@@ -96,6 +96,7 @@ export function render() {
   renderReference();
   renderAside();
   sizeCanvas();
+  syncStrokeDemo();
 }
 
 /* 有投票在進行就顯示橫幅：誰對誰、幾票、剩幾秒；有投票權的人看得到「同意」 */

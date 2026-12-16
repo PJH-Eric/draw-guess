@@ -433,6 +433,8 @@ I18N.register("zh-Hans", {
   "stats.empty.text": "画一张或打一局，这里就会开始记录。",
   "stats.empty.title": "还没有战绩",
   "stats.winRate": "胜率",
+  "stroke.demo": "按住画布拖曳，就能画出线条",
+  "stroke.skip": "略过示范",
   "telephone.alt.drawing": "{name} 的画",
   "telephone.answer.placeholder": "这张画是什么？",
   "telephone.answer.send": "送出答案",

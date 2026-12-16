@@ -433,6 +433,8 @@ I18N.register("en", {
   "stats.empty.text": "Draw something or play a match and your record will show up here.",
   "stats.empty.title": "No stats yet",
   "stats.winRate": "Win rate",
+  "stroke.demo": "Press and drag on the canvas to draw",
+  "stroke.skip": "Skip demo",
   "telephone.alt.drawing": "Drawing by {name}",
   "telephone.answer.placeholder": "What is this drawing?",
   "telephone.answer.send": "Send",
