@@ -1,10 +1,10 @@
 /* ===== app/canvas.js — 畫布與工具列 ===== */
 
-import { $, D, ME, Paint, Rules, S, Sound, Store, app, toast } from './core.js?v=e01dc6609b';
-import { telephoneBlockedTip } from './telephone.js?v=e01dc6609b';
-import { askConfirm } from './modal.js?v=e01dc6609b';
-import { handleGameEvents, soloRefresh, startSolo, withWordPack } from './solo.js?v=e01dc6609b';
-import { pushFeed } from './feed.js?v=e01dc6609b';
+import { $, D, ME, Paint, Rules, S, Sound, Store, app, toast } from './core.js?v=ba02b97ec6';
+import { telephoneBlockedTip } from './telephone.js?v=ba02b97ec6';
+import { askConfirm } from './modal.js?v=ba02b97ec6';
+import { handleGameEvents, soloRefresh, startSolo, withWordPack } from './solo.js?v=ba02b97ec6';
+import { pushFeed } from './feed.js?v=ba02b97ec6';
 
 var w = window;
 

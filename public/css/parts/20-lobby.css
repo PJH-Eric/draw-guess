@@ -78,9 +78,15 @@
   .roomcard .rc-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
   .roomcard .rc-btns .btn3d{width:100%}
 }
+@media (max-width:400px){
+  .lobby-bar #b-lobby-refresh{width:48px;min-width:48px;padding-left:0;padding-right:0;justify-content:center}
+  .lobby-bar #b-lobby-refresh .b3-lbl > span:not(.ico){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+}
 @media (max-width:620px){
   .lobby-bar{margin-top:12px;gap:8px}
-  .lobby-bar .lbl{padding-left:56px}
+  .lobby-bar .lbl{padding-left:56px;flex:1 1 0;min-width:0}
+  /* 重新整理固定靠標題列右側（換行也不掉回左下聊天鈕）；窄螢幕只留圖示，文字仍給讀屏 */
+  .lobby-bar #b-lobby-refresh{margin-left:auto}
   .lobby-actions{gap:10px;margin-top:2px;margin-bottom:2px}
   .lobby-filter{grid-template-columns:minmax(0,1fr);gap:8px;padding:9px}
   .lobby-filter-open{width:100%;min-height:48px}
