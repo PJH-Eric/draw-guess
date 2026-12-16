@@ -130,7 +130,7 @@
     'note': "music note|note|musical note", // 音符
     'microphone': "microphone|mic", // 麥克風
     'camera': "camera", // 相機
-    'trophy': "trophy|cup", // 獎盃
+    'trophy': "trophy|cup|champion cup", // 獎盃
     'computer': "computer|laptop", // 電腦
     'piano': "piano", // 鋼琴
     'bowling': "bowling|bowling ball", // 保齡球
@@ -223,7 +223,7 @@
     'w-animal-77': "sea urchin", // 海膽
     'w-animal-78': "clam", // 蛤蜊
     'w-animal-79': "oyster", // 牡蠣
-    'w-animal-80': "squid|cuttlefish", // 花枝
+    'w-animal-80': "cuttlefish", // 花枝
     'w-animal-81': "toad", // 蟾蜍
     'w-animal-82': "newt|salamander", // 蠑螈
     'w-animal-83': "pangolin", // 穿山甲
@@ -253,7 +253,7 @@
     'w-animal-107': "tuna", // 鮪魚
     'w-animal-108': "donkey", // 驢子
     'w-animal-109': "turkey", // 火雞
-    'w-food-0': "orange|tangerine", // 橘子
+    'w-food-0': "tangerine|mandarin orange", // 橘子
     'w-food-1': "lemon", // 檸檬
     'w-food-2': "cherry", // 櫻桃
     'w-food-3': "tomato", // 番茄
@@ -272,7 +272,7 @@
     'w-food-16': "tangyuan|sweet rice ball", // 湯圓
     'w-food-17': "bao|baozi", // 包子
     'w-food-18': "dumpling|dumplings", // 水餃
-    'w-food-19': "drumstick|chicken leg", // 雞腿
+    'w-food-19': "chicken leg|chicken drumstick", // 雞腿
     'w-food-20': "popcorn", // 爆米花
     'w-food-21': "pear", // 梨子
     'w-food-22': "coconut", // 椰子
@@ -292,7 +292,7 @@
     'w-food-36': "starfruit|star fruit", // 楊桃
     'w-food-37': "blueberry", // 藍莓
     'w-food-38': "persimmon", // 柿子
-    'w-food-39': "radish|daikon", // 白蘿蔔
+    'w-food-39': "daikon|white radish", // 白蘿蔔
     'w-food-40': "potato", // 馬鈴薯
     'w-food-41': "sweet potato", // 地瓜
     'w-food-42': "bell pepper|green pepper", // 青椒
@@ -357,7 +357,7 @@
     'w-food-101': "jam", // 果醬
     'w-food-102': "pistachio", // 開心果
     'w-food-103': "walnut", // 核桃
-    'w-food-104': "sunflower seeds|sunflower seed", // 瓜子
+    'w-food-104': "melon seeds", // 瓜子
     'w-food-105': "cashew", // 腰果
     'w-food-106': "raisin|raisins", // 葡萄乾
     'w-food-107': "almond", // 杏仁
@@ -476,7 +476,7 @@
     'w-home-54': "brush", // 刷子
     'w-home-55': "scale|weighing scale|bathroom scale", // 體重計
     'w-home-56': "map", // 地圖
-    'w-home-57': "cushion|throw pillow", // 抱枕
+    'w-home-57': "throw pillow", // 抱枕
     'w-home-58': "carpet|rug", // 地毯
     'w-home-59': "mosquito coil", // 蚊香
     'w-home-60': "air conditioner|ac", // 冷氣
@@ -491,7 +491,7 @@
     'w-home-69': "saw", // 鋸子
     'w-home-70': "tape measure", // 捲尺
     'w-home-71': "hand fan|folding fan", // 扇子
-    'w-home-72': "blanket|quilt|comforter", // 棉被
+    'w-home-72': "quilt|comforter", // 棉被
     'w-home-73': "heater|space heater", // 暖爐
     'w-home-74': "flower pot|flowerpot", // 花盆
     'w-home-75': "watering can", // 澆花器
@@ -516,7 +516,7 @@
     'w-home-94': "toolbox", // 工具箱
     'w-home-95': "screwdriver", // 螺絲起子
     'w-home-96': "razor|shaver", // 刮鬍刀
-    'w-home-97': "bug zapper|electric fly swatter", // 電蚊拍
+    'w-home-97': "electric fly swatter|mosquito racket", // 電蚊拍
     'w-home-98': "projector", // 投影機
     'w-home-99': "first aid kit|first-aid kit", // 急救箱
     'w-home-100': "cotton swab|q-tip", // 棉花棒
@@ -566,7 +566,7 @@
     'w-home-144': "laundry basket|hamper", // 洗衣籃
     'w-home-145': "garbage bag|trash bag|bin bag", // 垃圾袋
     'w-vehicle-0': "subway|metro|mrt|underground", // 捷運
-    'w-vehicle-1': "taxi|cab", // 計程車
+    'w-vehicle-1': "taxi|cab|yellow taxi", // 計程車
     'w-vehicle-2': "police car|cop car", // 警車
     'w-vehicle-3': "school bus", // 校車
     'w-vehicle-4': "bullet train|high speed rail|high-speed train", // 高鐵
@@ -599,7 +599,7 @@
     'w-vehicle-31': "convertible|cabriolet", // 敞篷車
     'w-vehicle-32': "steam train|steam locomotive", // 蒸汽火車
     'w-vehicle-33': "tour bus|coach", // 遊覽車
-    'w-vehicle-34': "spaceship|spacecraft|space ship", // 太空船
+    'w-vehicle-34': "spaceship|spacecraft|space ship|starship", // 太空船
     'w-vehicle-35': "handcart|cart|wheelbarrow", // 手推車
     'w-vehicle-36': "unicycle|wheelbarrow", // 獨輪車
     'w-vehicle-37': "double-decker bus|double decker|double-decker", // 雙層巴士
@@ -663,7 +663,7 @@
     'w-nature-40': "lake", // 湖泊
     'w-nature-41': "prairie|grassland|steppe", // 草原
     'w-nature-42': "valley", // 山谷
-    'w-nature-43': "cliff", // 懸崖
+    'w-nature-43': "cliff|steep cliff|cliff face", // 懸崖
     'w-nature-44': "glacier", // 冰河
     'w-nature-45': "oasis", // 綠洲
     'w-nature-46': "sand dune|dune", // 沙丘
@@ -712,7 +712,7 @@
     'w-fun-13': "robot", // 機器人
     'w-fun-14': "billiards|pool|snooker", // 撞球
     'w-fun-15': "jianzi|footbag|hacky sack", // 毽子
-    'w-fun-16': "marbles|marble", // 彈珠
+    'w-fun-16': "glass marbles|toy marbles", // 彈珠
     'w-fun-17': "chinese chess|xiangqi", // 象棋
     'w-fun-18': "gashapon|capsule toy", // 扭蛋
     'w-fun-19': "streamer|streamers|ribbon streamer", // 彩帶
@@ -978,7 +978,7 @@
     'w-place-15': "market", // 市場
     'w-place-16': "restaurant", // 餐廳
     'w-place-17': "bookstore|bookshop", // 書店
-    'w-place-18': "playground|schoolyard", // 操場
+    'w-place-18': "schoolyard|school playground", // 操場
     'w-place-19': "temple", // 廟宇
     'w-place-20': "farm", // 農場
     'w-place-21': "orchard", // 果園
@@ -990,7 +990,7 @@
     'w-place-27': "pavilion|gazebo", // 涼亭
     'w-place-28': "corridor|hallway", // 走廊
     'w-place-29': "pharmacy|drugstore", // 藥局
-    'w-place-30': "overpass|pedestrian bridge|footbridge", // 天橋
+    'w-place-30': "footbridge|pedestrian bridge", // 天橋
     'w-place-31': "library", // 圖書館
     'w-place-32': "bank", // 銀行
     'w-place-33': "night market", // 夜市
@@ -999,7 +999,7 @@
     'w-place-36': "aquarium", // 水族館
     'w-place-37': "art museum|art gallery|gallery", // 美術館
     'w-place-38': "gymnasium|sports hall|indoor stadium", // 體育館
-    'w-place-39': "train station|station", // 車站
+    'w-place-39': "station", // 車站
     'w-place-40': "harbor|harbour|port", // 港口
     'w-place-41': "gas station|petrol station", // 加油站
     'w-place-42': "fire station", // 消防局
@@ -1420,7 +1420,7 @@
     'w-movie-12': "inside out", // 腦筋急轉彎
     'w-movie-13': "wreck-it ralph|wreck it ralph", // 無敵破壞王
     'w-movie-14': "zootopia|zootropolis", // 動物方城市
-    'w-movie-15': "cars", // 汽車總動員
+    'w-movie-15': "Cars movie|Pixar Cars", // 汽車總動員
     'w-movie-16': "the incredibles|incredibles", // 超人特攻隊
     'w-movie-17': "wall-e|wall e|walle", // 瓦力
     'w-movie-18': "mulan", // 花木蘭
@@ -1790,7 +1790,7 @@
     'w-music-1': "bell|jingle bell", // 鈴鐺
     'w-music-2': "violin|fiddle", // 小提琴
     'w-music-3': "harmonica|mouth organ", // 口琴
-    'w-music-4': "triangle", // 三角鐵
+    'w-music-4': "musical triangle|triangle instrument", // 三角鐵
     'w-music-5': "vinyl record|record|vinyl", // 唱片
     'w-music-6': "drumsticks|drumstick", // 鼓棒
     'w-music-7': "maracas|shaker", // 沙鈴
@@ -1903,7 +1903,7 @@
     'w-body-15': "arm|arms", // 手臂
     'w-body-16': "fingernail|nail|nails", // 指甲
     'w-body-17': "bone|bones", // 骨頭
-    'w-body-18': "heart", // 心臟
+    'w-body-18': "human heart|heart organ", // 心臟
     'w-body-19': "brain", // 大腦
     'w-body-20': "muscle|muscles", // 肌肉
     'w-body-21': "beard|mustache|moustache", // 鬍子
@@ -1931,7 +1931,7 @@
     'w-clothes-7': "ring", // 戒指
     'w-clothes-8': "raincoat", // 雨衣
     'w-clothes-9': "slippers|flip-flops", // 拖鞋
-    'w-clothes-10': "jacket|coat", // 外套
+    'w-clothes-10': "coat|outerwear", // 外套
     'w-clothes-11': "shorts", // 短褲
     'w-clothes-12': "dress", // 洋裝
     'w-clothes-13': "sweater|jumper", // 毛衣
@@ -1947,11 +1947,11 @@
     'w-clothes-23': "boots|boot", // 靴子
     'w-clothes-24': "belt", // 皮帶
     'w-clothes-25': "bow|ribbon", // 蝴蝶結
-    'w-clothes-26': "hairpin|hair clip|barrette", // 髮夾
+    'w-clothes-26': "hair clip|barrette", // 髮夾
     'w-clothes-27': "backpack|schoolbag|rucksack", // 背包
     'w-clothes-28': "wallet|purse", // 錢包
     'w-clothes-29': "handbag|bag|tote bag", // 手提包
-    'w-clothes-30': "helmet|safety helmet|hard hat", // 安全帽
+    'w-clothes-30': "safety helmet|hard hat", // 安全帽
     'w-clothes-31': "straw hat", // 草帽
     'w-clothes-32': "apron", // 圍裙
     'w-clothes-33': "uniform", // 制服
@@ -1963,7 +1963,7 @@
     'w-clothes-39': "jeans|blue jeans", // 牛仔褲
     'w-clothes-40': "hoodie|hooded sweatshirt", // 連帽衫
     'w-clothes-41': "down jacket|puffer jacket|puffy jacket", // 羽絨外套
-    'w-clothes-42': "headband|hairband", // 髮箍
+    'w-clothes-42': "headband", // 髮箍
     'w-clothes-43': "bracelet|wristband", // 手環
     'w-clothes-44': "earmuffs", // 耳罩
     'w-clothes-45': "bamboo hat|conical hat|rice hat", // 斗笠
@@ -2075,7 +2075,7 @@
     'w-school-17': "calligraphy brush|ink brush", // 毛筆
     'w-school-18': "ink|ink bottle", // 墨水
     'w-school-19': "blackboard eraser|chalkboard eraser", // 板擦
-    'w-school-20': "podium|lectern", // 講台
+    'w-school-20': "lectern|speaker's podium", // 講台
     'w-school-21': "globe", // 地球儀
     'w-school-22': "report card", // 成績單
     'w-school-23': "test paper|exam paper", // 考卷
@@ -2297,7 +2297,7 @@
     'w-fairy-9': "fairy godmother", // 仙女教母
     'w-fairy-10': "emperor's new clothes", // 國王新衣
     'w-fairy-11': "rapunzel", // 長髮公主
-    'w-fairy-12': "pinocchio", // 小木偶
+    'w-fairy-12': "wooden puppet|little wooden puppet", // 小木偶
     'w-fairy-13': "frog prince", // 青蛙王子
     'w-fairy-14': "jack and the beanstalk|magic beans|beanstalk", // 魔豆
     'w-fairy-15': "tortoise and the hare", // 龜兔賽跑
@@ -2317,7 +2317,7 @@
     'w-fairy-29': "princess and the pea", // 豌豆公主
     'w-fairy-30': "north wind and the sun", // 北風與太陽
     'w-fairy-31': "fox and the grapes", // 狐狸與葡萄
-    'w-fairy-32': "hou yi shoots the suns|houyi", // 后羿射日
+    'w-fairy-32': "hou yi shoots the suns|houyi|Hou Yi shooting suns", // 后羿射日
     'w-fairy-33': "nuwa mends the sky|nuwa", // 女媧補天
     'w-fairy-34': "legend of the white snake|white snake", // 白蛇傳
     'w-fairy-35': "ali baba", // 阿里巴巴
@@ -2449,7 +2449,7 @@
     'w-culture-41': "yurt|ger", // 蒙古包
     'w-culture-42': "igloo", // 冰屋
     'w-culture-43': "treehouse|tree house", // 樹屋
-    'w-culture-44': "seal|name seal|chop", // 印章
+    'w-culture-44': "rubber stamp|name seal|chop", // 印章
     'w-culture-45': "taiwanese opera", // 歌仔戲
     'w-culture-46': "crosstalk|crosstalk comedy", // 相聲
     'w-culture-47': "kendo", // 劍道
@@ -2843,7 +2843,7 @@
     'w-home-151': "drinking straw|straw", // 吸管
     'w-home-152': "shoe cabinet|shoe rack", // 鞋櫃
     'w-home-153': "shower head|showerhead", // 蓮蓬頭
-    'w-home-154': "sink|washbasin", // 洗手台
+    'w-home-154': "bathroom sink", // 洗手台
     'w-home-155': "toilet brush", // 馬桶刷
     'w-home-156': "mosquito net", // 蚊帳
     'w-home-157': "cradle", // 搖籃
@@ -2930,7 +2930,7 @@
     'w-job-85': "tailor|seamstress", // 裁縫師
     'w-job-86': "blacksmith", // 鐵匠
     'w-job-87': "miner", // 礦工
-    'w-job-88': "lumberjack", // 伐木工
+    'w-job-88': "lumberjack|woodcutter", // 伐木工
     'w-job-89': "train conductor", // 列車長
     'w-job-90': "soldier", // 軍人
     'w-job-91': "race car driver|racer", // 賽車手
@@ -2986,7 +2986,7 @@
     'w-taiwan-15': "roadside banquet|bando", // 辦桌
     'w-taiwan-16': "sanheyuan|three-sided courtyard house", // 三合院
     'w-taiwan-17': "arcade walkway|covered walkway", // 騎樓
-    'w-taiwan-18': "street vendor|vendor stall", // 攤販
+    'w-taiwan-18': "street vendor|vendor stall|peddler", // 攤販
     'w-taiwan-19': "jiufen", // 九份
     'w-taiwan-20': "tamsui", // 淡水
     'w-taiwan-21': "yehliu", // 野柳
@@ -3024,7 +3024,7 @@
     'w-sport-6': "pitch|throwing a ball", // 投球
     'w-sport-7': "pass|passing the ball", // 傳球
     'w-sport-8': "dribble|dribbling", // 運球
-    'w-sport-9': "slam dunk|dunk", // 灌籃
+    'w-sport-9': "dunk|basketball dunk", // 灌籃
     'w-sport-10': "serve|serving", // 發球
     'w-sport-11': "spike", // 扣球
     'w-sport-12': "track and field|athletics", // 田徑
@@ -3032,7 +3032,7 @@
     'w-sport-14': "squat", // 深蹲
     'w-sport-15': "backstroke swimming|back crawl", // 仰泳
     'w-sport-16': "medal", // 獎牌
-    'w-sport-17': "bat|baseball bat", // 球棒
+    'w-sport-17': "baseball bat", // 球棒
     'w-sport-18': "sportswear|tracksuit", // 運動服
     'w-sport-19': "red card", // 紅牌
     'w-sport-20': "yellow card", // 黃牌
@@ -3406,7 +3406,7 @@
     'w-food-214': "plum", // 李子
     'w-food-215': "pear", // 水梨
     'w-food-216': "cherry tomato", // 小番茄
-    'w-food-217': "cabbage|bok choy", // 白菜
+    'w-food-217': "napa cabbage|Chinese cabbage", // 白菜
     'w-food-218': "edamame", // 毛豆
     'w-food-219': "egg fried rice", // 蛋炒飯
     'w-food-220': "pan fried dumpling", // 煎餃
@@ -3451,7 +3451,7 @@
     'w-food-259': "baguette", // 法國麵包
     'w-food-260': "garlic bread", // 蒜香麵包
     'w-food-261': "pineapple bun", // 菠蘿包
-    'w-food-262': "red bean bun", // 紅豆麵包
+    'w-food-262': "red bean bread", // 紅豆麵包
     'w-food-263': "cream bun", // 奶油麵包
     'w-food-264': "apricot", // 杏桃
     'w-food-265': "grapefruit", // 葡萄柚
@@ -3539,8 +3539,8 @@
     'w-city-1': "street lamp|streetlight", // 路燈
     'w-city-2': "sidewalk", // 人行道
     'w-city-3': "intersection|crossroads", // 十字路口
-    'w-city-4': "bus stop", // 公車站牌
-    'w-city-5': "mailbox|post box", // 郵筒
+    'w-city-4': "bus stop sign", // 公車站牌
+    'w-city-5': "postbox|post box", // 郵筒
     'w-city-6': "square|plaza", // 廣場
     'w-city-7': "overpass|viaduct", // 高架橋
     'w-city-8': "fire hydrant", // 消防栓
@@ -3549,7 +3549,7 @@
     'w-city-11': "alley", // 巷子
     'w-city-12': "roadblock|barricade", // 路障
     'w-city-13': "gutter|drain", // 水溝
-    'w-city-14': "fence|wall", // 圍牆
+    'w-city-14': "boundary wall|wall", // 圍牆
     'w-city-15': "iron gate", // 鐵門
     'w-city-16': "asphalt road", // 柏油路
     'w-city-17': "street sign", // 路牌
@@ -3606,7 +3606,7 @@
     'w-place-107': "snow mountain", // 雪山
     'w-place-108': "lakeside", // 湖邊
     'w-place-109': "campsite", // 營地
-    'w-place-110': "bathhouse", // 浴池
+    'w-place-110': "bathing pool", // 浴池
     'w-place-111': "riverbank", // 河岸
     'w-place-112': "deserted island", // 荒島
     'w-place-113': "vacant lot", // 空地
@@ -3628,7 +3628,7 @@
     'w-place-129': "bazaar|market fair", // 市集
     'w-place-130': "playground|kids park", // 兒童樂園
     'w-place-131': "car wash", // 洗車場
-    'w-place-132': "garage|repair shop", // 修車廠
+    'w-place-132': "auto repair shop|repair shop", // 修車廠
     'w-place-133': "noodle shop", // 麵店
     'w-place-134': "hair salon", // 髮廊
     'w-place-135': "summer camp", // 夏令營
@@ -3698,13 +3698,13 @@
     'w-job-108': "guitarist", // 吉他手
     'w-job-109': "poet", // 詩人
     'w-job-110': "cashier", // 收銀員
-    'w-job-111': "street sweeper", // 清道夫
+    'w-job-111': "street cleaner", // 清道夫
     'w-job-112': "beekeeper", // 養蜂人
     'w-job-113': "dishwasher", // 洗碗工
     'w-job-114': "repairman|mechanic", // 修理工
     'w-job-115': "car washer", // 洗車工
     'w-job-116': "shepherd boy", // 牧童
-    'w-job-117': "butcher", // 肉販
+    'w-job-117': "meat vendor", // 肉販
     'w-job-118': "vegetable seller", // 菜販
     'w-job-119': "house painter|painter", // 油漆工
     'w-job-120': "welder", // 焊接工
@@ -3735,7 +3735,7 @@
     'w-job-145': "inventor", // 發明家
     'w-job-146': "chemist", // 化學家
     'w-job-147': "physicist", // 物理學家
-    'w-people-44': "queen", // 皇后
+    'w-people-44': "empress|queen consort", // 皇后
     'w-people-45': "thief", // 小偷
     'w-people-46': "patient", // 病人
     'w-people-47': "boy", // 男孩
@@ -4048,7 +4048,7 @@
     'w-medical-0': "stethoscope", // 聽診器
     'w-medical-1': "syringe|injection syringe", // 針筒
     'w-medical-2': "pill|pills", // 藥丸
-    'w-medical-3': "thermometer", // 體溫計
+    'w-medical-3': "clinical thermometer|medical thermometer", // 體溫計
     'w-medical-4': "crutches|crutch", // 拐杖
     'w-medical-5': "hospital bed", // 病床
     'w-medical-6': "iv drip|drip", // 點滴
@@ -4279,7 +4279,7 @@
     'w-tool-46': "spray paint", // 噴漆
     'w-tool-47': "wood plane|plane", // 刨子
     'w-tool-48': "file", // 銼刀
-    'w-tool-49': "pliers|vise grips", // 老虎鉗
+    'w-tool-49': "combination pliers|lineman's pliers", // 老虎鉗
     'w-tool-50': "needle nose pliers", // 尖嘴鉗
     'w-tool-51': "steel ruler", // 鋼尺
     'w-tool-52': "chalk line|ink line", // 墨斗
@@ -4353,7 +4353,7 @@
     'w-bird-5': "bird claw|talon", // 鳥爪
     'w-bird-6': "mandarin duck", // 鴛鴦
     'w-bird-7': "wild goose", // 大雁
-    'w-bird-8': "crane", // 鶴
+    'w-bird-8': "crane bird", // 鶴
     'w-bird-9': "hatching eggs|incubate", // 孵蛋
     'w-bird-10': "hatch", // 破殼
     'w-bird-11': "nesting|build a nest", // 築巢
@@ -4496,7 +4496,7 @@
     'w-plant-78': "red spider lily|spider lily", // 彼岸花
     'w-plant-79': "snake plant", // 虎尾蘭
     'w-ocean-40': "school of fish", // 魚群
-    'w-ocean-41': "bubble|air bubble", // 氣泡
+    'w-ocean-41': "air bubble", // 氣泡
     'w-ocean-42': "seabed|sea floor", // 海底
     'w-ocean-43': "seawater", // 海水
     'w-ocean-44': "fin", // 魚鰭
@@ -4505,7 +4505,7 @@
     'w-ocean-47': "fish bone|fishbone", // 魚骨
     'w-ocean-48': "whale tail", // 鯨尾
     'w-ocean-49': "fish eye", // 魚眼
-    'w-ocean-50': "aquarium", // 水族箱
+    'w-ocean-50': "fish tank", // 水族箱
     'w-ocean-51': "fish mouth", // 魚嘴
     'w-ocean-52': "sea otter", // 海獺
     'w-ocean-53': "sea snake", // 海蛇
@@ -4714,7 +4714,7 @@
     'w-fairy-59': "three wishes", // 三個願望
     'w-idiom-92': "buy the box return the pearl", // 買櫝還珠
     'w-idiom-93': "bore a hole for light", // 鑿壁借光
-    'w-idiom-94': "tie hair to beam", // 懸樑刺股
+    'w-idiom-94': "tie hair to beam|study hard", // 懸樑刺股
     'w-idiom-95': "study by firefly light", // 囊螢映雪
     'w-idiom-96': "mencius mother moves three times", // 孟母三遷
     'w-idiom-97': "besiege wei to save zhao", // 圍魏救趙
@@ -4941,7 +4941,7 @@
     'w-clothes-77': "tang suit", // 唐裝
     'w-clothes-78': "hanfu", // 漢服
     'w-clothes-79': "brooch", // 胸針
-    'w-clothes-80': "headband", // 髮帶
+    'w-clothes-80': "hair ribbon|hair band", // 髮帶
     'w-clothes-81': "headscarf", // 頭巾
     'w-clothes-82': "stockings", // 絲襪
     'w-clothes-83': "tote bag", // 帆布袋
@@ -4989,7 +4989,7 @@
     'w-taiwan-51': "brick wall", // 紅磚牆
     'w-taiwan-52': "phone booth", // 電話亭
     'w-taiwan-53': "betel nut stand", // 檳榔攤
-    'w-taiwan-54': "train|railway", // 台鐵
+    'w-taiwan-54': "Taiwan Railways|Taiwan Railway", // 台鐵
     'w-taiwan-55': "receipt lottery|invoice", // 統一發票
     'w-taiwan-56': "tin house", // 鐵皮屋
     'w-taiwan-57': "outdoor stage show", // 野台戲
@@ -5333,7 +5333,7 @@
     'w-outdoor-59': "wetsuit|diving suit", // 潛水衣
     'w-outdoor-60': "snorkel|breathing tube", // 呼吸管
     'w-outdoor-61': "lifeguard tower|lifeguard stand", // 救生塔
-    'w-outdoor-62': "diving board|diving platform", // 跳水台
+    'w-outdoor-62': "diving platform", // 跳水台
     'w-outdoor-63': "paddleboard|SUP", // 立槳
     'w-outdoor-64': "water skiing|water ski", // 滑水
     'w-outdoor-65': "climbing pole|pole climbing", // 爬竿
@@ -5369,7 +5369,7 @@
     'w-fruitveg-9': "blackberry|blackberries", // 黑莓
     'w-fruitveg-10': "olive|olives", // 橄欖
     'w-fruitveg-11': "winter melon|wax gourd", // 冬瓜
-    'w-fruitveg-12': "plum|green plum", // 梅子
+    'w-fruitveg-12': "green plum|ume", // 梅子
     'w-fruitveg-13': "cilantro|coriander", // 香菜
     'w-fruitveg-14': "bean sprouts|sprouts", // 豆芽菜
     'w-fruitveg-15': "radish|red radish", // 櫻桃蘿蔔
@@ -5398,7 +5398,7 @@
     'w-clothes-99': "shawl|wrap", // 披肩
     'w-tech-70': "instant camera|polaroid", // 拍立得
     'w-tech-71': "humidifier|air humidifier", // 加濕器
-    'w-tech-72': "vinyl record|record", // 黑膠唱片
+    'w-tech-72': "vinyl record|record|vinyl", // 黑膠唱片
     'w-tech-73': "cassette tape|cassette", // 卡帶
     'w-tech-74': "portable cassette player|walkman", // 隨身聽
     'w-tech-75': "brick phone|old mobile phone", // 大哥大
@@ -5598,7 +5598,7 @@
     'w-home-240': "cardboard box", // 紙箱
     'w-home-241': "pacifier", // 奶嘴
     'w-home-242': "floor lamp", // 落地燈
-    'w-home-243': "bean bag", // 懶骨頭
+    'w-home-243': "beanbag chair", // 懶骨頭
     'w-home-244': "bunk bed", // 雙層床
     'w-home-245': "feather duster", // 雞毛撣
     'w-home-246': "marker", // 麥克筆
@@ -5782,7 +5782,7 @@
     'w-place-149': "candy store", // 糖果店
     'w-place-150': "straw hut|thatched house", // 稻草屋
     'w-place-151': "doghouse", // 狗屋
-    'w-place-152': "chicken coop|hen cage", // 雞籠
+    'w-place-152': "chicken cage|hen cage", // 雞籠
     'w-place-153': "archway", // 拱門
     'w-place-154': "sushi restaurant", // 壽司店
     'w-place-155': "pizza shop", // 披薩店
@@ -5932,7 +5932,7 @@
     'w-fantasy-130': "trident", // 三叉戟
     'w-fantasy-131': "tombstone|gravestone", // 墓碑
     'w-fantasy-132': "coffin", // 棺材
-    'w-fantasy-133': "eye patch", // 海盜眼罩
+    'w-fantasy-133': "pirate eye patch", // 海盜眼罩
     'w-fantasy-134': "hook hand|pirate hook", // 鐵鉤手
     'w-fantasy-135': "knight helmet", // 騎士頭盔
     'w-fantasy-136': "fairy", // 仙子
@@ -6014,7 +6014,7 @@
     'w-history-230': "chime bells|bianzhong", // 編鐘
     'w-history-231': "phoenix crown", // 鳳冠
     'w-science-60': "conical flask", // 錐形瓶
-    'w-science-61': "wind vane", // 風向標
+    'w-science-61': "wind vane|weather vane", // 風向標
     'w-science-62': "lightning rod", // 避雷針
     'w-science-63': "generator", // 發電機
     'w-science-64': "optical fiber", // 光纖
@@ -6040,7 +6040,7 @@
     'w-trend-127': "shaker bottle", // 搖搖杯
     'w-trend-128': "cat cafe", // 貓咪咖啡廳
     'w-trend-129': "photo booth|sticker booth", // 拍貼機
-    'w-trend-130': "streamer|live streamer", // 直播主
+    'w-trend-130': "live streamer|livestreamer", // 直播主
     'w-trend-131': "hand sanitizer", // 乾洗手
     'w-fruitveg-37': "European pear", // 西洋梨
     'w-fruitveg-38': "ponkan mandarin", // 椪柑
@@ -6168,7 +6168,7 @@
     'w-clothes-131': "ski jacket", // 滑雪衣
     'w-clothes-132': "loafers", // 樂福鞋
     'w-clothes-133': "riding boots", // 馬靴
-    'w-clothes-134': "flip-flops", // 夾腳拖
+    'w-clothes-134': "flip-flops|flip flops", // 夾腳拖
     'w-clothes-135': "clogs", // 洞洞鞋
     'w-clothes-136': "canvas shoes", // 帆布鞋
     'w-clothes-137': "tank top", // 運動背心
@@ -8161,7 +8161,7 @@
     'w-hobby-82': "chat sticker", // 貼圖
     'w-hobby-83': "angry birds", // 憤怒鳥
     'w-hobby-84': "candy crush", // 糖果傳奇
-    'w-hobby-85': "card house", // 紙牌屋
+    'w-hobby-85': "house of cards|card house", // 紙牌屋
     'w-vehicle-210': "rest stop", // 休息站
     'w-vehicle-211': "security check", // 安檢
     'w-vehicle-212': "hitchhike", // 搭便車
@@ -8485,7 +8485,7 @@
     'w-home-383': "brush rest", // 毛筆架
     'w-home-384': "desk weight", // 紙鎮
     'w-home-385': "mahjong table", // 麻將桌
-    'w-home-386': "chess board", // 象棋盤
+    'w-home-386': "Chinese chessboard|xiangqi board", // 象棋盤
     'w-home-387': "cat tree", // 貓跳台
     'w-home-388': "hamster cage", // 倉鼠籠
     'w-kitchen-228': "tea pitcher", // 茶海
@@ -8667,7 +8667,7 @@
     'w-outdoor-205': "rice straw hat", // 稻草帽
     'w-body-169': "birthmark", // 胎記
     'w-body-170': "twin tails", // 雙馬尾
-    'w-body-171': "full beard", // 大鬍子
+    'w-body-171': "big beard|long beard", // 大鬍子
     'w-body-172': "six-pack abs", // 六塊肌
     'w-body-173': "pecs", // 胸肌
     'w-body-174': "liver", // 肝臟
@@ -8924,7 +8924,7 @@
     'w-vehicle-250': "torpedo boat", // 魚雷艇
     'w-vehicle-251': "train station", // 火車站
     'w-vehicle-252': "bus shelter", // 公車亭
-    'w-vehicle-253': "pickup truck", // 發財車
+    'w-vehicle-253': "mini truck|light truck", // 發財車
     'w-vehicle-254': "alien spaceship", // 外星飛船
     'w-vehicle-255': "delivery truck", // 貨運車
     'w-sport-183': "starting pistol", // 發令槍
@@ -9126,7 +9126,7 @@
     'w-fruitveg-206': "orange", // 柳橙
     'w-fruitveg-207': "kumquat", // 金橘
     'w-fruitveg-208': "purple cabbage", // 紫甘藍
-    'w-fruitveg-209': "bok choy", // 小白菜
+    'w-fruitveg-209': "Chinese white cabbage|baby bok choy", // 小白菜
     'w-food-463': "baked rice", // 焗飯
     'w-food-464': "gunkan sushi", // 軍艦壽司
     'w-food-465': "roast chicken", // 烤全雞
@@ -9229,7 +9229,7 @@
     'w-plant-209': "plane tree", // 梧桐樹
     'w-outdoor-224': "tent stake", // 帳篷釘
     'w-job-278': "cleaner", // 清潔工
-    'w-fantasy-218': "flying carpet", // 飛毯
+    'w-fantasy-218': "flying carpet|magic carpet", // 飛毯
     'w-culture-141': "flint", // 燧石
     'w-place-317': "barber shop", // 理髮院
     'w-fun-260': "rocking horse", // 搖搖馬
@@ -9423,7 +9423,7 @@
     'w-food-481': "fish floss", // 魚鬆
     'w-food-482': "dried shrimp", // 蝦米
     'w-food-483': "red bean bun", // 豆沙包
-    'w-food-484': "fried tofu", // 油豆腐
+    'w-food-484': "tofu puff|fried tofu puff", // 油豆腐
     'w-food-485': "tofu skin", // 豆皮
     'w-food-486': "sesame paste", // 芝麻醬
     'w-home-407': "threshold", // 門檻
@@ -9470,7 +9470,7 @@
     'w-sport-215': "scoreboard", // 記分板
     'w-sport-216': "torch", // 火炬
     'w-place-328': "dry cleaner", // 乾洗店
-    'w-place-329': "riverbank", // 河堤
+    'w-place-329': "river embankment|levee", // 河堤
     'w-place-330': "billiard hall", // 撞球間
     'w-festival-274': "shadow puppet", // 皮影
     'w-animal-383': "vampire bat", // 吸血蝙蝠
@@ -9715,7 +9715,7 @@
     'w-vehicle-267': "car hood", // 引擎蓋
     'w-vehicle-268': "oil drum", // 油桶
     'w-vehicle-269': "batmobile", // 蝙蝠車
-    'w-vehicle-270': "hand cart", // 手拉車
+    'w-vehicle-270': "pull cart|pull wagon", // 手拉車
     'w-home-418': "dish dryer", // 烘碗機
     'w-home-419': "trivet", // 隔熱墊
     'w-food-502': "mint candy", // 薄荷糖

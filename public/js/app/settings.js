@@ -1,9 +1,9 @@
 /* ===== app/settings.js — 系統設定 ===== */
 
-import { $, Cfg, D, Sound, Store, toast } from './core.js?v=dc00d8e028';
-import { makeModal, modals } from './modal.js?v=dc00d8e028';
-import { layoutStage } from './canvas.js?v=dc00d8e028';
-import { saveNick } from './lobby.js?v=dc00d8e028';
+import { $, Cfg, D, Sound, Store, toast } from './core.js?v=2253e66932';
+import { makeModal, modals } from './modal.js?v=2253e66932';
+import { layoutStage } from './canvas.js?v=2253e66932';
+import { saveNick } from './lobby.js?v=2253e66932';
 
 var w = window;
 

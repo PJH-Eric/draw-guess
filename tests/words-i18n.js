@@ -6,6 +6,17 @@ const vm = require('node:vm');
 const Words = require('../public/js/words');
 const Rules = require('../public/js/rules');
 
+// Primary prompts must remain distinct under the same normalization as guesses.
+for (const lang of ['zh-Hant', 'zh-Hans', 'en']) {
+  const seen = new Map();
+  for (const word of Words.LIST) {
+    const prompt = Words.byId(word.id, lang);
+    const key = Words.normalize(prompt.text, lang);
+    assert.ok(!seen.has(key), lang + ' duplicate prompt: ' + seen.get(key) + ' / ' + word.text);
+    seen.set(key, word.text);
+  }
+}
+
 for (const word of Words.LIST) {
   const english = Words.byId(word.id, 'en');
   assert.equal(english.id, word.id);
