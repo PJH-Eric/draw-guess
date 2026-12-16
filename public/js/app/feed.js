@@ -1,7 +1,7 @@
 /* ===== app/feed.js — 猜題紀錄與左側摘要欄 ===== */
 
-import { $, RECENT_MAX, app, esc } from './core.js?v=d07ad066a3';
-import { layoutStage } from './canvas.js?v=d07ad066a3';
+import { $, RECENT_MAX, app, esc } from './core.js?v=e01dc6609b';
+import { layoutStage } from './canvas.js?v=e01dc6609b';
 
 var w = window;
 

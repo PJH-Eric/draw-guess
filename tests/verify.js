@@ -183,6 +183,13 @@ section('規則核心（rules.js）');
   check('只有畫家能復原', !Rules.undoStroke(st, otherThan(st.drawerId)).ok);
   check('畫家可以復原', Rules.undoStroke(st, st.drawerId).ok);
   check('沒有筆畫時復原會被擋下', !Rules.undoStroke(st, st.drawerId).ok);
+  Rules.addStroke(st, st.drawerId, { t: 'rect', p: [0, 0, 50, 50] });
+  const beforeClear = st.pointCount;
+  Rules.clearBoard(st, st.drawerId);
+  Rules.clearBoard(st, st.drawerId);
+  check('清空後按復原，整張畫救得回來', Rules.undoStroke(st, st.drawerId).restored && st.strokes.length === 1 && st.pointCount === beforeClear);
+  Rules.undoStroke(st, st.drawerId);
+  check('救回後繼續復原不會再跳出清空前的畫', !Rules.undoStroke(st, st.drawerId).ok);
 
   /* --- 猜題 --- */
   const answer = Rules.word(st).text;

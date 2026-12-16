@@ -832,7 +832,7 @@ body.big-tools .fillbox{min-height:56px}
 .stroke-demo-line{fill:none;stroke:var(--grape-t);stroke-width:7;stroke-linecap:round;stroke-dasharray:100;animation:stroke-demo-line 2.6s ease-in-out infinite}
 .stroke-demo-finger{fill:var(--peach);stroke:var(--ink);stroke-width:3;offset-path:path("M20 80C45 20 70 20 90 60S140 100 180 30");animation:stroke-demo-finger 2.6s ease-in-out infinite}
 .stroke-demo p{margin:0;padding:4px 12px;border-radius:12px;background:rgba(255,255,255,.88);color:var(--ink-deep);font-weight:900}
-.stroke-demo .btn3d{min-height:44px;pointer-events:auto}
+.stroke-demo .btn3d{min-height:48px;pointer-events:auto}
 @keyframes stroke-demo-line{0%{stroke-dashoffset:100}70%,100%{stroke-dashoffset:0}}
 @keyframes stroke-demo-finger{0%{offset-distance:0}70%,100%{offset-distance:100%}}
 body.reduced-motion .stroke-demo-line,body.reduced-motion .stroke-demo-finger{animation:none;offset-distance:100%}
@@ -1895,6 +1895,31 @@ body.no-tools:not(.solo-mode) .guessfeed{
   }
   .toolrow-colors .colorbtn,body.solo-mode .toolrow-colors .colorbtn{width:100%;max-width:54px;height:auto;aspect-ratio:1}
   .fillbox{width:100%}
+}
+
+/* ---------- 單機：檔案動作收進「作品」選單，換題保留為主要動作 ---------- */
+html[lang] body.solo-mode #solo-file-actions{position:relative;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}
+.file-menu{position:absolute;z-index:30;left:0;bottom:calc(100% + 6px);display:flex;flex-direction:column;gap:8px;min-width:170px;padding:10px;border:3px solid var(--ink);border-radius:16px;background:var(--paper,#fffdfa);box-shadow:0 6px 18px rgba(60,40,90,.25)}
+.file-menu[hidden]{display:none}
+.tool-more{display:none}
+.tool-more > *{pointer-events:none}
+
+/* ---------- 單機手機直向：平常只留筆、橡皮擦、粗細、復原／重做與色盤 ---------- */
+@media (orientation:portrait) and (max-width:620px){
+  body.solo-mode .tool-more{display:inline-flex;align-items:center;justify-content:center;gap:2px}
+  body.solo-mode .tool-more i{display:block;border-radius:999px;background:var(--ink)}
+  body.solo-mode .tool-more[aria-expanded=true] .tool-more-caret{transform:rotate(180deg)}
+  body.solo-mode:not(.tools-open) .paint-controls{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:4px}
+  body.solo-mode:not(.tools-open) .tool-group:first-child{display:flex;gap:4px}
+  body.solo-mode:not(.tools-open) .tool-group:nth-child(2){grid-column:1 / -1;grid-row:2}
+  body.solo-mode:not(.tools-open) .tool-group:nth-child(3){grid-column:2;grid-row:1;padding-top:0;border-top:0;justify-self:end}
+  body.solo-mode:not(.tools-open) .toolrow-tools,body.solo-mode:not(.tools-open) .toolscroll{display:flex;overflow:visible}
+  body.solo-mode:not(.tools-open) #tool-list .toolbtn:not(.keep),
+  body.solo-mode:not(.tools-open) #width-list,body.solo-mode:not(.tools-open) #fillbox,body.solo-mode:not(.tools-open) #b-clear{display:none!important}
+  body.solo-mode:not(.tools-open) #tool-list .toolbtn,body.solo-mode:not(.tools-open) .toolscroll .toolbtn{width:44px}
+  body.solo-mode.big-tools:not(.tools-open) #tool-list .toolbtn,body.solo-mode.big-tools:not(.tools-open) .toolscroll .toolbtn{width:50px}
+  body.solo-mode.tools-open .tool-group:first-child{display:flex;gap:4px}
+  body.solo-mode.tools-open .toolrow-tools{flex:1 1 0;min-width:0}
 }
 
 /* >>> parts/80-screens.css */

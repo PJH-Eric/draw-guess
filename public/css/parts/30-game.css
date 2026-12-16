@@ -484,7 +484,7 @@ body.big-tools .fillbox{min-height:56px}
 .stroke-demo-line{fill:none;stroke:var(--grape-t);stroke-width:7;stroke-linecap:round;stroke-dasharray:100;animation:stroke-demo-line 2.6s ease-in-out infinite}
 .stroke-demo-finger{fill:var(--peach);stroke:var(--ink);stroke-width:3;offset-path:path("M20 80C45 20 70 20 90 60S140 100 180 30");animation:stroke-demo-finger 2.6s ease-in-out infinite}
 .stroke-demo p{margin:0;padding:4px 12px;border-radius:12px;background:rgba(255,255,255,.88);color:var(--ink-deep);font-weight:900}
-.stroke-demo .btn3d{min-height:44px;pointer-events:auto}
+.stroke-demo .btn3d{min-height:48px;pointer-events:auto}
 @keyframes stroke-demo-line{0%{stroke-dashoffset:100}70%,100%{stroke-dashoffset:0}}
 @keyframes stroke-demo-finger{0%{offset-distance:0}70%,100%{offset-distance:100%}}
 body.reduced-motion .stroke-demo-line,body.reduced-motion .stroke-demo-finger{animation:none;offset-distance:100%}

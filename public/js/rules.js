@@ -222,6 +222,7 @@
     state.hintPlan = [];
     state.strokes = [];
     state.pointCount = 0;
+    state.cleared = null;
     state.guessed = [];
     state.wrong = {};
     state.deadline = state.unlimited ? 0 : now + state.pickMs;
@@ -323,6 +324,13 @@
   function undoStroke(state, playerId) {
     if (state.phase !== 'drawing') return err('srv.err.nothingToUndo', 'phase');
     if (playerId !== state.drawerId) return err('srv.err.onlyDrawerUndo', 'forbidden');
+    if (!state.strokes.length && state.cleared) {
+      /* 剛清空就按復原：整張畫救回來 */
+      state.strokes = state.cleared.strokes;
+      state.pointCount = state.cleared.pointCount;
+      state.cleared = null;
+      return ok({ restored: true });
+    }
     if (!state.strokes.length) return err('srv.err.boardEmpty', 'empty');
     var removed = state.strokes.pop();
     state.pointCount -= removed.p.length / 2;
@@ -332,6 +340,7 @@
   function clearBoard(state, playerId) {
     if (state.phase !== 'drawing') return err('srv.err.cantClear', 'phase');
     if (playerId !== state.drawerId) return err('srv.err.onlyDrawerClear', 'forbidden');
+    if (state.strokes.length) state.cleared = { strokes: state.strokes, pointCount: state.pointCount };
     state.strokes = [];
     state.pointCount = 0;
     return ok();

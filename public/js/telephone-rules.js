@@ -425,6 +425,13 @@
     var bad = isTurn(state, playerId, 'draw', now);
     if (bad) return bad;
     var cell = currentCell(state);
+    if (!cell.strokes.length && cell.cleared) {
+      /* 剛清空就按復原：整張畫救回來 */
+      cell.strokes = cell.cleared.strokes;
+      cell.pointCount = cell.cleared.pointCount;
+      cell.cleared = null;
+      return ok({ restored: true });
+    }
     if (!cell.strokes.length) return err('srv.err.boardEmpty', 'empty');
     var removed = cell.strokes.pop();
     cell.pointCount -= removed.p.length / 2;
@@ -435,6 +442,7 @@
     var bad = isTurn(state, playerId, 'draw', now);
     if (bad) return bad;
     var cell = currentCell(state);
+    if (cell.strokes.length) cell.cleared = { strokes: cell.strokes, pointCount: cell.pointCount };
     cell.strokes = [];
     cell.pointCount = 0;
     return ok();
@@ -666,6 +674,7 @@
         if (cell && gone(cell.authorId)) {
           if (cell.kind === 'draw') {
             cell.skipped = true;
+            cell.cleared = null;
             cell.strokes = [];
             cell.pointCount = 0;
             events.push({ type: 'skip', authorId: cell.authorId, stepNo: state.stepNo, reason: 'away' });

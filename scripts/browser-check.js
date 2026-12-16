@@ -876,7 +876,7 @@ async function main() {
         undo:R(document.getElementById('b-undo')), redo:R(document.getElementById('b-redo')), clear:R(document.getElementById('b-clear')),
         skip:R(document.getElementById('b-solo-next')),
         colorsHeight: colors.querySelector('button').getBoundingClientRect().height,
-        filesVisible: [].slice.call(document.querySelectorAll('#solo-file-actions button')).every(function(e){
+        filesVisible: [].slice.call(document.querySelectorAll('#b-file-menu, #b-solo-next')).every(function(e){
           var r=e.getBoundingClientRect(), hit=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);
           return r.top>=0 && r.bottom<=innerHeight+1 && r.right<=innerWidth+1 && e.contains(hit);
         }),
@@ -886,7 +886,7 @@ async function main() {
       };
     })()`);
     check(v.name + '：題號只顯示在題目列（上排不再重複一個「第 N 題」）', tb.roundChip === 'none', tb.roundChip);
-    check(v.name + '：存檔、圖片、載入與換題可直接操作，不被遮擋', tb.filesVisible);
+    check(v.name + '：作品選單與換題可直接操作，不被遮擋', tb.filesVisible);
     const portrait = v.height > v.width;
     if (!portrait && v.width >= 560) {
       check(v.name + '：橫向工具列的復原／重做／清除排在同一排',

@@ -1,10 +1,10 @@
 /* ===== app/canvas.js — 畫布與工具列 ===== */
 
-import { $, D, ME, Paint, Rules, S, Sound, Store, app, toast } from './core.js?v=d07ad066a3';
-import { telephoneBlockedTip } from './telephone.js?v=d07ad066a3';
-import { askConfirm } from './modal.js?v=d07ad066a3';
-import { handleGameEvents, soloRefresh, startSolo, withWordPack } from './solo.js?v=d07ad066a3';
-import { pushFeed } from './feed.js?v=d07ad066a3';
+import { $, D, ME, Paint, Rules, S, Sound, Store, app, toast } from './core.js?v=e01dc6609b';
+import { telephoneBlockedTip } from './telephone.js?v=e01dc6609b';
+import { askConfirm } from './modal.js?v=e01dc6609b';
+import { handleGameEvents, soloRefresh, startSolo, withWordPack } from './solo.js?v=e01dc6609b';
+import { pushFeed } from './feed.js?v=e01dc6609b';
 
 var w = window;
 
@@ -109,6 +109,28 @@ export function toolHint(text, kind) {
 
 /* ---------------------------------------------------------- 工具列 */
 
+/* 單機手機直向的精簡工具列：平常只留目前的筆、橡皮擦、復原／重做與色盤，其餘收在「粗細與更多工具」裡 */
+var toolsOpen = false, lastPen = 'pen';
+export function setToolsOpen(open) {
+  toolsOpen = open;
+  D.body.classList.toggle('tools-open', open);
+  $('b-tool-more').setAttribute('aria-expanded', String(open));
+  layoutStage();
+}
+/* 存檔、下載圖片、載入收成一顆「作品」 */
+function setFileMenu(open) {
+  $('file-menu').hidden = !open;
+  $('b-file-menu').setAttribute('aria-expanded', String(open));
+}
+function setupFileMenu() {
+  var btn = $('b-file-menu'), menu = $('file-menu');
+  btn.addEventListener('click', function () { Sound.play('click'); setFileMenu(menu.hidden); });
+  menu.addEventListener('click', function () { setFileMenu(false); });
+  D.addEventListener('pointerdown', function (e) { if (!menu.hidden && !menu.contains(e.target) && !btn.contains(e.target)) setFileMenu(false); });
+  D.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { setFileMenu(false); btn.focus(); } });
+  $('b-tool-more').addEventListener('click', function () { Sound.play('click'); setToolsOpen(!toolsOpen); });
+}
+
 export var TOOL_ORDER = ['pen', 'brush', 'line', 'rect', 'ellipse', 'erase', 'fill'];
 export var TOOL_ICON = { pen: 'pen', brush: 'brush', line: 'line', rect: 'rect', ellipse: 'ellipse', erase: 'erase', fill: 'fill' };
 export var TOOL_TIP = {
@@ -133,7 +155,11 @@ export function buildToolbar() {
     b.title = TOOL_TIP[key];
     b.setAttribute('aria-label', Rules.TOOLS[key].label);
     b.innerHTML = '<span class="ico">' + S.icon(TOOL_ICON[key]) + '</span>';
-    b.addEventListener('click', function () { chooseTool(key); });
+    b.addEventListener('click', function () {
+      /* 精簡工具列：點目前這支筆就展開／收合粗細與其他工具 */
+      if (key !== 'erase' && app.paint.getTool() === key) setToolsOpen(!toolsOpen);
+      chooseTool(key);
+    });
     tools.appendChild(b);
   });
 
@@ -170,7 +196,7 @@ export function buildToolbar() {
     dot.style.height = size + 'px';
     b.appendChild(dot);
     b.addEventListener('click', function () {
-      app.paint.setWidth(i); Store.width(i); Sound.play('click'); syncToolbar();
+      app.paint.setWidth(i); Store.width(i); Sound.play('click'); setToolsOpen(false); syncToolbar();
     });
     widths.appendChild(b);
   });
@@ -190,6 +216,7 @@ export function buildToolbar() {
   $('b-solo-next').addEventListener('click', doSkip);
   $('b-solo-load-home').addEventListener('click', chooseSoloFile);
   $('solo-file-input').addEventListener('change', loadSoloFile);
+  setupFileMenu();
   $('b-hint-1').addEventListener('click', doHint);
   $('b-hint-2').addEventListener('click', doHint);
   $('b-hint-3').addEventListener('click', doHint);
@@ -323,9 +350,12 @@ export function syncDoneButtons() {
 
 export function syncToolbar() {
   var cur = app.paint ? app.paint.getTool() : 'pen';
+  if (cur !== 'erase') lastPen = cur;
   var list = $('tool-list').querySelectorAll('.toolbtn');
   for (var i = 0; i < list.length; i++) {
-    list[i].setAttribute('aria-checked', String(list[i].getAttribute('data-tool') === cur));
+    var key = list[i].getAttribute('data-tool');
+    list[i].setAttribute('aria-checked', String(key === cur));
+    list[i].classList.toggle('keep', key === 'erase' || key === lastPen);
   }
   var ci = app.paint ? app.paint.getColor() : 0;
   var cs = $('color-list').querySelectorAll('.colorbtn');
@@ -336,6 +366,8 @@ export function syncToolbar() {
   var ws = $('width-list').querySelectorAll('.widthbtn');
   for (var k = 0; k < ws.length; k++) {
     ws[k].setAttribute('aria-checked', String(Number(ws[k].getAttribute('data-width-index')) === wi));
+    /* 有變才換：重繪很頻繁，按住時換掉內容會吃掉那次點擊 */
+    if (k === wi && $('tool-more-dot').innerHTML !== ws[k].innerHTML) $('tool-more-dot').innerHTML = ws[k].innerHTML;
   }
   var shape = cur === 'rect' || cur === 'ellipse';
   $('fillbox').style.display = shape ? '' : 'none';
@@ -347,7 +379,7 @@ export function doUndo() {
   if (app.mode === 'solo') {
     var r = Rules.undoStroke(app.solo.state, ME);
     if (!r.ok) { toolHint(r.error, 'error'); Sound.play('blocked'); return; }
-    app.paint.pushRedo(r.removed);
+    if (r.removed) app.paint.pushRedo(r.removed);
     app.paint.setStrokes(app.solo.state.strokes);
     Sound.play('undo');
     soloRefresh();
@@ -376,11 +408,13 @@ export function doClear() {
     app.paint.clearLocal();
     app.paint.clearRedo();
     Sound.play('clear');
+    toast(w.I18N.t('tool.cleared'), 'ok');
     soloRefresh();
     return;
   }
   w.Online.send('room:clear', {});
   Sound.play('clear');
+  toast(w.I18N.t('tool.cleared'), 'ok');
 }
 
 /* 三張提示依序給：字數 → 種類 → 一個字。按鈕只是送出「給下一張」。 */
