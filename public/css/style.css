@@ -332,7 +332,7 @@ html:lang(en) .home-support .support-label[lang="en"] { display: inline; }
 }
 @media (max-width:620px){
   .lobby-bar{margin-top:12px;gap:8px}
-  .lobby-bar .lbl{padding-left:56px;flex:1 1 0;min-width:0}
+  .lobby-bar .lbl{flex:1 1 0;min-width:0}
   /* 重新整理固定靠標題列右側（換行也不掉回左下聊天鈕）；窄螢幕只留圖示，文字仍給讀屏 */
   .lobby-bar #b-lobby-refresh{margin-left:auto}
   .lobby-actions{gap:10px;margin-top:2px;margin-bottom:2px}
@@ -1752,6 +1752,15 @@ body .lc-root{
 
 /* 大廳左下角有聊天室浮動鈕：每種寬度都在面板底部留位置，捲到底時最後一段字不會被它壓住 */
 .screen#s-lobby .panel{padding-bottom:calc(84px + var(--safe-b))}
+/* 直向：聊天鈕自己佔底部一列（和其他遊戲一樣），大廳捲動區在它上方結束，面板不必再多留 84px */
+@media (orientation:portrait){
+  .screen#s-lobby{bottom:calc(var(--lc-bubble,56px) + 24px)}
+  .screen#s-lobby .panel{padding-bottom:calc(20px + var(--safe-b))}
+}
+/* 小螢幕：收起房主卡說明，讓房號欄與加入鍵不必捲動就看得到 */
+@media (max-width:400px) and (max-height:600px){
+  .screen#s-lobby .lobby-card-text > p[data-i18n="lobby.host.desc"]{display:none}
+}
 
 /* 矮的橫向手機主選單：logo 與按鈕左右並排，一個畫面看得完，不用捲 */
 @media (orientation:landscape) and (max-height:480px) and (min-width:560px){
@@ -1813,7 +1822,7 @@ body.solo-mode .toolrow-misc:has(> .solo-file-actions) > .toolscroll{flex:0 1 au
 
 /* 矮橫向：大廳左側讓出聊天鈕的位置，不壓到開房鍵 */
 @media (orientation:landscape) and (max-height:500px){
-  .screen#s-lobby{padding-left:calc(80px + var(--safe-l))}
+  .screen#s-lobby{padding-left:calc(80px + var(--safe-l));bottom:0}
   .screen#s-lobby .panel{padding-bottom:20px}
 }
 

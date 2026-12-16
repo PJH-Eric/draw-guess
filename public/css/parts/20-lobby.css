@@ -84,7 +84,7 @@
 }
 @media (max-width:620px){
   .lobby-bar{margin-top:12px;gap:8px}
-  .lobby-bar .lbl{padding-left:56px;flex:1 1 0;min-width:0}
+  .lobby-bar .lbl{flex:1 1 0;min-width:0}
   /* 重新整理固定靠標題列右側（換行也不掉回左下聊天鈕）；窄螢幕只留圖示，文字仍給讀屏 */
   .lobby-bar #b-lobby-refresh{margin-left:auto}
   .lobby-actions{gap:10px;margin-top:2px;margin-bottom:2px}

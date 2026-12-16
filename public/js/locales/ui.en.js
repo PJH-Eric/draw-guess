@@ -908,7 +908,7 @@ I18N.register("en", {
   "text.367": "Not now",
   "text.368": "Room code",
   "text.369": "Join",
-  "text.370": "Room codes contain 4 letters or digits, excluding I, O, 0 and 1. You can also open a friend's invitation link.",
+  "text.370": "4 letters or digits, no I, O, 0 or 1.",
   "text.371": "Open Rooms",
   "text.372": "Refresh",
   "text.373": "Rooms are temporary and disappear when the server restarts. A room closes as soon as no human players remain. Online rooms have no computer opponents.",

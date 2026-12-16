@@ -67,3 +67,11 @@ runtime.I18N.setLang('zh-TW');
 assert.equal(input.value, '玩家 Alice', 'Rebuilt forms preserve player input');
 assert.equal(input.selectionStart, 2);
 console.log('Localization verified: ' + Object.keys(dicts.en).length + ' keys, persistence and message interpolation');
+
+// 320 寬大廳：聊天鈕自己佔底部一列，房號欄不再被壓住；加入說明要保持一行長度
+const lobbyCss = read('public/css/style.css');
+assert.match(lobbyCss, /#s-lobby\{bottom:calc\(var\(--lc-bubble,56px\) \+ 24px\)\}/, 'Portrait lobby reserves a bottom row for the chat bubble');
+for (const lang of Object.keys(dicts)) {
+  const note = dicts[lang]['text.370'];
+  if (note) assert.ok(note.length <= 40, 'lobby join note stays short enough for one line at 320px (' + lang + ')');
+}

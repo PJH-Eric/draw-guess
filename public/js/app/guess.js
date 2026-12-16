@@ -1,8 +1,8 @@
 /* ===== app/guess.js — 猜題列 ===== */
 
-import { $, ME, Rules, Sound, app, toast } from './core.js?v=a13d9ae956';
-import { soloRefresh } from './solo.js?v=a13d9ae956';
-import { pushFeed } from './feed.js?v=a13d9ae956';
+import { $, ME, Rules, Sound, app, toast } from './core.js?v=de9d31e82a';
+import { soloRefresh } from './solo.js?v=de9d31e82a';
+import { pushFeed } from './feed.js?v=de9d31e82a';
 
 var w = window;
 

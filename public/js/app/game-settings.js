@@ -1,10 +1,10 @@
 /* ===== app/game-settings.js — 對局設定彈窗與邀請連結 ===== */
 
-import { $, Cfg, D, S, Sound, app, esc, toast } from './core.js?v=a13d9ae956';
-import { askConfirm, askLeaveGame, makeModal, modals } from './modal.js?v=a13d9ae956';
-import { doSkip } from './canvas.js?v=a13d9ae956';
-import { renderOverlay } from './overlay.js?v=a13d9ae956';
-import { renderKickBanner } from './render.js?v=a13d9ae956';
+import { $, Cfg, D, S, Sound, app, esc, toast } from './core.js?v=de9d31e82a';
+import { askConfirm, askLeaveGame, makeModal, modals } from './modal.js?v=de9d31e82a';
+import { doSkip } from './canvas.js?v=de9d31e82a';
+import { renderOverlay } from './overlay.js?v=de9d31e82a';
+import { renderKickBanner } from './render.js?v=de9d31e82a';
 
 var w = window;
 
