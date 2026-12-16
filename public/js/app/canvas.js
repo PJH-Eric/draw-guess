@@ -1,10 +1,10 @@
 /* ===== app/canvas.js — 畫布與工具列 ===== */
 
-import { $, D, ME, Paint, Rules, S, Sound, Store, app, toast } from './core.js?v=de9d31e82a';
-import { telephoneBlockedTip } from './telephone.js?v=de9d31e82a';
-import { askConfirm } from './modal.js?v=de9d31e82a';
-import { handleGameEvents, soloRefresh, startSolo, withWordPack } from './solo.js?v=de9d31e82a';
-import { pushFeed } from './feed.js?v=de9d31e82a';
+import { $, D, ME, Paint, Rules, S, Sound, Store, app, toast } from './core.js?v=3128c5f5dd';
+import { telephoneBlockedTip } from './telephone.js?v=3128c5f5dd';
+import { askConfirm } from './modal.js?v=3128c5f5dd';
+import { handleGameEvents, soloRefresh, startSolo, withWordPack } from './solo.js?v=3128c5f5dd';
+import { pushFeed } from './feed.js?v=3128c5f5dd';
 
 var w = window;
 
@@ -113,9 +113,21 @@ export function toolHint(text, kind) {
 var toolsOpen = false, lastPen = 'pen';
 export function setToolsOpen(open) {
   toolsOpen = open;
+  if (open) setColorsOpen(false);
   D.body.classList.toggle('tools-open', open);
   $('b-tool-more').setAttribute('aria-expanded', String(open));
   layoutStage();
+}
+/* 矮的手機橫向：工具與色盤都改成點開的面板（CSS 只在這個尺寸把它們做成面板） */
+var colorsOpen = false;
+var SHORT_LANDSCAPE = '(orientation: landscape) and (min-width: 560px) and (max-width: 759px) and (max-height: 560px)';
+function isShortLandscape() { return !!(window.matchMedia && window.matchMedia(SHORT_LANDSCAPE).matches); }
+export function setColorsOpen(open) {
+  colorsOpen = open;
+  if (open && toolsOpen) setToolsOpen(false);
+  D.body.classList.toggle('colors-open', open);
+  var b = $('b-color-more');
+  if (b) b.setAttribute('aria-expanded', String(open));
 }
 /* 存檔、下載圖片、載入收成一顆「作品」 */
 function setFileMenu(open) {
@@ -129,6 +141,18 @@ function setupFileMenu() {
   D.addEventListener('pointerdown', function (e) { if (!menu.hidden && !menu.contains(e.target) && !btn.contains(e.target)) setFileMenu(false); });
   D.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { setFileMenu(false); btn.focus(); } });
   $('b-tool-more').addEventListener('click', function () { Sound.play('click'); setToolsOpen(!toolsOpen); });
+  $('b-color-more').addEventListener('click', function () { Sound.play('click'); setColorsOpen(!colorsOpen); });
+  /* 面板開著時點面板外面或按 Esc 就收起（只有矮橫向才是面板） */
+  D.addEventListener('pointerdown', function (e) {
+    if (!isShortLandscape()) return;
+    if (colorsOpen && !$('color-list').contains(e.target) && !$('b-color-more').contains(e.target)) setColorsOpen(false);
+    if (toolsOpen && !e.target.closest('.paint-controls')) setToolsOpen(false);
+  });
+  D.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape' || !isShortLandscape()) return;
+    if (colorsOpen) { setColorsOpen(false); $('b-color-more').focus(); }
+    else if (toolsOpen) { setToolsOpen(false); $('b-tool-more').focus(); }
+  });
 }
 
 export var TOOL_ORDER = ['pen', 'brush', 'line', 'rect', 'ellipse', 'erase', 'fill'];
@@ -157,8 +181,11 @@ export function buildToolbar() {
     b.innerHTML = '<span class="ico">' + S.icon(TOOL_ICON[key]) + '</span>';
     b.addEventListener('click', function () {
       /* 精簡工具列：點目前這支筆就展開／收合粗細與其他工具 */
+      var wasOpen = toolsOpen;
       if (key !== 'erase' && app.paint.getTool() === key) setToolsOpen(!toolsOpen);
       chooseTool(key);
+      /* 矮橫向的工具面板：選好工具就收起 */
+      if (wasOpen && toolsOpen && isShortLandscape()) setToolsOpen(false);
     });
     tools.appendChild(b);
   });
@@ -175,7 +202,7 @@ export function buildToolbar() {
     b.setAttribute('aria-label', (globalThis.I18N ? globalThis.I18N.t("text.191") : "顏色 ") + (i + 1));
     b.title = (globalThis.I18N ? globalThis.I18N.t("text.191") : "顏色 ") + (i + 1);
     b.addEventListener('click', function () {
-      app.paint.setColor(i); Store.color(i); Sound.play('click'); syncToolbar();
+      app.paint.setColor(i); Store.color(i); Sound.play('click'); setColorsOpen(false); syncToolbar();
     });
     colors.appendChild(b);
   });
@@ -369,6 +396,8 @@ export function syncToolbar() {
     /* 有變才換：重繪很頻繁，按住時換掉內容會吃掉那次點擊 */
     if (k === wi && $('tool-more-dot').innerHTML !== ws[k].innerHTML) $('tool-more-dot').innerHTML = ws[k].innerHTML;
   }
+  var cdot = $('color-more-dot');
+  if (cdot && Rules.COLORS[ci] && cdot.style.background !== Rules.COLORS[ci]) cdot.style.background = Rules.COLORS[ci];
   var shape = cur === 'rect' || cur === 'ellipse';
   $('fillbox').style.display = shape ? '' : 'none';
   $('b-redo').disabled = !app.paint || app.paint.redoCount() === 0;

@@ -1943,6 +1943,69 @@ html[lang] body.solo-mode #solo-file-actions{position:relative;grid-template-col
   body.solo-mode.tools-open .toolrow-tools{flex:1 1 0;min-width:0}
 }
 
+/* ---------- 單機矮又窄的手機橫向（568×320 這種，右欄只剩約 200px）：筆、橡皮擦、復原／重做固定一行；
+   其餘工具與粗細、顏色各收成一顆按鈕，點開是蓋在右欄上的面板，工具區不再上下左右都要捲 ---------- */
+.tool-more-label,.color-more{display:none}
+.color-more > *{pointer-events:none}
+@media (orientation:landscape) and (min-width:560px) and (max-width:759px) and (max-height:560px){
+  body.solo-mode .paint-controls{overflow:visible;padding-right:0}
+  body.solo-mode .tool-more,body.solo-mode .color-more{
+    display:inline-flex;align-items:center;justify-content:center;gap:5px;
+    width:auto;min-width:0;height:44px;padding:4px 8px;font-weight:800;font-size:.82rem;white-space:nowrap
+  }
+  body.solo-mode .tool-more-label{display:inline;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  body.solo-mode .tool-more i{display:block;border-radius:999px;background:var(--ink)}
+  body.solo-mode .tool-more[aria-expanded=true] .tool-more-caret,
+  body.solo-mode .color-more[aria-expanded=true] .tool-more-caret{transform:rotate(180deg)}
+  body.solo-mode .color-more-dot{flex:0 0 auto;width:18px;height:18px;border-radius:50%;border:2px solid var(--ink)}
+
+  /* 平常：兩行。第一行 筆｜橡皮擦｜復原｜重做，第二行 畫圖工具▾｜顏色▾ */
+  body.solo-mode:not(.tools-open) .paint-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;align-content:start}
+  body.solo-mode:not(.tools-open) .tool-group,
+  body.solo-mode:not(.tools-open) .toolrow-misc{display:contents}
+  body.solo-mode:not(.tools-open) .tool-group-label{display:none}
+  body.solo-mode:not(.tools-open) #tool-list{grid-column:1;grid-row:1;display:flex;flex-wrap:nowrap;gap:4px;overflow:visible}
+  body.solo-mode:not(.tools-open) .toolscroll{grid-column:2;grid-row:1;display:flex;flex-wrap:nowrap;gap:4px;overflow:visible;justify-content:flex-end}
+  body.solo-mode:not(.tools-open) #tool-list .toolbtn:not(.keep),
+  body.solo-mode:not(.tools-open) #width-list,body.solo-mode:not(.tools-open) #fillbox,
+  body.solo-mode:not(.tools-open) #b-clear{display:none!important}
+  body.solo-mode:not(.tools-open) .tool-more{grid-column:1;grid-row:2}
+  body.solo-mode:not(.tools-open) .color-more{grid-column:2;grid-row:2}
+
+  /* 色盤面板：點「顏色」才出現，選好顏色自動收起 */
+  body.solo-mode #color-list{display:none}
+  body.solo-mode.colors-open #color-list{
+    position:fixed;z-index:60;right:calc(4px + env(safe-area-inset-right));bottom:8px;
+    width:clamp(200px,calc(100vw - 100vh - 32px),440px);
+    display:flex;flex-wrap:wrap;justify-content:center;gap:8px;overflow:visible;
+    padding:12px;border:3px solid var(--ink);border-radius:18px;background:var(--paper,#fffdfa);
+    box-shadow:0 6px 18px rgba(60,40,90,.28)
+  }
+
+  /* 工具面板：蓋住整條右欄，七種工具、粗細與編輯動作全部換行排好，不必捲動 */
+  body.solo-mode.tools-open .paint-controls{
+    position:fixed;z-index:60;top:58px;bottom:6px;right:calc(4px + env(safe-area-inset-right));
+    width:clamp(200px,calc(100vw - 100vh - 32px),440px);
+    display:flex;flex-direction:column;gap:6px;overflow:visible;
+    padding:8px;border:3px solid var(--ink);border-radius:18px;background:var(--paper,#fffdfa);
+    box-shadow:0 6px 18px rgba(60,40,90,.28)
+  }
+  body.solo-mode.tools-open .tool-group{padding-top:0;border-top:0}
+  body.solo-mode.tools-open .tool-group:nth-child(2),
+  body.solo-mode.tools-open .tool-group-label{display:none}
+  body.solo-mode.tools-open .tool-group:first-child{display:flex;flex-direction:column;gap:6px}
+  body.solo-mode.tools-open .tool-more{order:-1;align-self:stretch;height:36px}
+  body.solo-mode.tools-open .paint-controls .toolbtn,
+  body.solo-mode.tools-open .paint-controls .widthbtn{width:40px;height:40px}
+  body.solo-mode.tools-open .paint-controls .tool-more{width:auto;height:36px}
+  body.solo-mode.tools-open .fillbox{flex:0 0 auto;min-height:40px}
+  /* 復原／重做本來就固定在第一行，面板裡不重複放，空間留給工具與粗細 */
+  body.solo-mode.tools-open #b-undo,body.solo-mode.tools-open #b-redo{display:none}
+  body.solo-mode.tools-open #tool-list,
+  body.solo-mode.tools-open .toolscroll{display:flex;flex-wrap:wrap;gap:6px;overflow:visible}
+  body.solo-mode.tools-open .toolrow-misc{flex-wrap:wrap}
+}
+
 /* >>> parts/80-screens.css */
 /* ================================================================
  * 線上大廳：暱稱＋狀態標籤一列，「開房」「用房號加入」兩張並排卡片
