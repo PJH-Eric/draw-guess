@@ -558,6 +558,8 @@ async function telephoneGame(host, players, watch, tabs) {
   /* ---- 一格一格傳 ---- */
   for (let i = 0; i < 3; i++) {
     const me = chain[i];
+    await watch.waitFor(GAME + 'return g.phase === "step" && g.stepNo === ' + i + ' && g.you.watching;', 4000, '觀戰者收到換手狀態');
+    check('第 ' + (i + 1) + ' 格：觀戰者換手時畫布未被遮住', await watch.eval('return document.getElementById("stage-overlay").hidden;'));
     await me.waitFor('window.DrawGuessApp.view.you.can.draw', 8000, '第 ' + (i + 1) + ' 格可以畫');
     check('第 ' + (i + 1) + ' 格：有工具列與「交出去」', await me.eval(visible('#toolbar')) && await me.eval('var b=document.getElementById("b-done"); return !b.hidden && !b.disabled && /交出去/.test(b.textContent);'));
     if (i === 0) check('開頭的人題目列顯示題目、有參考範本', await me.eval('return document.getElementById("wordbar-mask").textContent === ' + JSON.stringify(answer) + ';') && await me.eval(visible('#b-reference')));

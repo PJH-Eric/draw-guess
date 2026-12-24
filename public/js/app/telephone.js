@@ -10,9 +10,9 @@
  * 前面已經畫完的人可以在畫布上即時看後面的人作畫；其他人在傳話中看不到任何畫，畫布被等待卡蓋住；等最後一人猜時，等待卡改成可以左右翻看所有的畫。
  */
 
-import { $, D, S, Sound, app, esc, secsLeft } from './core.js?v=3128c5f5dd';
-import { strokesThumb } from './gallery.js?v=3128c5f5dd';
-import { chatBlockHtml } from './overlay.js?v=3128c5f5dd';
+import { $, D, S, Sound, app, esc, secsLeft } from './core.js?v=7af6e6b3a6';
+import { strokesThumb } from './gallery.js?v=7af6e6b3a6';
+import { chatBlockHtml } from './overlay.js?v=7af6e6b3a6';
 
 var w = window;
 var REACT = { heart: '❤️', laugh: '😂' };
@@ -87,8 +87,8 @@ export function telephoneOverlayHtml(v, g) {
   var mine = g.you.role === 'drawer' || g.you.role === 'guesser';
   if (mine && inHandoff(g)) return handoffHtml(v, g);
   if (mine) return null;
-  /* 前面畫完的人：換手結束後直接在畫布上看下一位作畫 */
-  if (g.you.watching && !inHandoff(g)) return null;
+  /* 伺服器已授權觀看，換手時也保持畫布可見，避免本機時差讓等待卡遮住筆畫 */
+  if (g.you.watching) return null;
   return g.turnKind === 'write' && g.drawings ? browseHtml(v, g) : waitHtml(v, g);
 }
 
