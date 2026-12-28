@@ -3177,7 +3177,7 @@
     'w-toy-64': "sand sculpture|sand castle", // 沙雕
     'w-toy-65': "hoop rolling|rolling a hoop", // 滾鐵環
     'w-toy-66': "spirograph", // 萬花尺
-    'w-toy-67': "wind up frog", // 發條青蛙
+    'w-toy-67': "wind-up frog", // 發條青蛙
     'w-toy-68': "marble maze", // 彈珠迷宮
     'w-toy-69': "spinning top|spin a top", // 打陀螺
     'w-fun-98': "playing video games|video games", // 打電動
@@ -3313,7 +3313,7 @@
     'w-kitchen-35': "egg carton", // 蛋盒
     'w-kitchen-36': "rice jar", // 米缸
     'w-kitchen-37': "baking paper", // 烘焙紙
-    'w-kitchen-38': "bbq tongs", // 烤肉夾
+    'w-kitchen-38': "barbecue tongs|bbq tongs", // 烤肉夾
     'w-kitchen-39': "vegetable basket", // 洗菜籃
     'w-kitchen-40': "pepper shaker", // 胡椒罐
     'w-kitchen-41': "goblet", // 高腳杯
@@ -3321,7 +3321,7 @@
     'w-kitchen-43': "dough", // 麵團
     'w-kitchen-44': "basket", // 菜籃
     'w-kitchen-45': "kitchen timer", // 計時器
-    'w-kitchen-46': "kitchen scale", // 電子秤
+    'w-kitchen-46': "digital scale|kitchen scale", // 電子秤
     'w-kitchen-47': "measuring spoon", // 量匙
     'w-kitchen-48': "tongs", // 食物夾
     'w-kitchen-49': "cake mold", // 蛋糕模
@@ -4095,7 +4095,7 @@
     'w-medical-47': "operating room", // 手術室
     'w-medical-48': "intensive care unit|icu", // 加護病房
     'w-medical-49': "eye clinic", // 眼科
-    'w-medical-50': "ecg|electrocardiogram|ekg", // 心電圖
+    'w-medical-50': "ECG|electrocardiogram|EKG", // 心電圖
     'w-medical-51': "ventilator|respirator", // 呼吸器
     'w-medical-52': "braces", // 牙套
     'w-medical-53': "dentures|false teeth", // 假牙
@@ -7775,7 +7775,7 @@
     'w-home-343': "spring bed", // 彈簧床
     'w-home-344': "toy cabinet", // 玩具櫃
     'w-home-345': "telephone set", // 電話機
-    'w-home-346': "diary book", // 日記本
+    'w-home-346': "diary|diary book", // 日記本
     'w-home-347': "umbrella stand bucket", // 雨傘桶
     'w-home-348': "bookend", // 書立
     'w-home-349': "filament bulb", // 鎢絲燈
@@ -8666,7 +8666,7 @@
     'w-outdoor-204': "hiking socks", // 登山襪
     'w-outdoor-205': "rice straw hat", // 稻草帽
     'w-body-169': "birthmark", // 胎記
-    'w-body-170': "twin tails", // 雙馬尾
+    'w-body-170': "twin ponytails|twin tails", // 雙馬尾
     'w-body-171': "big beard|long beard", // 大鬍子
     'w-body-172': "six-pack abs", // 六塊肌
     'w-body-173': "pecs", // 胸肌

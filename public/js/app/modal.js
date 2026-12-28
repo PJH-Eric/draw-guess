@@ -1,7 +1,7 @@
 /* ===== app/modal.js — 彈窗、範本與確認對話框 ===== */
 
-import { $, D, S, Sound, Words, app, esc, navChanged } from './core.js?v=c2e450fb5d';
-import { leaveGame } from './lobby.js?v=c2e450fb5d';
+import { $, D, S, Sound, Words, app, esc, navChanged } from './core.js?v=a6ffda0065';
+import { leaveGame } from './lobby.js?v=a6ffda0065';
 
 var w = window;
 

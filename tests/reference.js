@@ -58,5 +58,5 @@ assert.equal(Rules.toPublic(st, st.drawerId).referenceId, null);
 console.log(
   'References verified: ' +
     available +
-    '/5857 topics, staged geometry and drawer-only projection',
+    '/5907 topics, staged geometry and drawer-only projection',
 );
