@@ -737,9 +737,57 @@ async function main() {
     }
 
     const toolGroups = await cdp.json('(function(){var groups=Array.from(document.querySelectorAll(".paint-controls > .tool-group"));return {count:groups.length,labels:groups.map(function(g){var h=g.querySelector(".tool-group-label"),c=g.querySelector(".toolbtn,.colorbtn,.widthbtn");return {text:h&&h.textContent.trim(),visible:!!h&&getComputedStyle(h).display!=="none",above:!!h&&!!c&&h.getBoundingClientRect().bottom<=c.getBoundingClientRect().top+1};})};})()');
-    check(v.name + '：工具、顏色、筆刷編輯分組清楚且標籤不擋按鈕',
-      toolGroups.count === 3 && toolGroups.labels.every(function (group) { return group.text && group.visible; }),
-      JSON.stringify(toolGroups));
+    /* 矮而窄的單機橫向版故意把工具和色盤收為兩顆按鈕：
+       不是所有標題或清除鍵平常都可見；驗證實際的展開面板、命中區與收合後的工具列。 */
+    const compactLandscape = v.width > v.height && v.width >= 560 && v.width <= 759 && v.height <= 560;
+    if (compactLandscape) {
+      const compactProbe = `(function(){
+        function box(sel){
+          var e=document.querySelector(sel),r=e.getBoundingClientRect(),c=getComputedStyle(e);
+          var x=r.left+r.width/2,y=r.top+r.height/2,hit=document.elementFromPoint(x,y);
+          return {shown:c.display!=='none'&&r.width>0&&r.height>0,x:x,y:y,w:r.width,h:r.height,
+                  inView:r.left>=0&&r.top>=0&&r.right<=innerWidth+1&&r.bottom<=innerHeight+1,
+                  hit:!!hit&&e.contains(hit),label:e.getAttribute('aria-label')||e.textContent.trim(),
+                  expanded:e.getAttribute('aria-expanded')};
+        }
+        var panel=document.querySelector('.paint-controls');
+        return {tools:box('#b-tool-more'),colors:box('#b-color-more'),
+                undo:box('#b-undo'),redo:box('#b-redo'),clear:box('#b-clear'),
+                lastTool:box('#tool-list .toolbtn:last-child'),lastWidth:box('#width-list .widthbtn:last-child'),
+                color:box('#color-list .colorbtn[aria-checked=true]'),
+                panel:box('.paint-controls'),overflow:panel.scrollWidth>panel.clientWidth+1};
+      })()`;
+      let compact = await cdp.json(compactProbe);
+      const reachable = function (x) { return x.shown && x.inView && x.hit && x.w >= 34 && x.h >= 34; };
+      check(v.name + '：精簡工具列標題移至有標籤的工具／顏色按鈕',
+        toolGroups.count === 3 && toolGroups.labels.every(group => group.text && !group.visible) &&
+        reachable(compact.tools) && reachable(compact.colors) && compact.tools.label && compact.colors.label &&
+        compact.tools.expanded === 'false' && compact.colors.expanded === 'false' && !compact.clear.shown &&
+        reachable(compact.undo) && reachable(compact.redo) && !compact.overflow, JSON.stringify(compact));
+      await tap(cdp, compact.tools.x, compact.tools.y);
+      await cdp.waitFor('document.body.classList.contains("tools-open") && document.getElementById("b-tool-more").getAttribute("aria-expanded")==="true"', 3000, '精簡工具面板展開');
+      compact = await cdp.json(compactProbe);
+      check(v.name + '：展開工具面板可操作清除、完整畫圖工具與粗細',
+        compact.panel.inView && !compact.overflow && reachable(compact.tools) && reachable(compact.clear) &&
+        reachable(compact.lastTool) && reachable(compact.lastWidth) && !compact.undo.shown && !compact.redo.shown,
+        JSON.stringify(compact));
+      await tap(cdp, compact.tools.x, compact.tools.y);
+      await cdp.waitFor('!document.body.classList.contains("tools-open")', 3000, '精簡工具面板收合');
+      compact = await cdp.json(compactProbe);
+      check(v.name + '：收合工具面板回到可操作的復原／重做列',
+        reachable(compact.undo) && reachable(compact.redo) && !compact.clear.shown && !compact.overflow,
+        JSON.stringify(compact));
+      await tap(cdp, compact.colors.x, compact.colors.y);
+      await cdp.waitFor('document.body.classList.contains("colors-open")', 3000, '精簡色盤面板展開');
+      compact = await cdp.json(compactProbe);
+      check(v.name + '：展開色盤可操作目前顏色', reachable(compact.color), JSON.stringify(compact.color));
+      await tap(cdp, compact.color.x, compact.color.y);
+      await cdp.waitFor('!document.body.classList.contains("colors-open")', 3000, '選擇顏色後收合面板');
+    } else {
+      check(v.name + '：工具、顏色、筆刷編輯分組清楚且標籤不擋按鈕',
+        toolGroups.count === 3 && toolGroups.labels.every(function (group) { return group.text && group.visible; }),
+        JSON.stringify(toolGroups));
+    }
     if (v.height > v.width && v.width <= 1099) {
       const toolbarHeight = await cdp.eval('return document.getElementById("toolbar").getBoundingClientRect().height;');
       /* 夠高的手機把十二個顏色排成兩列（不用左右滑），多用掉畫布下方本來空著的一段；
@@ -888,7 +936,11 @@ async function main() {
     check(v.name + '：題號只顯示在題目列（上排不再重複一個「第 N 題」）', tb.roundChip === 'none', tb.roundChip);
     check(v.name + '：作品選單與換題可直接操作，不被遮擋', tb.filesVisible);
     const portrait = v.height > v.width;
-    if (!portrait && v.width >= 560) {
+    if (compactLandscape) {
+      check(v.name + '：精簡橫向工具列復原／重做同排，清除留在工具面板',
+        tb.undo.w > 0 && tb.redo.w > 0 && Math.abs(tb.undo.t - tb.redo.t) < 3 &&
+        tb.clear.w === 0 && tb.clear.h === 0, JSON.stringify([tb.undo, tb.redo, tb.clear]));
+    } else if (!portrait && v.width >= 560) {
       check(v.name + '：橫向工具列的復原／重做／清除排在同一排',
         Math.abs(tb.undo.t - tb.redo.t) < 3 && Math.abs(tb.undo.t - tb.clear.t) < 3, JSON.stringify([tb.undo, tb.redo, tb.clear]));
     }

@@ -25,6 +25,24 @@ const descKey = source.match(/<meta\b(?=[^>]*name="description")[^>]*data-i18n-c
 assert.equal(dicts['zh-Hant'][titleKey], cfg.title, '繁中標題必須與 SEO 設定一致');
 assert.equal(dicts['zh-Hant'][descKey], cfg.description, '繁中說明必須與 SEO 設定一致');
 assert.ok(dicts.en[titleKey] && dicts.en[descKey], '英文 metadata 必須完整');
+// 首頁提供自然可讀的遊戲標題與開房方式，不另建誤導或重複的搜尋入口。
+assert.match(source, /<h1\b[^>]*id="logo"[^>]*>你畫我猜<\/h1>/, '靜態主選單必須保留可讀的 H1');
+const homeNote = source.match(/<p\b[^>]*id="home-note"[^>]*>\s*<span data-i18n="text.338">([^<]*)<\/span>/);
+assert.ok(homeNote, '首頁玩法說明必須直接存在於 HTML');
+assert.equal(homeNote[1], dicts['zh-Hant']['text.338']);
+for (const term of ['免費網頁版', '免下載', '多人連線', '接力模式', '畫圖傳話']) {
+  assert.ok((cfg.title + cfg.description).includes(term), 'SEO 文案缺少遊戲特色：' + term);
+}
+for (const term of ['好友', '邀請連結', '輪流', '3–8 人', '3–5 人']) {
+  assert.ok(homeNote[1].includes(term), '首頁玩法說明缺少：' + term);
+}
+assert.match(source, /<button[^>]*id="b-online"/, '保留經典模式入口');
+assert.match(source, /<button[^>]*id="b-relay"/, '保留接力模式入口');
+assert.match(source, /<button[^>]*id="b-telephone"/, '保留畫圖傳話入口');
+for (const locale of ['zh-Hant', 'zh-Hans', 'en']) {
+  assert.ok(dicts[locale]['text.338'] && dicts[locale][titleKey] && dicts[locale][descKey], '三語系首頁說明及 SEO metadata 必須完整');
+}
+
 const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'game-seo-'));
 try {
   fs.mkdirSync(path.join(temp, 'public'));

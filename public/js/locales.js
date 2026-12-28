@@ -354,7 +354,7 @@ I18N.register('zh-Hant', {
   "text.335": "經典模式",
   "text.336": "玩法教學",
   "text.337": "我的戰績",
-  "text.338": "輪流當畫家：畫家從三個題目挑一個畫出來，其他人把答案打進猜題框。猜得越快分數越高，畫得越好懂畫家也拿越多分。",
+  "text.338": "想跟好友玩？選經典模式，開房分享房號或邀請連結，輪流畫圖猜題、搶積分。也有單機練習、3–8 人接力模式、3–5 人畫圖傳話。免費網頁版，免下載。",
   "text.339": "◀ 返回",
   "text.340": "挑一個題目，想畫多久都可以。按「換題」練習下一題，練夠了直接離開。只有你自己作畫，不限時，也不計分。",
   "text.341": "題目難度",
@@ -810,7 +810,7 @@ I18N.register('zh-Hant', {
   "text.335": "Classic Mode",
   "text.336": "How to Play",
   "text.337": "My Stats",
-  "text.338": "Take turns drawing one of three prompts while others guess. Faster guesses and clearer drawings earn more points.",
+  "text.338": "Want to play with friends? Create a Classic room, share its code or invite link, and take turns drawing and guessing for points. Try solo practice, Relay (3–8 players) or Draw Telephone (3–5). Free in your browser, no download.",
   "text.339": "◀ Back",
   "text.340": "Choose a prompt and draw at your own pace. Select New prompt to keep practicing. No timer or scoring.",
   "text.341": "Prompt difficulty",
@@ -1204,10 +1204,10 @@ I18N.register("zh-Hant", {
   "difficulty.3": "Hard"
 });
 
-I18N.register("zh-Hant", { "meta.description": "免費免下載的你畫我猜，輪流當畫家用畫筆、形狀與油漆桶畫出題目，猜中搶積分。新推出接力模式大家輪流接力作畫給一人猜，以及畫圖傳話一張畫接一張傳下去、最後一人猜答案再揭曉整串。支援觀戰，手機平板都能玩。", "tool.undoTitle": "復原（Ctrl+Z）", "tool.redoTitle": "重做（Ctrl+Y）" }).register("en", { "meta.description": "Draw clues and guess answers with friends online, or practice solo. Try Relay, where everyone draws in turns for one guesser, and Draw Telephone, where each player redraws the previous drawing and the last one guesses before the whole chain is revealed. Free on phones, tablets and computers.", "tool.undoTitle": "Undo (Ctrl+Z)", "tool.redoTitle": "Redo (Ctrl+Y)" });
+I18N.register("zh-Hant", { "meta.description": "你畫我猜免費網頁版，免下載，手機、平板、電腦都能玩。開房分享邀請連結與好友輪流畫圖猜題、搶積分；支援單機練習、接力模式、畫圖傳話與觀戰。", "tool.undoTitle": "復原（Ctrl+Z）", "tool.redoTitle": "重做（Ctrl+Y）" }).register("en", { "meta.description": "Play Draw & Guess for free in your browser, no download. Create a room and share the invite link to draw and guess with friends, or practice solo. Includes Relay, Draw Telephone and spectating on phones, tablets and computers.", "tool.undoTitle": "Undo (Ctrl+Z)", "tool.redoTitle": "Redo (Ctrl+Y)" });
 
-I18N.register("zh-Hant", { "meta.title": "你畫我猜｜免費線上多人畫圖猜謎・接力模式・畫圖傳話", "meta.desc": "免費免下載的你畫我猜，輪流當畫家用畫筆、形狀與油漆桶畫出題目，猜中搶積分。新推出接力模式大家輪流接力作畫給一人猜，以及畫圖傳話一張畫接一張傳下去、最後一人猜答案再揭曉整串。支援觀戰，手機平板都能玩。" })
-  .register("en", { "meta.title": "Draw & Guess | Free Online Drawing Game + Relay & Draw Telephone", "meta.desc": "Draw clues and guess answers with friends online, or practice solo. Try Relay, where everyone draws in turns for one guesser, and Draw Telephone, where each player redraws the previous drawing and the last one guesses before the whole chain is revealed. Free on phones, tablets and computers." });
+I18N.register("zh-Hant", { "meta.title": "你畫我猜｜免費網頁版・多人連線・接力模式・畫圖傳話", "meta.desc": "你畫我猜免費網頁版，免下載，手機、平板、電腦都能玩。開房分享邀請連結與好友輪流畫圖猜題、搶積分；支援單機練習、接力模式、畫圖傳話與觀戰。" })
+  .register("en", { "meta.title": "Draw & Guess | Free Browser Game with Friends, Relay & Draw Telephone", "meta.desc": "Play Draw & Guess for free in your browser, no download. Create a room and share the invite link to draw and guess with friends, or practice solo. Includes Relay, Draw Telephone and spectating on phones, tablets and computers." });
 
 // 由繁體中文介面字典轉換；動態參數（暱稱、分數等）維持原值。
 (function (root) {
@@ -1547,7 +1547,7 @@ I18N.register("zh-Hant", { "meta.title": "你畫我猜｜免費線上多人畫�
     "text.335": "经典模式",
     "text.336": "玩法教学",
     "text.337": "我的战绩",
-    "text.338": "轮流当画家：画家从三个题目挑一个画出来，其他人把答案打进猜题框。猜得越快分数越高，画得越好懂画家也拿越多分。",
+    "text.338": "想跟好友玩？选经典模式，开房分享房号或邀请链接，轮流画图猜题、抢积分。也有单机练习、3–8 人接力模式、3–5 人画图传话。免费网页版，无需下载。",
     "text.339": "◀ 返回",
     "text.340": "挑一个题目，想画多久都可以。按「换题」练习下一题，练够了直接离开。只有你自己作画，不限时，也不计分。",
     "text.341": "题目难度",
@@ -1804,11 +1804,11 @@ I18N.register("zh-Hant", { "meta.title": "你畫我猜｜免費線上多人畫�
     "difficulty.1": "简单",
     "difficulty.2": "普通",
     "difficulty.3": "困难",
-    "meta.description": "免费免下载的你画我猜，轮流当画家用画笔、形状与油漆桶画出题目，猜中抢积分。新推出接力模式大家轮流接力作画给一人猜，以及画图传话一张画接一张传下去、最后一人猜答案再揭晓整串。支援观战，手机平板都能玩。",
+    "meta.description": "你画我猜免费网页版，无需下载，手机、平板、电脑都能玩。开房分享邀请链接与好友轮流画图猜题、抢积分；支持单机练习、接力模式、画图传话和观战。",
     "tool.undoTitle": "复原（Ctrl+Z）",
     "tool.redoTitle": "重做（Ctrl+Y）",
-    "meta.title": "你画我猜｜免费线上多人画图猜谜・接力模式・画图传话",
-    "meta.desc": "免费免下载的你画我猜，轮流当画家用画笔、形状与油漆桶画出题目，猜中抢积分。新推出接力模式大家轮流接力作画给一人猜，以及画图传话一张画接一张传下去、最后一人猜答案再揭晓整串。支援观战，手机平板都能玩。"
+    "meta.title": "你画我猜｜免费网页版・多人联机・接力模式・画图传话",
+    "meta.desc": "你画我猜免费网页版，无需下载，手机、平板、电脑都能玩。开房分享邀请链接与好友轮流画图猜题、抢积分；支持单机练习、接力模式、画图传话和观战。"
   };
   hans['lobby.onlineCount'] = '当前在线：{n} 人';
   if (root.I18N) root.I18N.register('zh-Hans', hans);
