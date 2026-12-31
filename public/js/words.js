@@ -5506,6 +5506,80 @@
     return count;
   }
 
+
+  /* ================================================================
+     節日加權抽題：節日前後提高關聯題目出現率（不是只出節日題）。
+     窗口預設節日前 7 天到節日後 1 天；農曆節日用日期表（2026–2028，
+     之後年份需補表，固定日期節日不受影響）。權重：節日題每題 150，
+     一般題每題 1 —— 以各難度池約兩千題、節日題約 3–5 題估，
+     節日期間每個選項約三成是節日題，其餘仍是一般題。
+     題目以繁中題名對應（多語題庫同 id，所以英文/簡中也一起加權）。
+     ================================================================ */
+  var HOLIDAY_WEIGHT = 150;
+  var HOLIDAYS = [
+    { key: 'newyear', label: '元旦跨年', dates: [[12, 31], [1, 1]], before: 6, after: 1,
+      words: '煙火 倒數鐘 日出 拉炮 香檳塔 氣球 紅包 燈籠 跨年 禮物' },
+    { key: 'cny', label: '農曆新年', lunar: { 2026: [2, 17], 2027: [2, 6], 2028: [1, 26] }, before: 7, after: 3,
+      words: '紅包 鞭炮 春聯 年夜飯 團圓飯 福字 元寶 年獸 舞龍 舞獅 發糕 財神爺 春節 燈籠 橘子' },
+    { key: 'valentine', label: '情人節', dates: [[2, 14]],
+      words: '巧克力 愛心 情書 戒指 捧花 禮物盒 情人節 玫瑰' },
+    { key: 'lantern', label: '元宵節', lunar: { 2026: [3, 3], 2027: [2, 20], 2028: [2, 9] },
+      words: '燈籠 花燈 天燈 湯圓 兔子燈 團圓飯 猜燈謎 蜂炮 鹽水蜂炮' },
+    { key: 'children', label: '兒童節', dates: [[4, 4]],
+      words: '氣球 玩具熊 溜滑梯 糖果 冰淇淋 風箏 兒童節 禮物 遊樂園 旋轉木馬' },
+    { key: 'mother', label: '母親節', nthSunday: [5, 2],
+      words: '康乃馨 蛋糕 花束 母親節 圍裙 媽媽 玫瑰 愛心' },
+    { key: 'dragon', label: '端午節', lunar: { 2026: [6, 19], 2027: [6, 9], 2028: [5, 28] },
+      words: '肉粽 龍舟 包粽子 艾草 香包 粽葉 立蛋 雄黃酒 賽龍舟' },
+    { key: 'father', label: '父親節', dates: [[8, 8]],
+      words: '領帶 眼鏡 刮鬍刀 爸爸 父親節 蛋糕 西裝 皮帶' },
+    { key: 'qixi', label: '七夕', lunar: { 2026: [8, 19], 2027: [8, 8], 2028: [8, 26] },
+      words: '鵲橋 牛郎 織女 銀河系 星星 月亮 情人節 愛心' },
+    { key: 'midautumn', label: '中秋節', lunar: { 2026: [9, 25], 2027: [9, 15], 2028: [10, 3] },
+      words: '月餅 賞月 月亮 柚子 烤肉 嫦娥 玉兔 月餅盒 燈籠' },
+    { key: 'halloween', label: '萬聖節', dates: [[10, 31]],
+      words: '南瓜燈 萬聖節 吸血鬼 木乃伊 蜘蛛網 黑貓 巫婆 蝙蝠 糖果 南瓜' },
+    { key: 'christmas', label: '聖誕節', dates: [[12, 25]], before: 14, after: 1,
+      words: '雪人 聖誕老人 聖誕樹 聖誕襪 薑餅屋 拐杖糖 聖誕帽 麋鹿 雪橇 禮物 聖誕花環 雪球 聖誕節' }
+  ];
+
+  function holidayDatesInYear(h, year) {
+    if (h.lunar) return h.lunar[year] ? [new Date(year, h.lunar[year][0] - 1, h.lunar[year][1])] : [];
+    if (h.nthSunday) {
+      var d = new Date(year, h.nthSunday[0] - 1, 1);
+      d.setDate(1 + ((7 - d.getDay()) % 7) + (h.nthSunday[1] - 1) * 7);
+      return [d];
+    }
+    return (h.dates || []).map(function (md) { return new Date(year, md[0] - 1, md[1]); });
+  }
+
+  /** 某天（預設今天）正處於哪些節日窗口；回傳節日定義陣列 */
+  function holidaysOn(date) {
+    var now = date ? new Date(date) : new Date();
+    var day = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    return HOLIDAYS.filter(function (h) {
+      var before = h.before === undefined ? 7 : h.before;
+      var after = h.after === undefined ? 1 : h.after;
+      for (var y = day.getFullYear() - 1; y <= day.getFullYear() + 1; y++) {
+        var ds = holidayDatesInYear(h, y);
+        for (var i = 0; i < ds.length; i++) {
+          var diff = Math.round((day - ds[i]) / 86400000);
+          if (diff >= -before && diff <= after) return true;
+        }
+      }
+      return false;
+    });
+  }
+
+  /** 目前窗口內節日題的題名集合（無節日回傳 null） */
+  function holidayWordSet(date) {
+    var hs = holidaysOn(date);
+    if (!hs.length) return null;
+    var set = {};
+    hs.forEach(function (h) { h.words.split(' ').forEach(function (w) { set[w] = true; }); });
+    return set;
+  }
+
   /* 「混合」不是整池亂抽 —— 題庫裡困難題比簡單題多，整池亂抽會變成大部分都很難。
      刻意偏簡單：一半簡單、四成普通，困難只留一成當調味。 */
   var MIX = [{ diff: 1, weight: 50 }, { diff: 2, weight: 40 }, { diff: 3, weight: 10 }];
@@ -5537,6 +5611,8 @@
     MIX.forEach(function (m) { total += m.weight; });
 
     var next = rng || Math.random;
+    /* 節日加權：opts.date 可注入日期（測試用），opts.holiday === false 可關閉 */
+    var holidaySet = o.holiday === false ? null : holidayWordSet(o.date);
     var out = [];
     var taken = {};
     var guard = 0;
@@ -5550,7 +5626,19 @@
           if (roll < 0 || i === MIX.length - 1) { pool = mixed[MIX[i].diff]; break; }
         }
       }
-      var w2 = pool[Math.floor(next() * pool.length) % pool.length];
+      var w2;
+      if (holidaySet && !o.cat) {
+        var wsum = 0;
+        for (var wi = 0; wi < pool.length; wi++) wsum += holidaySet[pool[wi].text] ? HOLIDAY_WEIGHT : 1;
+        var wroll = next() * wsum;
+        w2 = pool[pool.length - 1];
+        for (var wj = 0; wj < pool.length; wj++) {
+          wroll -= holidaySet[pool[wj].text] ? HOLIDAY_WEIGHT : 1;
+          if (wroll < 0) { w2 = pool[wj]; break; }
+        }
+      } else {
+        w2 = pool[Math.floor(next() * pool.length) % pool.length];
+      }
       if (taken[w2.id]) continue;
       taken[w2.id] = true;
       out.push(w2.id);
@@ -5612,6 +5700,8 @@
     normalize: normalize,
     match: match,
     pick: pick,
+    HOLIDAYS: HOLIDAYS,
+    holidaysOn: holidaysOn,
     publicInfo: publicInfo,
     maskOf: maskOf
   };
