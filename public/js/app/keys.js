@@ -1,9 +1,9 @@
 /* ===== app/keys.js — 鍵盤快捷鍵 ===== */
 
-import { D, app } from './core.js?v=a6ffda0065';
-import { modals } from './modal.js?v=a6ffda0065';
-import { chooseTool, doRedo, doUndo } from './canvas.js?v=a6ffda0065';
-import { renderOverlay } from './overlay.js?v=a6ffda0065';
+import { D, app } from './core.js?v=0f68cbbdf7';
+import { modals } from './modal.js?v=0f68cbbdf7';
+import { chooseTool, doRedo, doUndo } from './canvas.js?v=0f68cbbdf7';
+import { renderOverlay } from './overlay.js?v=0f68cbbdf7';
 
 var w = window;
 
